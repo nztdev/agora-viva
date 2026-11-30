@@ -1,195 +1,404 @@
 {
-  "generated_at": "2026-11-29T16:27:19.964362+00:00",
+  "generated_at": "2026-11-30T00:35:39.954565+00:00",
   "country_code": "de",
   "country_name": "Deutschland",
   "language": "de",
   "node_count": 30,
-  "edge_count": 4,
+  "edge_count": 7,
   "nodes": [
     {
-      "id": "148b73187f",
-      "title": "Ministerpräsidentenwahl: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg",
-      "signal_count": 2,
+      "id": "433d5a37ab",
+      "title": "Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren",
+      "signal_count": 3,
       "sources": [
         {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/spd-bundestagsfraktion-plant-anti-afd-protest-in-magdeburg",
-          "headline": "Ministerpräsidentenwahl: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg",
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss",
+          "headline": "Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren",
           "platform": "rss"
         },
         {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/politik/SPD-Bundestagsfraktion-will-zum-Protest-nach-Magdeburg-fahren-id31591375.html",
-          "headline": "Geplante Siegmund-Wahl: SPD-Bundestagsfraktion will zum Protest nach Magdeburg fahren",
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-11/29/rechtsruck-in-spanien-s-nchez-droht-die-abwahl",
+          "headline": "Parlament: Rechtsbündnis gewinnt Wahl in Spanien - Sánchez abgewählt",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/politik/wahl-spanien-pedro-sanchez-li.3588093",
+          "headline": "Spanien: Rechtsbündnis gewinnt Parlamentswahl",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.15,
-        "spread": 0.15,
+        "mean": -0.217,
+        "spread": 0.062,
         "left": 1,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:43:49+00:00",
-      "last_seen": "2026-11-29T16:05:08+00:00",
+      "first_seen": "2026-11-29T22:07:42+00:00",
+      "last_seen": "2026-11-30T00:04:00+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
       "language": "de",
-      "resonance": 0.6597
+      "resonance": 0.6727
     },
     {
-      "id": "5aaca17dd2",
-      "title": "Abstimmungen in der Schweiz: Schweizer stimmen für gelockerte Waffenexporte und Böllerverbot",
-      "signal_count": 3,
+      "id": "787a8c3fa2",
+      "title": "AfD: FDP gibt Brandmauer bei Abstimmungen auf",
+      "signal_count": 4,
       "sources": [
         {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/ausland/2026-11/schweizer-stimmen-fuer-gelockerte-waffenexporte-und-boellerverbot",
-          "headline": "Abstimmungen in der Schweiz: Schweizer stimmen für gelockerte Waffenexporte und Böllerverbot",
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/politik/FDP-kippt-Brandmauer-bei-Abstimmungen-id31591861.html",
+          "headline": "Neuer Umgang mit AfD: FDP kippt Brandmauer bei Abstimmungen",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab#ref=rss",
+          "headline": "AfD: FDP gibt Brandmauer bei Abstimmungen auf",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/afd-fdp-kippt-brandmauer-bei-abstimmungen/100273575.html",
+          "headline": "AfD: FDP kippt Brandmauer bei Abstimmungen",
           "platform": "rss"
         },
         {
           "outlet": "Welt",
-          "url": "https://www.welt.de/politik/ausland/article6b0c1b2c39d357ec27be2bb8/volksabstimmung-schweizer-stimmen-fuer-ein-boellerverbot-und-waffenexporte.html",
-          "headline": "Schweizer stimmen für ein „Böllerverbot“ und Waffenexporte",
+          "url": "https://www.welt.de/politik/deutschland/article6b0c741f7df78695bac984ae/fdp-kippt-brandmauer-beschluss-zur-afd-neues-abstimmungsverhalten-moeglich.html",
+          "headline": "FDP kippt Brandmauer-Beschluss zur AfD",
           "platform": "rss"
-        },
+        }
+      ],
+      "bias": {
+        "mean": 0.075,
+        "spread": 0.168,
+        "left": 0,
+        "center": 3,
+        "right": 1
+      },
+      "first_seen": "2026-11-29T18:58:22+00:00",
+      "last_seen": "2026-11-29T23:38:55+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.6215
+    },
+    {
+      "id": "2557705d7a",
+      "title": "„Anbiederung an das Völkisch-Nationale“ – Bodo Ramelow hält BSW für gescheitert",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/politik/deutschland/article6b0cb8f8741a4ef94784d16d/zusammenarbeit-mit-afd-anbiederung-an-das-voelkisch-nationale-bodo-ramelow-haelt-bsw-fuer-gescheitert.html",
+          "headline": "„Anbiederung an das Völkisch-Nationale“ – Bodo Ramelow hält BSW für gescheitert",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-11-30T00:06:00+00:00",
+      "last_seen": "2026-11-30T00:06:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "97f8eb115f",
+      "title": "Historischer Titel: Martin Schindler durchbricht deutsche Darts-Schallmauer",
+      "signal_count": 1,
+      "sources": [
         {
           "outlet": "n-tv",
-          "url": "https://www.n-tv.de/politik/Schweizer-stimmen-fuer-Boellerverbot-und-Lockerung-der-Waffenexporte-id31591002.html",
-          "headline": "Volksabstimmung bei Eidgenossen: Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
+          "url": "https://www.n-tv.de/sport/Martin-Schindler-durchbricht-deutsche-Darts-Schallmauer-id31591867.html",
+          "headline": "Historischer Titel: Martin Schindler durchbricht deutsche Darts-Schallmauer",
           "platform": "rss"
         }
       ],
       "bias": {
         "mean": 0.0,
-        "spread": 0.245,
-        "left": 1,
+        "spread": 0.0,
+        "left": 0,
         "center": 1,
-        "right": 1
+        "right": 0
       },
-      "first_seen": "2026-11-29T12:54:32+00:00",
-      "last_seen": "2026-11-29T15:06:30+00:00",
+      "first_seen": "2026-11-29T23:43:44+00:00",
+      "last_seen": "2026-11-29T23:43:44+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2786
+    },
+    {
+      "id": "7b3ba3feba",
+      "title": "Satelliten-Dienst: SpaceX weist Bericht über iranische Starlink-Nutzung zurück",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/satelliten-dienst-spacex-weist-bericht-ueber-iranische-starlink-nutzung-zurueck/100273569.html",
+          "headline": "Satelliten-Dienst: SpaceX weist Bericht über iranische Starlink-Nutzung zurück",
+          "platform": "rss"
+        },
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/politik/SpaceX-hat-keine-Hinweise-auf-iranische-Starlink-Nutzung-id31591759.html",
+          "headline": "Bericht \"offenkundig falsch\": SpaceX hat keine Hinweise auf iranische Starlink-Nutzung",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.075,
+        "spread": 0.075,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T21:04:36+00:00",
+      "last_seen": "2026-11-29T21:08:39+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2743
+    },
+    {
+      "id": "866314c221",
+      "title": "Proteste in Albanien: Erneute Zusammenstöße bei Protesten von Regierungsgegnern in Albanien",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-edi-rama-hotelprojekt-ivanka-trump-jared-kushner",
+          "headline": "Proteste in Albanien: Erneute Zusammenstöße bei Protesten von Regierungsgegnern in Albanien",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T23:37:48+00:00",
+      "last_seen": "2026-11-29T23:37:48+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
       "language": "de",
-      "resonance": 0.5307
+      "resonance": 0.2682
     },
     {
-      "id": "f398f5302e",
-      "title": "Fußballbundesliga: Jess Thorup wird offenbar neuer Trainer von Union Berlin",
-      "signal_count": 2,
+      "id": "0d6f211562",
+      "title": "Martin Schindler ist ein Major-Champion – der größte Tag im deutschen Dartsport",
+      "signal_count": 1,
       "sources": [
         {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/sport/2026-11/jess-thorup-union-berlin-trainer-mauro-lustrinelli-gxe",
-          "headline": "Fußballbundesliga: Jess Thorup wird offenbar neuer Trainer von Union Berlin",
-          "platform": "rss"
-        },
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/sport/fussball/Sky-Union-Berlin-holt-daenischen-Trainer-Jess-Thorup-id31591125.html",
-          "headline": "Zingler: \"Tränen geflossen\": Sky: Union Berlin holt dänischen Trainer Jess Thorup",
+          "outlet": "Welt",
+          "url": "https://www.welt.de/sport/darts/article6b0c39f039d357ec27be2e52/pc-finals-martin-schindler-ist-ein-major-champion-der-groesste-tag-im-deutschen-darts.html",
+          "headline": "Martin Schindler ist ein Major-Champion – der größte Tag im deutschen Dartsport",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.15,
-        "spread": 0.15,
-        "left": 1,
-        "center": 1,
-        "right": 0
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
       },
-      "first_seen": "2026-11-29T13:41:00+00:00",
-      "last_seen": "2026-11-29T15:13:47+00:00",
+      "first_seen": "2026-11-29T23:28:05+00:00",
+      "last_seen": "2026-11-29T23:28:05+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "sport",
+      "topic": "world",
       "language": "de",
-      "resonance": 0.3395
+      "resonance": 0.2514
     },
     {
-      "id": "bc1aef2a87",
-      "title": "Polizeieinsatz wegen Ansturms: Tausende stehen für Harry-Potter-Weihnachtsmarkt Schlange – so sieht es drinnen aus",
-      "signal_count": 2,
+      "id": "952bf418df",
+      "title": "„Sozial kontraproduktiv“ – DIW-Chef kritisiert Schweitzers Rentenkonzept scharf",
+      "signal_count": 1,
       "sources": [
         {
           "outlet": "Welt",
-          "url": "https://www.welt.de/vermischtes/article6b0c37c9741a4ef94784ca39/muenchen-tausende-draengen-zu-harry-potter-weihnachtsmarkt-polizei-sperrt-bruecken.html",
-          "headline": "„Schlange des Schreckens“ – Tausende drängen zu „Harry Potter“-Weihnachtsmarkt – Polizei greift ein",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Süddeutsche",
-          "url": "https://www.sueddeutsche.de/muenchen/harry-potter-weihnachtsmarkt-muenchen-praterinsel-polizei-ueberfuellung-li.3575522",
-          "headline": "Polizeieinsatz wegen Ansturms: Tausende stehen für Harry-Potter-Weihnachtsmarkt Schlange – so sieht es drinnen aus",
+          "url": "https://www.welt.de/politik/deutschland/article6b0cb06aa31ad7ed7343e095/marcel-fratzscher-sozial-kontraproduktiv-diw-chef-kritisiert-schweitzers-rentenkonzept-scharf.html",
+          "headline": "„Sozial kontraproduktiv“ – DIW-Chef kritisiert Schweitzers Rentenkonzept scharf",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": 0.05,
-        "spread": 0.25,
+        "mean": 0.3,
+        "spread": 0.0,
         "left": 0,
-        "center": 1,
+        "center": 0,
         "right": 1
       },
-      "first_seen": "2026-11-29T12:34:21+00:00",
-      "last_seen": "2026-11-29T15:39:59+00:00",
+      "first_seen": "2026-11-29T23:17:14+00:00",
+      "last_seen": "2026-11-29T23:17:14+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2331
+    },
+    {
+      "id": "acc9acc2ce",
+      "title": "Brandursache unklar: Brand in Mehrfamilienhaus: Drei Menschen verletzt",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-11/30/brand-in-mehrfamilienhaus-drei-menschen-verletzt",
+          "headline": "Brandursache unklar: Brand in Mehrfamilienhaus: Drei Menschen verletzt",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T23:14:14+00:00",
+      "last_seen": "2026-11-29T23:14:14+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2281
+    },
+    {
+      "id": "07c9affd49",
+      "title": "Großeinsatz der Feuerwehr: Mehrere Verletzte bei Brand in Studentenwohnheim",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-11/30/mehrere-verletzte-bei-brand-in-studentenwohnheim",
+          "headline": "Großeinsatz der Feuerwehr: Mehrere Verletzte bei Brand in Studentenwohnheim",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T23:13:10+00:00",
+      "last_seen": "2026-11-29T23:13:10+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2263
+    },
+    {
+      "id": "47e254aacc",
+      "title": "Spanien: Ministerpräsident Pedro Sánchez räumt Wahlniederlage ein",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-in-spanien-rechtsbuendnis-laut-prognosen-knapp-vorn",
+          "headline": "Spanien: Ministerpräsident Pedro Sánchez räumt Wahlniederlage ein",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T23:01:39+00:00",
+      "last_seen": "2026-11-29T23:01:39+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.2076
+    },
+    {
+      "id": "a1da80e077",
+      "title": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-11/30/denkfabrik-fordert-weniger-mehrwertsteuer-auf-strom",
+          "headline": "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T23:01:04+00:00",
+      "last_seen": "2026-11-29T23:01:04+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "economy",
       "language": "de",
-      "resonance": 0.2443
+      "resonance": 0.2066
     },
     {
-      "id": "6f82be903a",
-      "title": "Sogar die Streckenposten verneigen sich – Drama und Tränen vor 100.000 Fans",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/sport/article6b0c4b83741a4ef94784cba8/moto-gp-marc-marquez-sogar-die-streckenposten-verneigen-sich-drama-und-traenen-vor-100-000-fans.html",
-          "headline": "Sogar die Streckenposten verneigen sich – Drama und Tränen vor 100.000 Fans",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-11-29T16:17:08+00:00",
-      "last_seen": "2026-11-29T16:17:08+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1782
-    },
-    {
-      "id": "cb7de720c6",
-      "title": "Sachsen-Anhalt: SPD-Bundestagsfraktion will gegen Ulrich Siegmund demonstrieren",
+      "id": "16b1c2cdf3",
+      "title": "Kalenderblatt: Was geschah am 30. November?",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/deutschland/2026-11/spd-sachsen-anhalt-magdeburg-ulrich-siegmund",
-          "headline": "Sachsen-Anhalt: SPD-Bundestagsfraktion will gegen Ulrich Siegmund demonstrieren",
+          "url": "https://www.zeit.de/news/2026-11/29/was-geschah-am-30-november",
+          "headline": "Kalenderblatt: Was geschah am 30. November?",
           "platform": "rss"
         }
       ],
@@ -200,292 +409,95 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-11-29T16:14:46+00:00",
-      "last_seen": "2026-11-29T16:14:46+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.1697
-    },
-    {
-      "id": "04ddbfa586",
-      "title": "Juan Amador gESTORBEN: Ein Künstler an Herd und Leinwand",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/gesellschaft/starkoch-juan-amador-tot-ein-kuenstler-an-herd-und-leinwand-accg-201727402.html",
-          "headline": "Juan Amador gESTORBEN: Ein Künstler an Herd und Leinwand",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:14:43+00:00",
-      "last_seen": "2026-11-29T16:14:43+00:00",
+      "first_seen": "2026-11-29T22:55:04+00:00",
+      "last_seen": "2026-11-29T22:55:04+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.1695
+      "resonance": 0.197
     },
     {
-      "id": "fa673e9058",
-      "title": "Biathlet mischt vorne mit: \"Was ist das bitte für ein Strelow?\" Deutscher verblüfft die Konkurrenz",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/sport/Was-ist-das-bitte-fuer-ein-Strelow-Deutscher-verbluefft-die-Konkurrenz-id31591412.html",
-          "headline": "Biathlet mischt vorne mit: \"Was ist das bitte für ein Strelow?\" Deutscher verblüfft die Konkurrenz",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:12:59+00:00",
-      "last_seen": "2026-11-29T16:12:59+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1633
-    },
-    {
-      "id": "0354379585",
-      "title": "Dreisternekoch Juan Amador stirbt überraschend in Wien",
+      "id": "0040f0b52a",
+      "title": "Satelliten-Dienst: Bericht: Teheran nutzte Musks Starlink im Krieg gegen USA",
       "signal_count": 2,
       "sources": [
         {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/leute/Spitzenkoch-Juan-Amador-stirbt-mit-57-Jahren-id31590969.html",
-          "headline": "Unerwarteter Tod in Wien: Spitzenkoch Juan Amador stirbt mit 57 Jahren",
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-11/29/bericht-teheran-nutzte-musks-starlink-im-krieg-gegen-usa",
+          "headline": "Satelliten-Dienst: Bericht: Teheran nutzte Musks Starlink im Krieg gegen USA",
+          "platform": "rss"
+        },
+        {
+          "outlet": "taz",
+          "url": "https://taz.de/Iran-soll-Musks-Starlink-im-Krieg-gegen-USA-genutzt-haben/!6234260/",
+          "headline": "Enthüllung über Starlink: Iran soll Musks Starlink im Krieg gegen USA genutzt haben",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.425,
+        "spread": 0.125,
+        "left": 2,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T14:59:00+00:00",
+      "last_seen": "2026-11-29T22:40:20+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "de",
+      "resonance": 0.1849
+    },
+    {
+      "id": "c5f61a0081",
+      "title": "5. Partie der Schach-WM: Sindarov gewinnt gegen Gukesh",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/video/2026-11/schach-weltmeisterschaft-javokhir-sindarov-gukesh-dommaraju-partie-5",
+          "headline": "5. Partie der Schach-WM: Sindarov gewinnt gegen Gukesh",
           "platform": "rss"
         },
         {
           "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/panorama/leute/drei-sterne-koch-juan-amador-stirbt-ueberraschend-in-wien-a-3ba35263-d0cf-45c4-88c0-cf2207e81b6e#ref=rss",
-          "headline": "Dreisternekoch Juan Amador stirbt überraschend in Wien",
+          "url": "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-dommaraju-gukesh-patzt-herausforderer-javokhir-sindarov-geht-in-fuehrung-a-a7c7a46a-4ec6-4d75-b5e7-250204b7bf3a#ref=rss",
+          "headline": "Schach-WM: Weltmeister Dommaraju Gukesh patzt, Herausforderer Javokhir Sindarov geht in Führung",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.075,
+        "mean": -0.225,
         "spread": 0.075,
-        "left": 0,
-        "center": 2,
+        "left": 1,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-11-29T13:17:00+00:00",
-      "last_seen": "2026-11-29T13:44:15+00:00",
+      "first_seen": "2026-11-29T19:00:00+00:00",
+      "last_seen": "2026-11-29T21:10:02+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.1606
+      "resonance": 0.1786
     },
     {
-      "id": "f2af734443",
-      "title": "Anwohner gewarnt: Fauliger Geruch zog bis nach Wittenberge",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/fauliger-geruch-zog-bis-nach-wittenberge",
-          "headline": "Anwohner gewarnt: Fauliger Geruch zog bis nach Wittenberge",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:10:53+00:00",
-      "last_seen": "2026-11-29T16:10:53+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1559
-    },
-    {
-      "id": "721a2a2ad0",
-      "title": "Zentralrat der Juden: Josef Schuster als Präsident des Zentralrats der Juden wiedergewählt",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/deutschland/2026-11/josef-schuster-zentralrat-der-juden-praesident-wahl-frankfurt-gxe",
-          "headline": "Zentralrat der Juden: Josef Schuster als Präsident des Zentralrats der Juden wiedergewählt",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:10:44+00:00",
-      "last_seen": "2026-11-29T16:10:44+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.1553
-    },
-    {
-      "id": "1f4385bd48",
-      "title": "Nächtliche Aktion: Falscher Zebrastreifen verwirrt Autofahrer",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/falscher-zebrastreifen-verwirrt-autofahrer",
-          "headline": "Nächtliche Aktion: Falscher Zebrastreifen verwirrt Autofahrer",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:10:30+00:00",
-      "last_seen": "2026-11-29T16:10:30+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1545
-    },
-    {
-      "id": "fdcc156e0c",
-      "title": "Rückkehr nach fünf Jahren: Nach jahrelanger Haft in Kuba - Dresdner wieder frei",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/nach-jahrelanger-haft-in-kuba-dresdner-wieder-frei",
-          "headline": "Rückkehr nach fünf Jahren: Nach jahrelanger Haft in Kuba - Dresdner wieder frei",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:09:34+00:00",
-      "last_seen": "2026-11-29T16:09:34+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1512
-    },
-    {
-      "id": "6cf7c5f28e",
-      "title": "Bundesliga: Flensburgs Handballer bezwingen den TVB Stuttgart",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/flensburgs-handballer-bezwingen-den-tvb-stuttgart",
-          "headline": "Bundesliga: Flensburgs Handballer bezwingen den TVB Stuttgart",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T16:01:23+00:00",
-      "last_seen": "2026-11-29T16:01:23+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "sport",
-      "language": "de",
-      "resonance": 0.1225
-    },
-    {
-      "id": "25ecfed57d",
-      "title": "Trauer um Reporter-Legende Jörg Lubrich (†66)",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/sport/article6b0c44f114a00a5564087f3e/boxen-und-eishockey-trauer-um-reporter-legende-joerg-lubrich-66.html",
-          "headline": "Trauer um Reporter-Legende Jörg Lubrich (†66)",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-11-29T16:01:11+00:00",
-      "last_seen": "2026-11-29T16:01:11+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1218
-    },
-    {
-      "id": "2577d2287e",
-      "title": "Rentenreform: Schweitzers Alleingang sorgt für Frust in der Regierung",
+      "id": "e14cc35513",
+      "title": "Ohne Sinner: Italien gewinnt abermals den Davis Cup",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/inland/rentenreform-schweitzer-sorgt-mit-alleingang-fuer-frust-in-der-koalition-accg-201727071.html",
-          "headline": "Rentenreform: Schweitzers Alleingang sorgt für Frust in der Regierung",
+          "url": "https://www.faz.net/aktuell/sport/mehr-sport/davis-cup-italien-schlaegt-spanien-201728821.html",
+          "headline": "Ohne Sinner: Italien gewinnt abermals den Davis Cup",
           "platform": "rss"
         }
       ],
@@ -496,25 +508,25 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:56:14+00:00",
-      "last_seen": "2026-11-29T15:56:14+00:00",
+      "first_seen": "2026-11-29T22:34:54+00:00",
+      "last_seen": "2026-11-29T22:34:54+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "politics",
+      "topic": "world",
       "language": "de",
-      "resonance": 0.1047
+      "resonance": 0.1658
     },
     {
-      "id": "8f3bf85688",
-      "title": "Das Geheimnis hinter dem späten Laubfall – wie sich die Jahreszeiten gerade verändern",
+      "id": "28a27c5d4e",
+      "title": "„Er hat verloren? Oh, das ist eine gute Sache“ – Trump freut sich über Wahlniederlage von Sánchez",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Welt",
-          "url": "https://www.welt.de/wissenschaft/klimabilanz/plus6b06c58ecd4642ba2eb184eb/wald-das-geheimnis-des-spaeten-laubfalls-wie-sich-die-jahreszeiten-gerade-veraendern.html",
-          "headline": "Das Geheimnis hinter dem späten Laubfall – wie sich die Jahreszeiten gerade verändern",
+          "url": "https://www.welt.de/politik/ausland/article6b0ca2b9a31ad7ed7343e019/wahl-in-spanien-er-hat-verloren-oh-das-ist-eine-gute-sache-trump-freut-sich-ueber-wahlniederlage-von-sanchez.html",
+          "headline": "„Er hat verloren? Oh, das ist eine gute Sache“ – Trump freut sich über Wahlniederlage von Sánchez",
           "platform": "rss"
         }
       ],
@@ -525,112 +537,25 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2026-11-29T15:55:36+00:00",
-      "last_seen": "2026-11-29T15:55:36+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1025
-    },
-    {
-      "id": "4ed4ae1019",
-      "title": "FC Bayern München: Uli Hoeneß relativiert Kimmichs Blackout und mahnt zur Ruhe",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-relativiert-kimmichs-blackout-und-mahnt-zur-ruhe-a-9aab5ff9-9a8f-40c1-8ee8-d8904621c2eb#ref=rss",
-          "headline": "FC Bayern München: Uli Hoeneß relativiert Kimmichs Blackout und mahnt zur Ruhe",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T15:54:00+00:00",
-      "last_seen": "2026-11-29T15:54:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "language": "de",
-      "resonance": 0.097
-    },
-    {
-      "id": "c3e58ed13d",
-      "title": "Kriminalität: Trio nach Geldautomatenaufbrüchen festgenommen",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/trio-nach-geldautomatenaufbruechen-festgenommen",
-          "headline": "Kriminalität: Trio nach Geldautomatenaufbrüchen festgenommen",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T15:50:04+00:00",
-      "last_seen": "2026-11-29T15:50:04+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "language": "de",
-      "resonance": 0.0837
-    },
-    {
-      "id": "aac3df97f5",
-      "title": "SS-Massaker in Italien: Gericht verurteilt Deutschland zu Millionen-Entschädigung",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/gericht-verurteilt-deutschland-zu-millionen-entschaedigung",
-          "headline": "SS-Massaker in Italien: Gericht verurteilt Deutschland zu Millionen-Entschädigung",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T15:48:28+00:00",
-      "last_seen": "2026-11-29T15:48:28+00:00",
+      "first_seen": "2026-11-29T22:33:43+00:00",
+      "last_seen": "2026-11-29T22:33:43+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
       "language": "de",
-      "resonance": 0.0783
+      "resonance": 0.164
     },
     {
-      "id": "0c723c0c98",
-      "title": "Wetteraussichten: Erster Adventssonntag in Hessen grau in grau - Glättegefahr",
+      "id": "6fd81dbcf4",
+      "title": "Feuerwehreinsatz: Brennender Spänebunker beschäftigt Feuerwehr",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-11/29/erster-adventssonntag-in-hessen-grau-in-grau",
-          "headline": "Wetteraussichten: Erster Adventssonntag in Hessen grau in grau - Glättegefahr",
+          "url": "https://www.zeit.de/news/2026-11/29/brennender-spaenebunker-beschaeftigt-feuerwehr",
+          "headline": "Feuerwehreinsatz: Brennender Spänebunker beschäftigt Feuerwehr",
           "platform": "rss"
         }
       ],
@@ -641,112 +566,176 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:46:49+00:00",
-      "last_seen": "2026-11-29T15:46:49+00:00",
+      "first_seen": "2026-11-29T22:32:59+00:00",
+      "last_seen": "2026-11-29T22:32:59+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.0727
+      "resonance": 0.1629
     },
     {
-      "id": "0b194af3c5",
-      "title": "Rodeln: Deutsches Team bei Heim-Weltcup in Winterberg erstmals sieglos seit 1997",
+      "id": "c829bb862c",
+      "title": "Kreis Lippe: Kirche in Bad Salzuflen steht in Flammen",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/sport/wintersport/rodeln-deutsches-team-bei-heim-weltcup-in-winterberg-erstmals-sieglos-seit-1997-a-cbd9b199-8c24-4216-81bb-f99580814b4f#ref=rss",
-          "headline": "Rodeln: Deutsches Team bei Heim-Weltcup in Winterberg erstmals sieglos seit 1997",
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-11/29/kirche-in-bad-salzuflen-steht-in-flammen",
+          "headline": "Kreis Lippe: Kirche in Bad Salzuflen steht in Flammen",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T15:46:00+00:00",
-      "last_seen": "2026-11-29T15:46:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.07
-    },
-    {
-      "id": "79212289c3",
-      "title": "Kinder fragen, die taz antwortet: Wie ist das Leben entstanden?",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "taz",
-          "url": "https://taz.de/Kinder-fragen-die-taz-antwortet/!6227860/",
-          "headline": "Kinder fragen, die taz antwortet: Wie ist das Leben entstanden?",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.55,
+        "mean": -0.3,
         "spread": 0.0,
         "left": 1,
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:46:00+00:00",
-      "last_seen": "2026-11-29T15:46:00+00:00",
+      "first_seen": "2026-11-29T22:30:03+00:00",
+      "last_seen": "2026-11-29T22:30:03+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "tech",
       "language": "de",
-      "resonance": 0.07
+      "resonance": 0.1585
     },
     {
-      "id": "133586fa7e",
-      "title": "Ex-Präsident der Philippinen: Brutaler Anti-Drogen-Krieg: Prozess gegen Duterte beginnt in Den Haag",
+      "id": "d9b34fc0f6",
+      "title": "Wahl in Spanien: Die Linke verliert ihre letzte Bastion in Europa",
       "signal_count": 1,
       "sources": [
+        {
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-pedro-sanchez-scheitert-die-rechten-uebernehmen-201728773.html",
+          "headline": "Wahl in Spanien: Die Linke verliert ihre letzte Bastion in Europa",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T22:29:26+00:00",
+      "last_seen": "2026-11-29T22:29:26+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.1576
+    },
+    {
+      "id": "e0ad4da25d",
+      "title": "Wahl in Spanien: Rechtes Lager aus PP und Vox siegt",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/wahl-in-spanien-rechtes-lager-aus-pp-und-vox-siegt-accg-201728153.html",
+          "headline": "Wahl in Spanien: Rechtes Lager aus PP und Vox siegt",
+          "platform": "rss"
+        },
         {
           "outlet": "n-tv",
-          "url": "https://www.n-tv.de/politik/Brutaler-Anti-Drogen-Krieg-Prozess-gegen-Duterte-beginnt-in-Den-Haag-id31591325.html",
-          "headline": "Ex-Präsident der Philippinen: Brutaler Anti-Drogen-Krieg: Prozess gegen Duterte beginnt in Den Haag",
+          "url": "https://www.n-tv.de/politik/Rechtes-Lager-triumphiert-bei-Wahl-in-Spanien-id31591696.html",
+          "headline": "SÃ¡nchez abgewÃ¤hlt: Rechtes Lager triumphiert bei Wahl in SpanienÂ",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
+        "mean": 0.1,
+        "spread": 0.1,
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:46:00+00:00",
-      "last_seen": "2026-11-29T15:46:00+00:00",
+      "first_seen": "2026-11-28T23:50:00+00:00",
+      "last_seen": "2026-11-29T22:08:20+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
       "language": "de",
-      "resonance": 0.07
+      "resonance": 0.1492
     },
     {
-      "id": "195691c55b",
-      "title": "Gastkommentar: Der SPD-Rentenentwurf wird den Ansprüchen nicht gerecht",
+      "id": "b2fa2ffd76",
+      "title": "Wahl in Israel: Gadi Eisenkot und Benjamin Netanyahu brechen Koalitionsgespräche ab",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/wahl-in-israel-gadi-eisenkot-und-benjamin-netanyahu-brechen-koalitionsgespraeche-ab-a-529380fe-f2a7-4400-8a03-0e5ab904eba5#ref=rss",
+          "headline": "Wahl in Israel: Gadi Eisenkot und Benjamin Netanyahu brechen Koalitionsgespräche ab",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T22:16:00+00:00",
+      "last_seen": "2026-11-29T22:16:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.1378
+    },
+    {
+      "id": "df35fd58ec",
+      "title": "„Zwei Fehlentscheidungen, Minimum“ – Kovac fühlt sich verpfiffen",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/sport/fussball/bundesliga/borussia-dortmund/article6b0c930f741a4ef94784cfe0/bvb-gegen-leverkusen-zwei-fehlentscheidungen-minimum-kovac-fuehlt-sich-verpfiffen.html",
+          "headline": "„Zwei Fehlentscheidungen, Minimum“ – Kovac fühlt sich verpfiffen",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-11-29T22:13:29+00:00",
+      "last_seen": "2026-11-29T22:13:29+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.1341
+    },
+    {
+      "id": "58e7d8c381",
+      "title": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-der-spd-rentenentwurf-wird-den-anspruechen-nicht-gerecht/100273443.html",
-          "headline": "Gastkommentar: Der SPD-Rentenentwurf wird den Ansprüchen nicht gerecht",
+          "url": "https://www.handelsblatt.com/politik/international/parlamentswahlen-rechtsruck-in-spanien-konservative-und-vox-vor-regierungsmehrheit/100273445.html",
+          "headline": "Parlamentswahlen: Rechtsruck in Spanien – Konservative und Vox vor Regierungsmehrheit",
           "platform": "rss"
         }
       ],
@@ -757,112 +746,83 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:44:57+00:00",
-      "last_seen": "2026-11-29T15:44:57+00:00",
+      "first_seen": "2026-11-29T22:02:22+00:00",
+      "last_seen": "2026-11-29T22:02:22+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "world",
+      "topic": "politics",
       "language": "de",
-      "resonance": 0.0665
+      "resonance": 0.1183
     },
     {
-      "id": "381dee2899",
-      "title": "Pressefreiheit in der Türkei: Medien im künstlichen Koma",
+      "id": "5d4aa441e9",
+      "title": "Streit im Hauseingang endet mit tödlichem Schuss",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "taz",
-          "url": "https://taz.de/Pressefreiheit-in-der-Tuerkei/!6227897/",
-          "headline": "Pressefreiheit in der Türkei: Medien im künstlichen Koma",
+          "outlet": "Welt",
+          "url": "https://www.welt.de/regionales/hamburg/article6b0c9ecb741a4ef94784d084/polizei-hamburg-streit-im-hauseingang-endet-mit-toedlichem-schuss.html",
+          "headline": "Streit im Hauseingang endet mit tödlichem Schuss",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.55,
+        "mean": 0.3,
         "spread": 0.0,
-        "left": 1,
+        "left": 0,
         "center": 0,
-        "right": 0
+        "right": 1
       },
-      "first_seen": "2026-11-29T15:44:00+00:00",
-      "last_seen": "2026-11-29T15:44:00+00:00",
+      "first_seen": "2026-11-29T22:01:43+00:00",
+      "last_seen": "2026-11-29T22:01:43+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.0633
+      "resonance": 0.1174
     },
     {
-      "id": "5b69e10522",
-      "title": "Afrika und der IStGH: Einmal Den Haag und zurück",
+      "id": "80751f81fa",
+      "title": "1:2 gegen Leverkusen: Dortmund nutzt die Schwäche des FC Bayern nicht aus",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "taz",
-          "url": "https://taz.de/Afrika-und-der-IStGH/!6234159/",
-          "headline": "Afrika und der IStGH: Einmal Den Haag und zurück",
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/borussia-dortmund-verliert-bundesliga-topspiel-gegen-bayer-leverkusen-201304536.html",
+          "headline": "1:2 gegen Leverkusen: Dortmund nutzt die Schwäche des FC Bayern nicht aus",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.55,
+        "mean": 0.2,
         "spread": 0.0,
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:42:00+00:00",
-      "last_seen": "2026-11-29T15:42:00+00:00",
+      "first_seen": "2026-11-29T21:35:00+00:00",
+      "last_seen": "2026-11-29T21:35:00+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.0566
+      "resonance": 0.0809
     },
     {
-      "id": "b78f9845cd",
-      "title": "Referendum in der Schweiz: Schweiz stimmt für Böllerverbot",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "taz",
-          "url": "https://taz.de/Referendum-in-der-Schweiz/!6234086/",
-          "headline": "Referendum in der Schweiz: Schweiz stimmt für Böllerverbot",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.55,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-11-29T15:41:00+00:00",
-      "last_seen": "2026-11-29T15:41:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0533
-    },
-    {
-      "id": "665b383bb6",
-      "title": "»Polizeiruf« heute mit Gisa Flake: »Stalker« über toxische Männlichkeit",
+      "id": "621dbd1167",
+      "title": "Fußball-Bundesliga: Bayer Leverkusen fügt Borussia Dortmund erste Saisonniederlage zu",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/kultur/tv/polizeiruf-heute-mit-gisa-flake-stalker-ueber-toxische-maennlichkeit-a-7517162d-df84-4ce2-a566-97c177fba43c#ref=rss",
-          "headline": "»Polizeiruf« heute mit Gisa Flake: »Stalker« über toxische Männlichkeit",
+          "url": "https://www.spiegel.de/sport/formel1/fussball-bundesliga-bayer-leverkusen-fuegt-borussia-dortmund-erste-saisonniederlage-zu-a-e2ee8575-6cb0-4a1f-b57e-62bd743881aa#ref=rss",
+          "headline": "Fußball-Bundesliga: Bayer Leverkusen fügt Borussia Dortmund erste Saisonniederlage zu",
           "platform": "rss"
         }
       ],
@@ -873,69 +833,145 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:40:00+00:00",
-      "last_seen": "2026-11-29T15:40:00+00:00",
+      "first_seen": "2026-11-29T21:17:00+00:00",
+      "last_seen": "2026-11-29T21:17:00+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "society",
+      "topic": "sport",
       "language": "de",
-      "resonance": 0.05
+      "resonance": 0.0575
     },
     {
-      "id": "a762d22366",
-      "title": "Millionen Menschen ohne Wahlrecht: Wer hier lebt, muss hier wählen können",
+      "id": "06cbfeb45c",
+      "title": "Alterssicherung: Union will Gesetzesentwurf zur Rente „grundlegend“ überarbeiten",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "taz",
-          "url": "https://taz.de/Millionen-Menschen-ohne-Wahlrecht-in-Deutschland-Wer-hier-lebt-muss-hier-waehlen-koennen/!6231374/",
-          "headline": "Millionen Menschen ohne Wahlrecht: Wer hier lebt, muss hier wählen können",
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html",
+          "headline": "Alterssicherung: Union will Gesetzesentwurf zur Rente „grundlegend“ überarbeiten",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.55,
+        "mean": 0.15,
         "spread": 0.0,
-        "left": 1,
-        "center": 0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-11-29T15:40:00+00:00",
-      "last_seen": "2026-11-29T15:40:00+00:00",
+      "first_seen": "2026-11-29T21:16:17+00:00",
+      "last_seen": "2026-11-29T21:16:17+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
       "language": "de",
+      "resonance": 0.0565
+    },
+    {
+      "id": "f4260571fb",
+      "title": "Drei Deutsche top dabei: Skirennläufer Grammel rast sensationell zum ersten Podest",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/sport/Skirennlaeufer-Grammel-rast-sensationell-zum-ersten-Podest-id31591806.html",
+          "headline": "Drei Deutsche top dabei: Skirennläufer Grammel rast sensationell zum ersten Podest",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T21:12:42+00:00",
+      "last_seen": "2026-11-29T21:12:42+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
+      "resonance": 0.052
+    },
+    {
+      "id": "d6e5a731e5",
+      "title": "Betrifft Kinder und Jugendliche: Königin Camilla macht auf wachsendes Problem aufmerksam",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/leute/Koenigin-Camilla-macht-auf-wachsendes-Problem-aufmerksam-id31591758.html",
+          "headline": "Betrifft Kinder und Jugendliche: Königin Camilla macht auf wachsendes Problem aufmerksam",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-11-29T21:11:07+00:00",
+      "last_seen": "2026-11-29T21:11:07+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
       "resonance": 0.05
     }
   ],
   "edges": [
     {
-      "source": "148b73187f",
-      "target": "cb7de720c6",
-      "weight": 0.141,
+      "source": "433d5a37ab",
+      "target": "47e254aacc",
+      "weight": 0.455,
       "type": "thematic"
     },
     {
-      "source": "5aaca17dd2",
-      "target": "b78f9845cd",
-      "weight": 0.923,
+      "source": "97f8eb115f",
+      "target": "0d6f211562",
+      "weight": 0.201,
       "type": "thematic"
     },
     {
-      "source": "04ddbfa586",
-      "target": "0354379585",
-      "weight": 0.555,
+      "source": "7b3ba3feba",
+      "target": "0040f0b52a",
+      "weight": 0.731,
       "type": "thematic"
     },
     {
-      "source": "c3e58ed13d",
-      "target": "195691c55b",
-      "weight": 0.011,
+      "source": "47e254aacc",
+      "target": "28a27c5d4e",
+      "weight": 0.199,
+      "type": "thematic"
+    },
+    {
+      "source": "d9b34fc0f6",
+      "target": "e0ad4da25d",
+      "weight": 0.151,
+      "type": "thematic"
+    },
+    {
+      "source": "e0ad4da25d",
+      "target": "58e7d8c381",
+      "weight": 0.281,
+      "type": "thematic"
+    },
+    {
+      "source": "80751f81fa",
+      "target": "621dbd1167",
+      "weight": 0.158,
       "type": "thematic"
     }
   ],

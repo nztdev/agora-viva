@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
@@ -133,22 +134,31 @@ html[data-theme="light"] .set-opt.on{border-color:rgba(10,138,106,0.4);backgroun
 html,body{width:100%;height:100%;background:var(--bg);color:var(--text);font-family:'Syne',sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
 
 /* ── LAYERS ── */
-#bgc{position:fixed;inset:0;z-index:0;pointer-events:none}
-#field-layer{position:fixed;inset:0;z-index:1}
-#node-canvas{position:fixed;inset:0;z-index:2;pointer-events:none}
-#globe-layer{position:fixed;inset:0;z-index:1;display:none}
+#bgc{position:fixed;inset:0;z-index:0;pointer-events:none;transition:opacity .8s}
+#bgc.off{opacity:0 !important}
+#field-layer{position:fixed;inset:0;z-index:1;transition:opacity .45s}
+#node-canvas{position:fixed;inset:0;z-index:2;pointer-events:none;transition:opacity .45s}
+/* The globe is persistent. It sits behind the field (z-index 0). In HUD state it is a dim,
+   non-interactive backdrop; body.globe-mode hides the HUD and makes the globe interactive. */
+#globe-layer{position:fixed;inset:0;z-index:0;opacity:0;pointer-events:none;will-change:opacity}
+body.globe-mode #globe-layer{pointer-events:auto}
+body.globe-mode #field-layer,body.globe-mode #node-canvas{opacity:0;pointer-events:none}
+body.globe-mode #legend{opacity:0}
+body.globe-mode .fb.on{color:var(--muted);border-color:transparent}
 
 /* ── HEADER ── */
-#hdr{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:flex-start;justify-content:space-between;padding:18px 22px;background:linear-gradient(to bottom,var(--bg) 50%,transparent);pointer-events:none}
-#brand{pointer-events:none}
-#wordmark{font-size:14px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--text);line-height:1}
+/* Header: two rows. Row 1 = wordmark + buttons. Row 2 = tagline (left) + live status (right).
+   Keeping the status out of row 1 stops it competing with the wordmark for width. */
+#hdr{position:fixed;top:0;left:0;right:0;z-index:200;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:4px;padding:18px 22px 14px;background:linear-gradient(to bottom,var(--bg) 50%,transparent);pointer-events:none}
+#wordmark{font-size:14px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--text);line-height:1;white-space:nowrap}
 #wordmark em{color:var(--accent);font-style:normal}
-#tagline{font-size:9px;color:var(--muted);font-family:'DM Mono',monospace;letter-spacing:0.08em;margin-top:3px}
-#hdr-right{display:flex;align-items:center;gap:12px;pointer-events:all}
-#live{display:flex;align-items:center;gap:7px}
+#hdr-btns{display:flex;align-items:center;gap:8px;pointer-events:all}
+#hdr-sub{grid-column:1 / -1;display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+#tagline{font-size:9px;color:var(--muted);font-family:'DM Mono',monospace;letter-spacing:0.08em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#live{display:flex;align-items:center;gap:7px;flex-shrink:0;pointer-events:all}
 .ldot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0;animation:ldot 2.4s ease-in-out infinite}
 @keyframes ldot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.3;transform:scale(0.6)}}
-#ltext{font-size:9px;color:var(--muted);font-family:'DM Mono',monospace}
+#ltext{font-size:9px;color:var(--muted);font-family:'DM Mono',monospace;white-space:nowrap}
 #src-btn{background:none;border:1px solid var(--border);color:var(--muted);width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:13px;display:flex;align-items:center;justify-content:center;transition:all 0.2s;-webkit-tap-highlight-color:transparent}
 #src-btn:hover,#src-btn.on{border-color:rgba(74,244,194,0.35);color:var(--accent)}
 
@@ -252,7 +262,7 @@ svg#graph{width:100%;height:100%;overflow:visible}
 #globe-tip-res{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent)}
 
 /* ── COUNTRY SELECTOR ── */
-#country-bar{position:fixed;top:56px;left:0;right:0;z-index:190;display:flex;justify-content:center;padding:6px 16px;pointer-events:none;transition:opacity 0.3s}
+#country-bar{position:fixed;top:68px;left:0;right:0;z-index:190;display:flex;justify-content:center;padding:6px 16px;pointer-events:none;transition:opacity 0.3s}
 #country-wrap{display:flex;align-items:center;gap:8px;background:var(--panel-bg);border:1px solid var(--border);border-radius:30px;padding:5px 8px 5px 12px;pointer-events:all;backdrop-filter:blur(12px)}
 #country-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 #country-select{background:none;border:none;color:var(--accent);font-family:'DM Mono',monospace;font-size:10px;cursor:pointer;outline:none;padding:0 20px 0 6px;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%234af4c2' opacity='.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 2px center}
@@ -375,14 +385,14 @@ svg#graph{width:100%;height:100%;overflow:visible}
 </div>
 
 <div id="hdr">
-  <div id="brand">
-    <div id="wordmark">Agora <em>Viva</em></div>
-    <div id="tagline">the field is alive · v0.1</div>
-  </div>
-  <div id="hdr-right">
+  <div id="wordmark">Agora <em>Viva</em></div>
+  <div id="hdr-btns">
     <button id="search-btn" title="Search" onclick="toggleSearch()">⌕</button>
     <button id="settings-btn" title="Settings" onclick="toggleSettings()">⚙</button>
     <button id="src-btn" title="Sources" onclick="toggleSources()">◉</button>
+  </div>
+  <div id="hdr-sub">
+    <div id="tagline">the field is alive · v0.1</div>
     <div id="live"><div class="ldot"></div><span id="ltext">connecting…</span></div>
   </div>
 </div>
@@ -418,6 +428,13 @@ svg#graph{width:100%;height:100%;overflow:visible}
     <div class="set-toggle">
       <button class="set-opt on" data-seen="on" onclick="setSeenMode('on')">on</button>
       <button class="set-opt" data-seen="off" onclick="setSeenMode('off')">off</button>
+    </div>
+  </div>
+  <div class="set-row">
+    <span class="set-label">Ambient globe</span>
+    <div class="set-toggle">
+      <button class="set-opt on" data-ambient="on" onclick="setAmbient('on')">on</button>
+      <button class="set-opt" data-ambient="off" onclick="setAmbient('off')">off</button>
     </div>
   </div>
 </div>
@@ -521,7 +538,6 @@ svg#graph{width:100%;height:100%;overflow:visible}
 </div>
 
 <!-- THREE.JS -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
 <script>
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -551,21 +567,6 @@ const TOPIC_COLORS = {
   sport:'#4a9ef4', world:'#9aa8bc',
 };
 
-// Region → [lat, lng] centroids
-// Spread deliberately across all hemispheres so nodes don't cluster
-const REGION_COORDS = {
-  'Global':        null,          // special: distribute across globe using seed
-  'Americas':      [ 10, -80],
-  'North America': [ 45,-100],
-  'South America': [-15, -60],
-  'Europe':        [ 52,  15],
-  'Middle East':   [ 30,  42],
-  'Asia':          [ 35,  95],
-  'East Asia':     [ 35, 115],
-  'South Asia':    [ 22,  80],
-  'Africa':        [  2,  22],
-  'Oceania':       [-28, 135],
-};
 
 // ── STATE ─────────────────────────────────────────────────────────────────────
 let nodes=[], edges=[], fnodes=[], fedges=[];
@@ -597,6 +598,7 @@ function initBg(){
   }));
 }
 function drawBg(){
+  if(!bgActive){ requestAnimationFrame(drawBg); return; }
   bgx.clearRect(0,0,W,H);
   particles.forEach(p=>{
     p.x+=p.vx; p.y+=p.vy;
@@ -626,7 +628,6 @@ function nr(n){return 5+(n.resonance||0)*40;}
 function showLabel(n){return (n.resonance||0)>0.32;}
 
 function drawNodes(){
-  if(viewMode!=='field') return;
   nx.clearRect(0,0,nc.width,nc.height);
   nx.save();nx.scale(DPR,DPR);
 
@@ -643,13 +644,12 @@ function drawNodes(){
     if(outletDimmed||searchDimmed){
       nx.globalAlpha=0.12;
     } else if(isSeen){
-      // Seen: desaturate by reducing alpha and switching to greyscale colours
+      // Seen: desaturate with reduced alpha and an explicit grey fill (below). Deliberately NOT
+      // ctx.filter='grayscale(1)': it forces a very slow raster path (4x fewer frames in testing)
+      // and Safari doesn't support it, so it added cost with no visible effect.
       nx.globalAlpha=0.38;
-      // Apply greyscale filter via canvas filter if supported
-      if(typeof nx.filter!=='undefined') nx.filter='grayscale(1)';
     } else {
       nx.globalAlpha=1;
-      if(typeof nx.filter!=='undefined') nx.filter='none';
     }
 
     const col=currentNodeColors(res);
@@ -688,7 +688,6 @@ function drawNodes(){
       nx.beginPath();nx.arc(p.x,p.y,r,0,Math.PI*2);nx.fillStyle=hg;nx.fill();
     }
     nx.globalAlpha=1;
-    if(typeof nx.filter!=='undefined') nx.filter='none';
   });
   nx.restore();
 }
@@ -755,17 +754,29 @@ function makeLines(title,maxC){
 }
 
 // ── FIELD RENDER ──────────────────────────────────────────────────────────────
+let fieldPaused=false, fieldDirty=false;
+
 function renderField(){
-  if(af)cancelAnimationFrame(af);
   alpha=ALPHA_START;initPos();
   for(let i=0;i<220;i++)tick();
   alpha=ALPHA_START;
   drawSVGLayer();initNC();
+  startFieldLoop();
+}
+function startFieldLoop(){
+  if(af)cancelAnimationFrame(af);
   (function loop(){
     if(alpha>ALPHA_MIN)tick();
     updateSVGPositions();drawNodes();
     af=requestAnimationFrame(loop);
   })();
+}
+// While the globe is in front, the field is invisible: stop simulating it, and rebuild it on
+// return only if its data changed in the meantime.
+function pauseField(){ fieldPaused=true; if(af){cancelAnimationFrame(af);af=null;} }
+function resumeField(){
+  fieldPaused=false;
+  if(fieldDirty){ fieldDirty=false; renderField(); } else startFieldLoop();
 }
 
 function edgeOp(w){return 0.18+w*0.37;}
@@ -853,17 +864,40 @@ function updateSVGPositions(){
 }
 
 // ═══════════════════════════════════════════════════════════════════════════════
-// GLOBE VIEW
+// GLOBE — one persistent globe behind the whole interface
 // ═══════════════════════════════════════════════════════════════════════════════
-
-let globeScene,globeCamera,globeRenderer,globeMesh,globeAf;
-let globeNodes=[];   // {node, mesh, lat, lng}
-let isDragging=false,lastTouch={x:0,y:0};
-let globeQuat=new THREE.Quaternion();
-let globeAutoRotate=true;
-let globeTipNode=null;
+// Created once, lazily, after the field has rendered. Two states share it:
+//   viewMode 'field' = HUD state     — a dim, slowly turning backdrop; not interactive
+//   viewMode 'globe' = explore state — the HUD fades out, the globe comes forward and the
+//                                      country markers appear
+// viewT eases 0→1 between the two and drives camera distance, canvas opacity and marker fade.
 
 const GLOBE_R=1.0;
+const HUD_GLOBE_MODE='center';   // 'center' = orb behind the field | 'rise' = large globe rising from the bottom edge
+const AMBIENT_PERIOD_S=270;      // seconds for one full turn of the backdrop (4.5 min)
+const HUD_FRAME_MS=1000/30;      // backdrop renders at ~30fps; explore state runs at display rate
+const ZOOM_MIN=1.6, ZOOM_MAX=7.5;
+const IDLE_RESUME_MS=3000;       // ambient turning resumes this long after the last touch
+
+// Country markers
+const MARKER_BASE=0.12;                    // sprite size (world units) at the reference distance
+const MARKER_REF_DIST=2.8-GLOBE_R*1.06;    // reference camera distance to a marker
+const MARKER_FADE=0.25;                    // cosine range over which a marker fades at the limb
+const TAP_MIN_FACE=0.45;                   // a marker must be at least this visible to be tappable
+
+let globeScene,globeCamera,globeRenderer,globeMesh,globeGroup;
+let globeAf=null, globeNodes=[], globeQuat=null;
+let globeReady=false, globeFailed=false, globeShown=false, shownAt=0;
+let isDragging=false, lastInteract=0, globeFocus=null;
+let viewT=0;                                 // 0 = HUD backdrop, 1 = explore
+let exploreZ=5.5, userZoomed=false;          // camera distance in explore state (user-adjustable)
+let ambientOn=true, lastRender=0, navigating=false;
+let _q,_Y,_v1,_v2,_cv;                       // scratch objects, created with the globe
+const REDUCED_MOTION=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t);};
+const TAN_HALF_FOV=Math.tan(22.5*Math.PI/180);   // camera fov is 45° vertical
 
 function latLngToVec3(lat,lng,r){
   const phi=(90-lat)*Math.PI/180;
@@ -875,326 +909,381 @@ function latLngToVec3(lat,lng,r){
   );
 }
 
-function nodeLatLng(n){
-  const regions=(n.geo_regions||[]).filter(r=>r!=='Global');
-  // Deterministic pseudo-random from node id — stable across view switches
-  const seed=n.id.split('').reduce((a,c)=>a+c.charCodeAt(0),0);
-  // Hash into a wider, more uniform spread across the globe
-  const h1=((seed*2654435761)>>>0)/4294967295; // 0–1
-  const h2=((seed*2246822519)>>>0)/4294967295; // 0–1
-  const globalLat=(h1*140)-70;   // −70 to +70
-  const globalLng=(h2*360)-180;  // −180 to +180
-
-  // Jitter: ±12° lat, ±18° lng — enough to separate nodes in same region
-  const h3=((seed*3266489917)>>>0)/4294967295;
-  const h4=((seed*668265263 )>>>0)/4294967295;
-  const jLat=(h3-0.5)*24;
-  const jLng=(h4-0.5)*36;
-
-  // No specific regions (or only 'Global') → spread across globe
-  if(!regions.length) return[globalLat, globalLng];
-
-  let latSum=0,lngSum=0,count=0;
-  regions.forEach(r=>{
-    const c=REGION_COORDS[r];
-    if(c){latSum+=c[0];lngSum+=c[1];count++;}
-  });
-  // No recognised region coords → global spread
-  if(!count) return[globalLat, globalLng];
-
-  return[latSum/count+jLat, lngSum/count+jLng];
+// Orientation that brings (lat,lng) to face the camera with north up: yaw about Y, then pitch about X.
+function quatFacing(lat,lng){
+  const qy=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),(-90-lng)*Math.PI/180);
+  const qx=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1,0,0),lat*Math.PI/180);
+  return qx.multiply(qy);
 }
 
-// globeGroup is the single parent that holds the sphere, nodes, and halos.
-// Rotating globeGroup rotates everything together — nodes always stick to the surface.
-let globeGroup=null;
+// Camera distance at which the whole globe fits the shorter screen side (with a small margin).
+function fitZ(){
+  const a=Math.min(W/H,1);
+  return GLOBE_R/Math.sin(Math.atan(0.92*a*TAN_HALF_FOV));
+}
+
+// Framing of the backdrop globe in HUD state: camera distance and vertical offset of the globe.
+function hudFraming(){
+  if(HUD_GLOBE_MODE==='rise'){
+    const a=Math.min(W/H,1);
+    const z=GLOBE_R/Math.sin(Math.atan(1.3*a*TAN_HALF_FOV));   // ~1.3x screen width, cropped by the edges
+    return {z, y:-0.55*z*TAN_HALF_FOV};                        // centre sits low: the globe rises from the bottom edge
+  }
+  return {z:fitZ(), y:0};
+}
+const hudOpacity=()=>document.documentElement.getAttribute('data-theme')==='light'?0.20:0.42;
+
+// How directly a surface point faces the camera: 0 = on/over the horizon (hidden), 1 = comfortably
+// on the near side. cosT = cosine of the angle between the point's direction and the direction from
+// the globe's centre to the camera; the horizon is at cos = R/d.
+function facingT(cosT,horizon){return clamp((cosT-horizon)/MARKER_FADE,0,1);}
+
+function markerTexture(cc,m){
+  const size=128, fc=document.createElement('canvas');
+  fc.width=size; fc.height=size;
+  const fx=fc.getContext('2d');
+  const disc=()=>{
+    fx.fillStyle='rgb(7,9,13)';
+    fx.beginPath(); fx.arc(size/2,size/2,size/2,0,Math.PI*2); fx.fill();
+    fx.strokeStyle='rgba(74,244,194,0.8)'; fx.lineWidth=7;
+    fx.beginPath(); fx.arc(size/2,size/2,size/2-4,0,Math.PI*2); fx.stroke();
+  };
+  disc();
+  // Flag emoji, drawn in the disc's own colour: where the platform has no flag glyphs (Windows)
+  // this draws invisible letters, the centre pixel stays unchanged and we fall back to the code.
+  fx.font=`${size*0.50}px serif`; fx.textAlign='center'; fx.textBaseline='middle';
+  fx.fillText(m.flag,size/2,size/2+2);
+  const px=fx.getImageData(size/2,size/2,1,1).data;
+  if(px[0]===7&&px[1]===9&&px[2]===13){
+    fx.clearRect(0,0,size,size); disc();
+    fx.fillStyle='#4af4c2'; fx.font=`bold ${size*0.30}px monospace`;
+    fx.fillText(cc.toUpperCase(),size/2,size/2+1);
+  }
+  return new THREE.CanvasTexture(fc);
+}
+
+// three.js (~600KB) is loaded on demand so it never delays the first paint of the field.
+function loadThree(){
+  if(window.THREE) return Promise.resolve();
+  if(!loadThree._p){
+    loadThree._p=new Promise((res,rej)=>{
+      const s=document.createElement('script');
+      s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+      s.onload=()=>res();
+      s.onerror=()=>rej(new Error('three.js failed to load'));
+      document.head.appendChild(s);
+    });
+  }
+  return loadThree._p;
+}
+
+function ensureGlobe(){
+  if(globeReady) return Promise.resolve();
+  if(!ensureGlobe._p){
+    ensureGlobe._p=loadThree()
+      .then(()=>{ if(!globeReady) initGlobe(); })
+      .catch(e=>{ console.warn('Globe unavailable:',e.message); globeFailed=true; loadThree._p=null; })
+      .finally(()=>{ ensureGlobe._p=null; });
+  }
+  return ensureGlobe._p;
+}
+
+function scheduleGlobeInit(){
+  if(ambientOn&&!globeReady&&!globeFailed) setTimeout(()=>ensureGlobe(),600);
+}
 
 function initGlobe(){
   const canvas=document.getElementById('globe-canvas');
-  W=window.innerWidth; H=window.innerHeight;
+  _q=new THREE.Quaternion(); _Y=new THREE.Vector3(0,1,0);
+  _v1=new THREE.Vector3(); _v2=new THREE.Vector3(); _cv=new THREE.Vector3();
+  globeQuat=quatFacing(30,-20);
 
   globeScene=new THREE.Scene();
   globeCamera=new THREE.PerspectiveCamera(45,W/H,0.1,100);
-  globeCamera.position.z=2.8;
-
   globeRenderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
-  globeRenderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-  globeRenderer.setSize(W,H);
+  globeRenderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
   globeRenderer.setClearColor(0x000000,0);
 
-  // Lighting — fixed in scene, not part of globeGroup
+  // Lighting — fixed in the scene, not part of globeGroup
   globeScene.add(new THREE.AmbientLight(0xffffff,0.5));
-  const sun=new THREE.DirectionalLight(0xfff5e0,1.1);
-  sun.position.set(5,3,5); globeScene.add(sun);
-  const fill=new THREE.DirectionalLight(0x4af4c2,0.18);
-  fill.position.set(-5,-3,-5); globeScene.add(fill);
+  const sun=new THREE.DirectionalLight(0xfff5e0,1.1); sun.position.set(5,3,5); globeScene.add(sun);
+  const fill=new THREE.DirectionalLight(0x4af4c2,0.18); fill.position.set(-5,-3,-5); globeScene.add(fill);
 
-  // FIX 1: Single parent group — everything that should rotate lives here
+  // Everything that rotates with the earth is a child of this group
   globeGroup=new THREE.Group();
   globeScene.add(globeGroup);
 
-  // FIX 2: Earth texture from NASA Blue Marble (public domain, CDN-hosted)
+  const markShown=()=>{
+    if(!globeShown){ globeShown=true; shownAt=performance.now(); updateBgParticles(); }
+  };
+  const base='https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/textures/planets/';
   const loader=new THREE.TextureLoader();
-  const earthTex=loader.load(
-    'https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/textures/planets/earth_atmos_2048.jpg',
-    ()=>{},(p)=>{},(err)=>{
-      // Fallback: procedural dark-ocean look if texture fails to load
-      globeMesh.material.color.setHex(0x1a3a5c);
-      globeMesh.material.needsUpdate=true;
-    }
+  const earthTex=loader.load(base+'earth_atmos_2048.jpg',markShown,undefined,()=>{
+    // Texture failed: plain dark-blue sphere rather than a black one
+    globeMesh.material.map=null; globeMesh.material.color.setHex(0x1a3a5c);
+    globeMesh.material.needsUpdate=true; markShown();
+  });
+  // earth_normal_2048.jpg is a tangent-space NORMAL map (not a bump map)
+  const normalTex=loader.load(base+'earth_normal_2048.jpg');
+  const specTex=loader.load(base+'earth_specular_2048.jpg');
+
+  globeMesh=new THREE.Mesh(
+    new THREE.SphereGeometry(GLOBE_R,64,64),
+    new THREE.MeshPhongMaterial({
+      map:earthTex,
+      normalMap:normalTex, normalScale:new THREE.Vector2(0.55,0.55),
+      specularMap:specTex, specular:new THREE.Color(0x2a3440), shininess:34,
+    })
   );
-  const bumpTex=loader.load('https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/textures/planets/earth_normal_2048.jpg');
-  const specTex=loader.load('https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/textures/planets/earth_specular_2048.jpg');
+  globeGroup.add(globeMesh);
 
-  const geo=new THREE.SphereGeometry(GLOBE_R,64,64);
-  const mat=new THREE.MeshPhongMaterial({
-    map:earthTex,
-    bumpMap:bumpTex, bumpScale:0.012,
-    specularMap:specTex,
-    specular:new THREE.Color(0x4af4c2),
-    shininess:18,
-  });
-  globeMesh=new THREE.Mesh(geo,mat);
-  globeGroup.add(globeMesh);  // ← child of group, not scene
+  // Atmosphere rim
+  globeGroup.add(new THREE.Mesh(
+    new THREE.SphereGeometry(GLOBE_R*1.04,32,32),
+    new THREE.MeshPhongMaterial({color:0x4af4c2,transparent:true,opacity:0.07,side:THREE.BackSide})
+  ));
 
-  // Subtle atmosphere glow (BackSide so it wraps the sphere)
-  const atmGeo=new THREE.SphereGeometry(GLOBE_R*1.04,32,32);
-  const atmMat=new THREE.MeshPhongMaterial({
-    color:0x4af4c2,transparent:true,opacity:0.07,side:THREE.BackSide
-  });
-  globeGroup.add(new THREE.Mesh(atmGeo,atmMat));
-
-  // Place nodes — two modes:
-  // 1. Global (no country): show country markers, each tappable to enter national field
-  // 2. National (country selected): show event nodes as before
+  // One marker per supported country. Sprites always face the camera; a separate invisible
+  // sphere is the raycast target (sprites are not reliably raycast in r128).
   globeNodes=[];
+  Object.entries(COUNTRY_MARKERS).forEach(([cc,m])=>{
+    const sprite=new THREE.Sprite(new THREE.SpriteMaterial({
+      map:markerTexture(cc,m),transparent:true,depthTest:false,opacity:0
+    }));
+    sprite.scale.set(MARKER_BASE,MARKER_BASE,1);
+    sprite.position.copy(latLngToVec3(m.lat,m.lng,GLOBE_R*1.06));
+    sprite.visible=false;
+    globeGroup.add(sprite);
 
-  if(!currentCountry){
-    // GLOBE NAVIGATION MODE — one marker per supported country
-    Object.entries(COUNTRY_MARKERS).forEach(([cc,m])=>{
-      // Draw marker on canvas — flag emoji with country code fallback
-      const size=128;
-      const fc=document.createElement('canvas');
-      fc.width=size; fc.height=size;
-      const fx=fc.getContext('2d');
-      // Background circle
-      fx.fillStyle=document.documentElement.getAttribute('data-theme')==='light'?'rgba(240,242,245,0.9)':'rgba(7,9,13,0.9)';
-      fx.beginPath(); fx.arc(size/2,size/2,size/2,0,Math.PI*2); fx.fill();
-      // Accent border
-      fx.strokeStyle='rgba(74,244,194,0.8)';
-      fx.lineWidth=7;
-      fx.beginPath(); fx.arc(size/2,size/2,size/2-4,0,Math.PI*2); fx.stroke();
-      // Try flag emoji first, detect if it rendered as coloured pixels
-      fx.font=`${size*0.50}px serif`;
-      fx.textAlign='center'; fx.textBaseline='middle';
-      fx.fillText(m.flag, size/2, size/2+2);
-      // Check if emoji rendered (coloured pixels) or fell back to text
-      const px=fx.getImageData(size/2,size/2,1,1).data;
-      const emojiRendered=(px[0]!==7||px[1]!==9||px[2]!==13); // not background color
-      if(!emojiRendered){
-        // Fallback: clear and draw country code in accent color
-        fx.clearRect(0,0,size,size);
-        fx.fillStyle=document.documentElement.getAttribute('data-theme')==='light'?'rgba(240,242,245,0.9)':'rgba(7,9,13,0.9)';
-        fx.beginPath(); fx.arc(size/2,size/2,size/2,0,Math.PI*2); fx.fill();
-        fx.strokeStyle='rgba(74,244,194,0.8)';
-        fx.lineWidth=7;
-        fx.beginPath(); fx.arc(size/2,size/2,size/2-4,0,Math.PI*2); fx.stroke();
-        fx.fillStyle='#4af4c2';
-        fx.font=`bold ${size*0.30}px monospace`;
-        fx.textAlign='center'; fx.textBaseline='middle';
-        fx.fillText(cc.toUpperCase(), size/2, size/2+1);
-      }
+    const hitMesh=new THREE.Mesh(
+      new THREE.SphereGeometry(0.075,8,8),
+      new THREE.MeshBasicMaterial({transparent:true,opacity:0})
+    );
+    hitMesh.position.copy(sprite.position);
+    globeGroup.add(hitMesh);
 
-      const tex=new THREE.CanvasTexture(fc);
-      // Use Sprite instead of sphere mesh — sprites always face the camera
-      // so the flag/code is always readable regardless of globe rotation
-      const spriteMat=new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false});
-      const sprite=new THREE.Sprite(spriteMat);
-      const spriteScale=0.18;
-      sprite.scale.set(spriteScale,spriteScale,1);
-      sprite.position.copy(latLngToVec3(m.lat,m.lng,GLOBE_R*1.06));
-      globeGroup.add(sprite);
+    const halo=new THREE.Mesh(
+      new THREE.SphereGeometry(0.055,8,8),
+      new THREE.MeshBasicMaterial({color:0x4af4c2,transparent:true,opacity:0})
+    );
+    halo.position.copy(latLngToVec3(m.lat,m.lng,GLOBE_R*1.01));
+    halo.visible=false;
+    globeGroup.add(halo);
 
-      // Invisible hit sphere at same position for raycasting (sprites aren't raycasted reliably)
-      const hitMesh=new THREE.Mesh(
-        new THREE.SphereGeometry(0.07,8,8),
-        new THREE.MeshBasicMaterial({transparent:true,opacity:0})
-      );
-      hitMesh.position.copy(latLngToVec3(m.lat,m.lng,GLOBE_R*1.06));
-      globeGroup.add(hitMesh);
-
-      // Subtle pulse halo behind sprite
-      const halo=new THREE.Mesh(
-        new THREE.SphereGeometry(0.055,8,8),
-        new THREE.MeshBasicMaterial({color:0x4af4c2,transparent:true,opacity:0.10})
-      );
-      halo.position.copy(latLngToVec3(m.lat,m.lng,GLOBE_R*1.01));
-      globeGroup.add(halo);
-
-      globeNodes.push({
-        node:{id:cc,title:m.name,_isCountryMarker:true,_cc:cc,resonance:0.7},
-        mesh:hitMesh,lat:m.lat,lng:m.lng
-      });
+    globeNodes.push({
+      node:{id:cc,title:m.name,_isCountryMarker:true,_cc:cc},
+      mesh:hitMesh,sprite,halo,hitMesh,
+      dir:latLngToVec3(m.lat,m.lng,1).normalize(),faceT:0
     });
-  } else {
-    // NATIONAL EVENT MODE — show events from loaded national data
-    fnodes.forEach(n=>{
-      const[lat,lng]=nodeLatLng(n);
-      const res=n.resonance||0;
-      const nodeR=0.018+res*0.052;
-      const col=res>0.6?0x4af4c2:res>0.32?0xb09dfc:0x88a0b8;
-
-      const nMesh=new THREE.Mesh(
-        new THREE.SphereGeometry(nodeR,12,12),
-        new THREE.MeshPhongMaterial({color:col,emissive:col,emissiveIntensity:0.5,shininess:60})
-      );
-      nMesh.position.copy(latLngToVec3(lat,lng,GLOBE_R*1.014));
-      globeGroup.add(nMesh);
-
-      if(res>0.35){
-        const halo=new THREE.Mesh(
-          new THREE.SphereGeometry(nodeR*2.4,8,8),
-          new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:0.14})
-        );
-        halo.position.copy(nMesh.position);
-        globeGroup.add(halo);
-      }
-
-      const spike=new THREE.Mesh(
-        new THREE.CylinderGeometry(nodeR*0.3,nodeR*0.3,nodeR*3,6),
-        new THREE.MeshBasicMaterial({color:col,transparent:true,opacity:0.5})
-      );
-      spike.position.copy(nMesh.position);
-      spike.lookAt(0,0,0); spike.rotateX(Math.PI/2);
-      globeGroup.add(spike);
-
-      globeNodes.push({node:n,mesh:nMesh,lat,lng});
-    });
-  }
+  });
 
   setupGlobeInteraction(canvas);
-  animateGlobe();
+  globeReady=true;
+  resizeGlobe();
+  updateBgParticles();
+  startGlobeLoop();
 }
 
-function animateGlobe(){
-  if(viewMode!=='globe') return;
-  globeAf=requestAnimationFrame(animateGlobe);
-  // FIX: rotate the GROUP, not individual meshes — everything moves together
-  if(globeAutoRotate&&!isDragging){
-    const rot=new THREE.Quaternion();
-    rot.setFromAxisAngle(new THREE.Vector3(0,1,0),0.0012);
-    globeQuat.premultiply(rot);
+function resizeGlobe(){
+  if(!globeRenderer) return;
+  globeRenderer.setSize(W,H);
+  globeCamera.aspect=W/H;
+  globeCamera.updateProjectionMatrix();
+  if(!userZoomed) exploreZ=clamp(fitZ(),3,ZOOM_MAX);
+}
+
+function startGlobeLoop(){
+  if(globeAf||!globeReady) return;
+  lastRender=performance.now();
+  globeAf=requestAnimationFrame(globeLoop);
+}
+function stopGlobeLoop(){
+  if(globeAf){ cancelAnimationFrame(globeAf); globeAf=null; }
+}
+
+function globeLoop(now){
+  globeAf=requestAnimationFrame(globeLoop);
+  const target=viewMode==='globe'?1:0;
+
+  // Backdrop only (HUD state, fully settled): render at ~30fps to spare the battery
+  if(viewT===target&&target===0&&now-lastRender<HUD_FRAME_MS) return;
+  const dt=clamp((now-lastRender)/1000,0,0.1);   // clamped so a backgrounded tab doesn't leap on return
+  lastRender=now;
+
+  // Ease between HUD and explore state (frame-rate independent)
+  viewT+=(target-viewT)*(REDUCED_MOTION?1:1-Math.exp(-dt*6));
+  if(Math.abs(target-viewT)<0.002) viewT=target;
+
+  const layer=document.getElementById('globe-layer');
+
+  // Ambient backdrop switched off and HUD fully back → stop rendering altogether
+  if(!ambientOn&&target===0&&viewT===0){ layer.style.opacity=0; stopGlobeLoop(); return; }
+
+  // ── rotation ──
+  if(globeFocus){
+    const f=globeFocus, p=clamp((now-f.t0)/f.dur,0,1);
+    const e=p<0.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;      // ease-in-out cubic
+    globeQuat.copy(f.from).slerp(f.to,e);
+    if(p>=1) globeFocus=null;
+  } else if(!isDragging&&!REDUCED_MOTION){
+    // HUD: turn slowly, unless a national edition is open (then the globe stays parked on it).
+    // Explore: turn slowly once the user has left it alone for a moment.
+    const turning=viewMode==='globe'?(performance.now()-lastInteract>IDLE_RESUME_MS):(ambientOn&&!currentCountry);
+    if(turning){
+      _q.setFromAxisAngle(_Y,(2*Math.PI/AMBIENT_PERIOD_S)*dt);
+      globeQuat.premultiply(_q);
+    }
   }
+  globeQuat.normalize();
   globeGroup.quaternion.copy(globeQuat);
+
+  // ── camera framing: HUD framing ↔ explore framing ──
+  const hf=hudFraming();
+  const z=hf.z+(exploreZ-hf.z)*viewT;
+  const gy=hf.y*(1-viewT);
+  globeCamera.position.set(0,0,z);
+  globeGroup.position.y=gy;
+  _cv.set(0,-gy,z);                       // globe centre → camera
+  const d=_cv.length();
+  _cv.divideScalar(d);
+  const horizon=GLOBE_R/d;
+
+  // ── canvas opacity: fade in once the textures are ready; dim in HUD, full in explore ──
+  const fade=globeShown?clamp((now-shownAt)/900,0,1):0;
+  const hud=ambientOn?hudOpacity():0;
+  layer.style.opacity=(fade*(hud+(1-hud)*viewT)).toFixed(3);
+
+  // ── markers: invisible in HUD, fade in with explore; far side always hidden ──
+  const markerVis=smooth((viewT-0.3)/0.7)*fade;
+  const ratio=Math.max(d-GLOBE_R*1.06,0.25)/MARKER_REF_DIST;
+  // Zoomed in: shrink fast (^1.3) so neighbours separate. Zoomed out: grow only a little (^0.25).
+  const sizeK=ratio<1?Math.pow(ratio,1.3):Math.pow(ratio,0.25);
+  globeNodes.forEach(gn=>{
+    _v1.copy(gn.dir).applyQuaternion(globeQuat);
+    gn.faceT=facingT(_v1.dot(_cv),horizon);
+    const a=gn.faceT*markerVis;
+    const cur=gn.node._cc===currentCountry;
+    const k=sizeK*(cur?1.25:1);
+    gn.sprite.scale.set(MARKER_BASE*k,MARKER_BASE*k,1);
+    gn.sprite.material.opacity=a;
+    gn.sprite.visible=a>0.01;
+    gn.halo.material.opacity=(cur?0.22:0.10)*a;
+    gn.halo.visible=a>0.01;
+    gn.halo.scale.setScalar(k);
+    gn.hitMesh.scale.setScalar(Math.max(0.7,sizeK));
+  });
+
   globeRenderer.render(globeScene,globeCamera);
 }
 
-function setupGlobeInteraction(canvas){
-  let prevX=0,prevY=0,startX=0,startY=0;
-  let pinchDist=0;
-  const ZOOM_MIN=1.6, ZOOM_MAX=5.0;
-  function clampZ(z){return Math.max(ZOOM_MIN,Math.min(ZOOM_MAX,z));}
+function setExploreZ(z){
+  exploreZ=clamp(z,ZOOM_MIN,ZOOM_MAX);
+  userZoomed=true;
+  lastInteract=performance.now();
+}
 
-  function onStart(x,y){isDragging=true;globeAutoRotate=false;prevX=x;prevY=y;startX=x;startY=y;}
-  function onMove(x,y){
-    if(!isDragging)return;
-    const dx=x-prevX,dy=y-prevY;
-    const axis=new THREE.Vector3(dy,dx,0).normalize();
-    const angle=Math.sqrt(dx*dx+dy*dy)*0.005;
-    if(angle>0){const rot=new THREE.Quaternion();rot.setFromAxisAngle(axis,angle);globeQuat.premultiply(rot);}
-    prevX=x;prevY=y;
+// Radians of rotation per screen pixel so the surface follows the finger at any zoom level
+function dragRadPerPx(){
+  const d=globeCamera.position.length();
+  const pxRadius=(H/2)/TAN_HALF_FOV*GLOBE_R/Math.sqrt(Math.max(d*d-GLOBE_R*GLOBE_R,0.01));
+  return clamp(1/pxRadius,0.0012,0.008);
+}
+
+// Listeners are attached once, when the globe is created
+function setupGlobeInteraction(canvas){
+  let prevX=0,prevY=0,startX=0,startY=0,pinchDist=0;
+
+  function onStart(x,y){
+    isDragging=true; globeFocus=null; lastInteract=performance.now();
+    prevX=x;prevY=y;startX=x;startY=y;
   }
-  function onEnd(){isDragging=false;setTimeout(()=>{globeAutoRotate=true;},3000);}
+  function onMove(x,y){
+    if(!isDragging) return;
+    const dx=x-prevX, dy=y-prevY;
+    const angle=Math.sqrt(dx*dx+dy*dy)*dragRadPerPx();
+    if(angle>0){
+      _q.setFromAxisAngle(_v2.set(dy,dx,0).normalize(),angle);
+      globeQuat.premultiply(_q);
+    }
+    prevX=x;prevY=y; lastInteract=performance.now();
+  }
+  function onEnd(){ isDragging=false; lastInteract=performance.now(); }
 
   canvas.addEventListener('mousedown',e=>onStart(e.clientX,e.clientY));
-  window.addEventListener('mousemove',e=>{if(isDragging)onMove(e.clientX,e.clientY);});
-  window.addEventListener('mouseup',()=>onEnd());
+  window.addEventListener('mousemove',e=>{ if(isDragging) onMove(e.clientX,e.clientY); });
+  window.addEventListener('mouseup',()=>{ if(isDragging) onEnd(); });
+  canvas.addEventListener('wheel',e=>{ e.preventDefault(); setExploreZ(exploreZ+e.deltaY*0.004); },{passive:false});
 
-  // Mouse wheel zoom
-  canvas.addEventListener('wheel',e=>{
-    e.preventDefault();
-    globeCamera.position.z=clampZ(globeCamera.position.z+e.deltaY*0.004);
-  },{passive:false});
-
-  // Touch — single finger drag, two finger pinch-zoom
   canvas.addEventListener('touchstart',e=>{
     e.preventDefault();
-    if(e.touches.length===1){
-      const t=e.touches[0];onStart(t.clientX,t.clientY);
-    } else if(e.touches.length===2){
+    if(e.touches.length===1){ const t=e.touches[0]; onStart(t.clientX,t.clientY); }
+    else if(e.touches.length===2){
       isDragging=false;
-      const dx=e.touches[0].clientX-e.touches[1].clientX;
-      const dy=e.touches[0].clientY-e.touches[1].clientY;
+      const dx=e.touches[0].clientX-e.touches[1].clientX, dy=e.touches[0].clientY-e.touches[1].clientY;
       pinchDist=Math.sqrt(dx*dx+dy*dy);
     }
   },{passive:false});
-
   canvas.addEventListener('touchmove',e=>{
     e.preventDefault();
-    if(e.touches.length===1&&isDragging){
-      const t=e.touches[0];onMove(t.clientX,t.clientY);
-    } else if(e.touches.length===2){
-      const dx=e.touches[0].clientX-e.touches[1].clientX;
-      const dy=e.touches[0].clientY-e.touches[1].clientY;
+    if(e.touches.length===1&&isDragging){ const t=e.touches[0]; onMove(t.clientX,t.clientY); }
+    else if(e.touches.length===2){
+      const dx=e.touches[0].clientX-e.touches[1].clientX, dy=e.touches[0].clientY-e.touches[1].clientY;
       const dist=Math.sqrt(dx*dx+dy*dy);
-      if(pinchDist>0){globeCamera.position.z=clampZ(globeCamera.position.z+(pinchDist-dist)*0.008);}
+      if(pinchDist>0) setExploreZ(exploreZ+(pinchDist-dist)*0.012);
       pinchDist=dist;
     }
   },{passive:false});
-
   canvas.addEventListener('touchend',e=>{
     e.preventDefault();
-    pinchDist=0;
-    onEnd();
+    pinchDist=0; onEnd();
     if(e.changedTouches.length>0){
       const t=e.changedTouches[0];
-      if(Math.abs(t.clientX-startX)<12&&Math.abs(t.clientY-startY)<12){
-        handleGlobeTap(t.clientX,t.clientY);
-      }
+      if(Math.abs(t.clientX-startX)<12&&Math.abs(t.clientY-startY)<12) handleGlobeTap(t.clientX,t.clientY);
     }
   },{passive:false});
-
   canvas.addEventListener('click',e=>{
-    if(Math.abs(e.clientX-startX)<8&&Math.abs(e.clientY-startY)<8){
-      handleGlobeTap(e.clientX,e.clientY);
-    }
+    if(Math.abs(e.clientX-startX)<8&&Math.abs(e.clientY-startY)<8) handleGlobeTap(e.clientX,e.clientY);
   });
 }
 
 function handleGlobeTap(cx,cy){
-  if(!globeRenderer||!globeNodes.length) return;
-  // FIX: use Three.js Raycaster against actual mesh objects — reliable hit detection
-  const raycaster=new THREE.Raycaster();
-  raycaster.params.Points={threshold:0.05};
-  const mouse=new THREE.Vector2((cx/W)*2-1,-(cy/H)*2+1);
-  raycaster.setFromCamera(mouse,globeCamera);
-
-  const meshes=globeNodes.map(gn=>gn.mesh);
-  const hits=raycaster.intersectObjects(meshes,false);
-
-  if(hits.length>0){
-    const hitMesh=hits[0].object;
-    const gn=globeNodes.find(g=>g.mesh===hitMesh);
-    if(gn){
-      if(gn.node._isCountryMarker){
-        // Country marker tapped — load national field
-        selectCountry(gn.node._cc);
-      } else {
-        selectNode(gn.node);
-      }
-    }
-  } else {
-    closePanel();
-    document.getElementById('globe-tip').classList.remove('on');
-    closePanel();
+  if(!globeReady||viewMode!=='globe'||viewT<0.8) return;
+  const rc=new THREE.Raycaster();
+  rc.setFromCamera(new THREE.Vector2((cx/W)*2-1,-(cy/H)*2+1),globeCamera);
+  // Raycasting ignores .visible and ignores the globe, so only markers that currently face
+  // the camera are eligible — never one on the far side of the planet.
+  const meshes=globeNodes.filter(gn=>gn.faceT>=TAP_MIN_FACE).map(gn=>gn.mesh);
+  const hits=rc.intersectObjects(meshes,false);
+  if(hits.length){
+    const gn=globeNodes.find(g=>g.mesh===hits[0].object);
+    if(gn) onMarkerTap(gn.node._cc);
   }
 }
 
-function destroyGlobe(){
-  if(globeAf)cancelAnimationFrame(globeAf);
-  if(globeRenderer){globeRenderer.dispose();}
-  globeNodes=[];
-  globeScene=globeCamera=globeRenderer=globeMesh=globeGroup=null;
+// Turn the globe (north up) to face a country
+function focusGlobeOn(cc,dur){
+  const m=COUNTRY_MARKERS[cc];
+  if(!globeReady||!m) return;
+  globeFocus={from:globeQuat.clone(),to:quatFacing(m.lat,m.lng),t0:performance.now(),dur:REDUCED_MOTION?1:(dur||900)};
+  startGlobeLoop();
+}
+
+// Tap a marker: the globe turns that country to face you, then the HUD returns with its edition
+function onMarkerTap(cc){
+  if(navigating) return;
+  navigating=true;
+  focusGlobeOn(cc,650);
+  setTimeout(async()=>{
+    try{ await selectCountry(cc); } finally{ navigating=false; }
+  },520);
+}
+
+// Backdrop particles are redundant once the globe is showing
+let bgActive=true;
+function updateBgParticles(){
+  const hide=ambientOn&&globeReady&&globeShown;
+  document.getElementById('bgc').classList.toggle('off',hide);
+  bgActive=!hide;
 }
 
 // ── VIEW TOGGLE ───────────────────────────────────────────────────────────────
@@ -1244,55 +1333,67 @@ async function selectCountry(cc){
     _lastGen=d.generated_at;
     const ago=Math.round((Date.now()-new Date(d.generated_at))/60000);
     const label=cc?`${COUNTRY_MARKERS[cc]?.flag||''} ${nodes.length} events`:`${nodes.length} events`;
-    document.getElementById('ltext').textContent=`${label} · ${ago<2?'just now':ago+'m ago'}`;
+    document.getElementById('ltext').textContent=`${label} · ${fmtAgo(ago)}`;
   }catch(e){
     console.warn('Country data load failed:',e);
     document.getElementById('ltext').textContent=cc?`${cc} · no data yet`:'global';
     nodes=[];edges=[];
   }
 
-  // Re-render — always switch to field view when entering a national edition
-  // (globe is navigation only; once you tap a country you land in the field)
-  if(viewMode==='globe'){
-    // Switch to field first, then render with new data already loaded
-    viewMode='field';
-    document.getElementById('globe-btn').classList.remove('on');
-    if(globeAf){cancelAnimationFrame(globeAf);globeAf=null;}
-    destroyGlobe();
-    document.getElementById('globe-layer').style.display='none';
-    document.getElementById('field-layer').style.display='block';
-    document.getElementById('node-canvas').style.display='block';
-  }
+  // The backdrop globe turns to the country; leaving a national edition frees it to drift again
+  if(cc) focusGlobeOn(cc,1000); else globeFocus=null;
 
-  // Now render field with the already-loaded data
+  // Rebuild the field with the new data first (marked dirty while the HUD is hidden), then
+  // bring the HUD back, so it never flashes the previous edition's events.
   const defaultF=(!cc&&window.innerWidth<600)?'top':'all';
   document.querySelectorAll('.fb').forEach(b=>b.classList.remove('on'));
   document.querySelector(`.fb[data-f="${defaultF}"]`)?.classList.add('on');
   applyFilter(defaultF);
+  if(viewMode==='globe') setViewMode('field');
+}
+
+let fieldPauseTimer=null;
+
+// HUD ↔ explore. The HUD fades out via CSS (body.globe-mode); the globe loop eases viewT.
+function setViewMode(mode){
+  if(mode===viewMode) return;
+  if(mode==='globe'&&!globeReady) return;
+  viewMode=mode;
+  const gm=mode==='globe';
+  document.body.classList.toggle('globe-mode',gm);
+  document.getElementById('globe-btn').classList.toggle('on',gm);
+  clearTimeout(fieldPauseTimer);
+  if(gm){
+    closePanel();
+    if(searchOpen) closeSearch();
+    lastInteract=performance.now();
+    startGlobeLoop();
+    // stop simulating the (invisible) field once its fade-out has finished
+    fieldPauseTimer=setTimeout(()=>{ if(viewMode==='globe') pauseField(); },520);
+  } else {
+    resumeField();
+    startGlobeLoop();   // the loop stops itself once the backdrop has faded, if ambient is off
+  }
 }
 
 function toggleGlobe(){
-  if(viewMode==='field'){
-    viewMode='globe';
-    document.getElementById('globe-btn').classList.add('on');
-    document.getElementById('field-layer').style.display='none';
-    document.getElementById('node-canvas').style.display='none';
-    document.getElementById('globe-layer').style.display='block';
-    if(af){cancelAnimationFrame(af);af=null;}
-    initGlobe();
-  } else {
-    // Set viewMode FIRST — animateGlobe checks this and exits its own loop
-    viewMode='field';
-    document.getElementById('globe-btn').classList.remove('on');
-    // Let the current globe rAF finish, then destroy and switch
-    setTimeout(()=>{
-      destroyGlobe();
-      document.getElementById('globe-layer').style.display='none';
-      document.getElementById('field-layer').style.display='block';
-      document.getElementById('node-canvas').style.display='block';
-      renderField();
-    }, 32); // two frames — enough for animateGlobe to see viewMode!=='globe' and stop
-  }
+  if(viewMode==='globe'){ setViewMode('field'); return; }
+  if(globeReady){ setViewMode('globe'); return; }
+  // Not loaded yet (ambient off, slow network, or first tap): load now, then enter
+  const btn=document.getElementById('globe-btn');
+  btn.textContent='⊕ …';
+  ensureGlobe().then(()=>{
+    if(globeReady){ btn.textContent='⊕ globe'; setViewMode('globe'); }
+    else { btn.textContent='⊕ n/a'; setTimeout(()=>{ btn.textContent='⊕ globe'; },2500); }
+  });
+}
+
+function setAmbient(m){
+  ambientOn=(m==='on');
+  localStorage.setItem('av_ambient',m);
+  document.querySelectorAll('.set-opt[data-ambient]').forEach(b=>b.classList.toggle('on',b.dataset.ambient===m));
+  if(ambientOn){ if(globeReady) startGlobeLoop(); else if(!globeFailed) ensureGlobe(); }
+  updateBgParticles();
 }
 
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -1382,14 +1483,6 @@ function highlightOutlet(outlet,row){
     highlightedOutlet=outlet;
     document.querySelectorAll('.src-row.hl').forEach(r=>r.classList.remove('hl'));
     row.classList.add('hl');
-  }
-  // In globe view, update node materials
-  if(viewMode==='globe'){
-    globeNodes.forEach(({node,mesh})=>{
-      const active=!highlightedOutlet||node.sources?.some(s=>s.outlet===highlightedOutlet);
-      mesh.material.opacity=active?1:0.12;
-      mesh.material.transparent=true;
-    });
   }
 }
 
@@ -1503,13 +1596,14 @@ function applyFilter(f){
   else if(f==='top')n=[...n].sort((a,b)=>b.resonance-a.resonance).slice(0,20);
   const ids=new Set(n.map(x=>x.id));
   fnodes=n;fedges=edges.filter(e=>ids.has(e.source)&&ids.has(e.target));
-  if(viewMode==='field')renderField();
-  else{destroyGlobe();initGlobe();}
+  if(viewMode==='field'&&!fieldPaused) renderField();
+  else fieldDirty=true;      // HUD is hidden: rebuild when it comes back
 }
 document.querySelectorAll('.fb').forEach(b=>{
   b.addEventListener('click',()=>{
     document.querySelectorAll('.fb').forEach(x=>x.classList.remove('on'));
     b.classList.add('on');closePanel();applyFilter(b.dataset.f);
+    if(viewMode==='globe') setViewMode('field');   // the filter pills double as "back to the field"
   });
 });
 
@@ -1555,17 +1649,25 @@ function makeDemoData(){
   });
 }
 
+// Human age label for the status line: "just now", "45m ago", "21h ago", "3d ago"
+function fmtAgo(min){
+  if(min<2) return 'just now';
+  if(min<90) return min+'m ago';
+  if(min<48*60) return Math.round(min/60)+'h ago';
+  return Math.round(min/1440)+'d ago';
+}
+
 // ── BOOT ──────────────────────────────────────────────────────────────────────
 async function boot(){
   initBg();drawBg();
   try{
-    const r=await fetch('data.json');
+    const r=await fetch('data.json?t='+Date.now());
     if(!r.ok)throw 0;
     const d=await r.json();
     nodes=d.nodes||[];edges=d.edges||[];_lastGen=d.generated_at;
     sourcesStatus=d.sources_status||{};
     const ago=Math.round((Date.now()-new Date(d.generated_at))/60000);
-    document.getElementById('ltext').textContent=`${nodes.length} events · ${ago<2?'just now':ago+'m ago'}`;
+    document.getElementById('ltext').textContent=`${nodes.length} events · ${fmtAgo(ago)}`;
   }catch{
     makeDemoData();
     document.getElementById('ltext').textContent='demo mode';
@@ -1592,7 +1694,7 @@ async function boot(){
       _lastGen=d.generated_at;nodes=d.nodes||[];edges=d.edges||[];
       sourcesStatus=d.sources_status||{};
       const ago=Math.round((Date.now()-new Date(d.generated_at))/60000);
-      document.getElementById('ltext').textContent=`${nodes.length} events · ${ago}m ago`;
+      document.getElementById('ltext').textContent=`${nodes.length} events · ${fmtAgo(ago)}`;
       applyFilter(document.querySelector('.fb.on')?.dataset?.f||'all');
       reheat();
     }catch{}
@@ -1601,8 +1703,8 @@ async function boot(){
 
 window.addEventListener('resize',()=>{
   initBg();initNC();
-  if(viewMode==='field'&&fnodes.length)renderField();
-  else if(globeRenderer){globeCamera.aspect=window.innerWidth/window.innerHeight;globeCamera.updateProjectionMatrix();globeRenderer.setSize(window.innerWidth,window.innerHeight);}
+  if(fnodes.length){ if(viewMode==='field'&&!fieldPaused) renderField(); else fieldDirty=true; }
+  resizeGlobe();
 });
 
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -1637,6 +1739,7 @@ document.querySelectorAll('.ob-dot').forEach(d=>{
 });
 
 function closeOnboarding(){
+  scheduleGlobeInit();   // start loading the globe now that the field is about to be seen
   document.getElementById('onboard').classList.add('hidden');
   if(obDemoAf)cancelAnimationFrame(obDemoAf);
   setTimeout(()=>{document.getElementById('onboard').style.display='none';},520);
@@ -1892,6 +1995,7 @@ function applyStoredSettings(){
   if(t!=='dark') setTheme(t);
   if(s!=='small') setTextSize(s);
   if(sm!=='on') setSeenMode(sm);
+  if((localStorage.getItem('av_ambient')||'on')==='off') setAmbient('off');
   loadSeen();
 }
 

@@ -1,114 +1,892 @@
 {
-  "generated_at": "2026-12-15T14:16:36.079515+00:00",
+  "generated_at": "2026-12-16T03:05:34.432534+00:00",
   "country_code": "de",
   "country_name": "Deutschland",
   "language": "de",
   "node_count": 30,
-  "edge_count": 0,
+  "edge_count": 12,
   "nodes": [
     {
-      "id": "c6024dc9ce",
-      "title": "Verbrenner-Aus in der EU: Europäisches Parlament stimmt für Abkehr vom Verbrenner-Aus",
-      "signal_count": 4,
+      "id": "5a24e5f660",
+      "title": "„Bedrohlichste Zeit in 42 Dienstjahren“ – Generalinspekteur warnt vor russischer Eskalation",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/politik/deutschland/article6b21f0380a225cf940a837cf/bundeswehr-bedrohlichste-zeit-in-42-dienstjahren-generalinspekteur-warnt-vor-russischer-eskalation.html",
+          "headline": "„Bedrohlichste Zeit in 42 Dienstjahren“ – Generalinspekteur warnt vor russischer Eskalation",
+          "platform": "rss"
+        },
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/politik/Generalinspekteur-Gefaehrlichste-Zeit-in-42-Dienstjahren-id31650066.html",
+          "headline": "Sorge vor russischer Eskalation: Bundeswehr-General Breuer erlebt \"bedrohlichste Zeit in 42 Dienstjahren\"",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.15,
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "first_seen": "2026-12-16T01:02:03+00:00",
+      "last_seen": "2026-12-16T02:20:50+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.6386
+    },
+    {
+      "id": "26fc714b73",
+      "title": "„Der kocht am Ende auch nur mit Wasser“, sagt Amthor über AfD-Ministerpräsident Siegmund",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/vermischtes/article6b21f3dbf68742fe093f115b/maischberger-der-kocht-am-ende-auch-nur-mit-wasser-sagt-amthor-ueber-afd-ministerpraesident-siegmund.html",
+          "headline": "„Der kocht am Ende auch nur mit Wasser“, sagt Amthor über AfD-Ministerpräsident Siegmund",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-16T03:02:09+00:00",
+      "last_seen": "2026-12-16T03:02:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "0780b73bba",
+      "title": "Nummer fünf der Welt fliegt raus – Martin Schindler könnte gleich doppelt profitieren",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/sport/darts/article6b21d3280a225cf940a83789/darts-wm-jonny-clayton-raus-martin-schindler-koennte-gleich-doppelt-profitieren.html",
+          "headline": "Nummer fünf der Welt fliegt raus – Martin Schindler könnte gleich doppelt profitieren",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-16T03:01:49+00:00",
+      "last_seen": "2026-12-16T03:01:49+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "7452718a4d",
+      "title": "Robotik: „Sie entwickeln keinen echten Markt“: Japanischer Roboterpionier dämpft den Hype um Humanoide",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/warum-roboterpionier-ishiguro-niemals-ein-baby-neben-einen-humanoiden-setzen-wuerde/100276615.html",
+          "headline": "Robotik: „Sie entwickeln keinen echten Markt“: Japanischer Roboterpionier dämpft den Hype um Humanoide",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T03:00:09+00:00",
+      "last_seen": "2026-12-16T03:00:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "b9f00f2ad8",
+      "title": "Luftfahrt: Platzt die Idee des fliegenden Taxis endgültig?",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-platzt-die-idee-des-fliegenden-taxis-endgueltig/100275936.html",
+          "headline": "Luftfahrt: Platzt die Idee des fliegenden Taxis endgültig?",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:58:41+00:00",
+      "last_seen": "2026-12-16T02:58:41+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "ae8d273e68",
+      "title": "Kommentar: Manuela Schwesig droht der Schulz-Zug",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/meinung/kommentare/kommentar-manuela-schwesig-droht-der-schulz-zug/100277660.html",
+          "headline": "Kommentar: Manuela Schwesig droht der Schulz-Zug",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:57:15+00:00",
+      "last_seen": "2026-12-16T02:57:15+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "c831104474",
+      "title": "Kommnetar: Europa überzeugt beim G20‑Gipfel – und bleibt trotzdem ungehört",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/meinung/kommentare/kommnetar-europa-ueberzeugt-beim-g20gipfel-und-bleibt-trotzdem-ungehoert/100277894.html",
+          "headline": "Kommnetar: Europa überzeugt beim G20‑Gipfel – und bleibt trotzdem ungehört",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:55:29+00:00",
+      "last_seen": "2026-12-16T02:55:29+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "70dd853e60",
+      "title": "Häusermarkt: Die Immobilienpreis-Illusion",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/finanzen/immobilien/haeusermarkt-die-immobilienpreis-illusion/100274349.html",
+          "headline": "Häusermarkt: Die Immobilienpreis-Illusion",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:53:48+00:00",
+      "last_seen": "2026-12-16T02:53:48+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "2694200601",
+      "title": "Begnadigungen in Kuba: Kubas Präsident will mehr als 700 Gefangene begnadigen",
+      "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/mobilitaet/2026-12/verbrenner-aus-eu-parlament-co2-grenzwerte-autos-2035",
-          "headline": "Verbrenner-Aus in der EU: Europäisches Parlament stimmt für Abkehr vom Verbrenner-Aus",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/kuba-begnadigung-gefangene-miguel-diaz-canel-vatikan",
+          "headline": "Begnadigungen in Kuba: Kubas Präsident will mehr als 700 Gefangene begnadigen",
           "platform": "rss"
-        },
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:44:08+00:00",
+      "last_seen": "2026-12-16T02:44:08+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "4f6fbe96bc",
+      "title": "Konjunktur: Deutsche Wirtschaft 2027: Strohfeuer oder Stärkephase?",
+      "signal_count": 1,
+      "sources": [
         {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/politik/article6b2130890a225cf940a82a22/eu-parlament-stimmt-fuer-abkehr-vom-verbrenner-aus.html",
-          "headline": "EU-Parlament stimmt für Abkehr vom Verbrenner-Aus",
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/deutsche-wirtschaft-2027-strohfeuer-oder-staerkephase",
+          "headline": "Konjunktur: Deutsche Wirtschaft 2027: Strohfeuer oder Stärkephase?",
           "platform": "rss"
-        },
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:35:06+00:00",
+      "last_seen": "2026-12-16T02:35:06+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "6cb5d0ace5",
+      "title": "USA und Großbritannien: Britischer Botschafter sieht in Trumps Nähe zu Putin Friedenshindernis",
+      "signal_count": 1,
+      "sources": [
         {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/autoindustrie-eu-parlament-beschliesst-lockerung-von-verbrenner-aus/100277712.html",
-          "headline": "Autoindustrie: EU-Parlament beschließt Lockerung von „Verbrenner-Aus“",
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/notiz-britischer-botschafter-christian-turner-donald-trump-wladimir-putin-usa",
+          "headline": "USA und Großbritannien: Britischer Botschafter sieht in Trumps Nähe zu Putin Friedenshindernis",
           "platform": "rss"
-        },
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:31:39+00:00",
+      "last_seen": "2026-12-16T02:31:39+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "6a637b757e",
+      "title": "Doppelhaushalt: Brandenburger Landtag berät über den Haushalt",
+      "signal_count": 1,
+      "sources": [
         {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/wirtschaft/autoindustrie-eu-parlament-stimmt-fuer-abkehr-von-verbrenner-aus-a-aab4bc6b-1f0f-4327-b628-8f6d63ec2b5c#ref=rss",
-          "headline": "Autoindustrie: EU-Parlament stimmt für Abkehr von Verbrenner-Aus",
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/brandenburger-landtag-beraet-ueber-den-haushalt",
+          "headline": "Doppelhaushalt: Brandenburger Landtag berät über den Haushalt",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:09+00:00",
+      "last_seen": "2026-12-16T02:30:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "fcc87c258b",
+      "title": "Kriminalität: Mutmaßlicher Axtangriff auf Ex-Freundin - Prozess beginnt",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/mutmasslicher-axtangriff-auf-ex-freundin-prozess-beginnt",
+          "headline": "Kriminalität: Mutmaßlicher Axtangriff auf Ex-Freundin - Prozess beginnt",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:09+00:00",
+      "last_seen": "2026-12-16T02:30:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "e17048cecd",
+      "title": "Finanzen: NRW-Landtag stimmt über Rekordhaushalt 2027 ab",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/nrw-landtag-stimmt-ueber-rekordhaushalt-2027-ab",
+          "headline": "Finanzen: NRW-Landtag stimmt über Rekordhaushalt 2027 ab",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:08+00:00",
+      "last_seen": "2026-12-16T02:30:08+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "42826b6671",
+      "title": "Berliner Bezirksbürgermeister: Linker tritt in Neukölln ohne Mehrheit zur Wahl an",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/linker-tritt-in-neukoelln-ohne-mehrheit-zur-wahl-an",
+          "headline": "Berliner Bezirksbürgermeister: Linker tritt in Neukölln ohne Mehrheit zur Wahl an",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:07+00:00",
+      "last_seen": "2026-12-16T02:30:07+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "51ab89d29f",
+      "title": "Landtag: Finanzministerin bringt Haushaltsentwurf in Landtag ein",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/finanzministerin-bringt-haushaltsentwurf-in-landtag-ein",
+          "headline": "Landtag: Finanzministerin bringt Haushaltsentwurf in Landtag ein",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:06+00:00",
+      "last_seen": "2026-12-16T02:30:06+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "025d9975ea",
+      "title": "Saarbrücken: Veranstalter stellen Programm für Max Ophüls Preis vor",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/veranstalter-stellen-programm-fuer-max-ophuels-preis-vor",
+          "headline": "Saarbrücken: Veranstalter stellen Programm für Max Ophüls Preis vor",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:06+00:00",
+      "last_seen": "2026-12-16T02:30:06+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "50c4010a59",
+      "title": "Kampf um Viertelfinale: Bayern-Frauen mit Hauptrunden-Showdown gegen Barcelona",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2026-12/16/bayern-frauen-mit-hauptrunden-showdown-gegen-barcelona",
+          "headline": "Kampf um Viertelfinale: Bayern-Frauen mit Hauptrunden-Showdown gegen Barcelona",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:30:05+00:00",
+      "last_seen": "2026-12-16T02:30:05+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "e012fcbc42",
+      "title": "INsel-Diktatur: Kuba kündigt Begnadigung von mehr als 700 Gefangenen an",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/politik/ausland/kuba-kuendigt-begnadigung-von-mehr-als-700-gefangenen-an-accg-201779661.html",
+          "headline": "INsel-Diktatur: Kuba kündigt Begnadigung von mehr als 700 Gefangenen an",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T02:22:36+00:00",
+      "last_seen": "2026-12-16T02:22:36+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.28
+    },
+    {
+      "id": "34c848191b",
+      "title": "BSW-Mitgründerin bei Lanz: Jetzt sagt Wagenknecht offen: \"Wir machen gemeinsame Sachpolitik\" mit der AfD",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/politik/Jetzt-sagt-Wagenknecht-offen-Wir-machen-gemeinsame-Sachpolitik-mit-der-AfD-id31650114.html",
+          "headline": "BSW-Mitgründerin bei Lanz: Jetzt sagt Wagenknecht offen: \"Wir machen gemeinsame Sachpolitik\" mit der AfD",
           "platform": "rss"
         }
       ],
       "bias": {
         "mean": 0.0,
-        "spread": 0.237,
-        "left": 1,
-        "center": 2,
-        "right": 1
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
       },
-      "first_seen": "2026-12-15T12:24:00+00:00",
-      "last_seen": "2026-12-15T13:12:57+00:00",
+      "first_seen": "2026-12-16T02:17:14+00:00",
+      "last_seen": "2026-12-16T02:17:14+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "world",
+      "topic": "politics",
       "language": "de",
-      "resonance": 0.7129
+      "resonance": 0.2704
     },
     {
-      "id": "e4e52ba5ca",
-      "title": "Tesla: EU gibt grünes Licht für neues Fahrassistenzsystem TAD",
-      "signal_count": 3,
+      "id": "5ddd1ae1cc",
+      "title": "Wagenknecht bei „Lanz“: Wer ist gefährlicher für Deutschland, Merz oder Putin?",
+      "signal_count": 1,
       "sources": [
         {
-          "outlet": "taz",
-          "url": "https://taz.de/EU-gibt-gruenes-Licht-fuer-Teslas-neues-Fahrassistenzsystem/!6238786/",
-          "headline": "Vorstufe für selbstfahrende Autos: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/industrie/tad-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277942.html",
-          "headline": "TAD: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/mobilitaet/tesla-eu-gibt-gruenes-licht-fuer-neues-fahrassistenzsystem-tad-a-6b81ada3-9880-446f-b796-b5d7054d730f#ref=rss",
-          "headline": "Tesla: EU gibt grünes Licht für neues Fahrassistenzsystem TAD",
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/medien/lanz-zdf-oeffentlich-rechtliche-putin-g-20-krieg-bsw-ukraine-afd-sachsen-anhalt-li.3596893",
+          "headline": "Wagenknecht bei „Lanz“: Wer ist gefährlicher für Deutschland, Merz oder Putin?",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.183,
-        "spread": 0.287,
-        "left": 1,
-        "center": 2,
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-15T11:02:00+00:00",
-      "last_seen": "2026-12-15T13:29:00+00:00",
+      "first_seen": "2026-12-16T02:16:21+00:00",
+      "last_seen": "2026-12-16T02:16:21+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.4088
+      "resonance": 0.268
     },
     {
-      "id": "3732e2e804",
-      "title": "Martin Sellner: Sparkasse Magdeburg muss kein Konto für Martin Sellner eröffnen",
+      "id": "707d745084",
+      "title": "G20-Gipfel in den USA: Friedrich Merz nennt Wladimir Putins Auftritt schwach",
       "signal_count": 2,
       "sources": [
         {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-friedrich-merz-nennt-wladimir-putins-auftritt-schwach-a-146f0716-6034-4ad0-800a-d0c5b00a41b1#ref=rss",
+          "headline": "G20-Gipfel in den USA: Friedrich Merz nennt Wladimir Putins Auftritt schwach",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-merz-putin-g20-gipfel-russland-li.3593852",
+          "headline": "USA: Kanzler Merz nennt Auftritt von Putin „ziemlich schwach“",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.175,
+        "spread": 0.025,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-15T22:04:00+00:00",
+      "last_seen": "2026-12-16T01:21:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.2658
+    },
+    {
+      "id": "f0649ed908",
+      "title": "Krieg gegen die Ukraine: Selenskyj bietet bei Kriegsende Abgabe seines Amts an",
+      "signal_count": 3,
+      "sources": [
+        {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/martin-sellner-sparkasse-magdeburg-konto-remigration-ovg",
-          "headline": "Martin Sellner: Sparkasse Magdeburg muss kein Konto für Martin Sellner eröffnen",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "headline": "Krieg gegen die Ukraine: Selenskyj bietet bei Kriegsende Abgabe seines Amts an",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-kaliningrad-litauen-li.3585810",
+          "headline": "Krieg in der Ukraine: Selenskij bietet Amtsverzicht bei Kriegsende an",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-bietet-rueckzug-bei-kriegsende-an/27982126.html",
+          "headline": "+++ Ukraine-Krieg +++: Selenskyj bietet Rückzug bei Kriegsende an",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.117,
+        "spread": 0.193,
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-15T20:54:00+00:00",
+      "last_seen": "2026-12-15T23:09:14+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
+      "resonance": 0.2539
+    },
+    {
+      "id": "4ea2c23285",
+      "title": "Handball-EM: DHB-Frauen schaffen ersten EM-Halbfinaleinzug seit 2008",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/sport/article6b21dc02f68742fe093f10e5/handball-em-besser-geht-es-nicht-handball-frauen-spielen-sich-ins-erste-em-halbfinale-seit-2008.html",
+          "headline": "„Besser geht es nicht“ – Handball-Frauen spielen sich ins erste EM-Halbfinale seit 2008",
           "platform": "rss"
         },
         {
           "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/panorama/justiz/martin-sellner-rechtsextremist-bekommt-auch-in-magdeburg-kein-geschaeftskonto-a-15bb5dfb-cde7-491e-880f-242263052ee6#ref=rss",
-          "headline": "Martin Sellner: Rechtsextremist bekommt auch in Magdeburg kein Geschäftskonto",
+          "url": "https://www.spiegel.de/sport/handball/handball-em-dhb-frauen-schaffen-ersten-em-halbfinaleinzug-seit-2008-a-f202ed85-06a5-4499-89b6-f95329100120#ref=rss",
+          "headline": "Handball-EM: DHB-Frauen schaffen ersten EM-Halbfinaleinzug seit 2008",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.075,
+        "spread": 0.225,
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "first_seen": "2026-12-15T22:27:00+00:00",
+      "last_seen": "2026-12-16T00:45:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "language": "de",
+      "resonance": 0.2456
+    },
+    {
+      "id": "c17b4c49b5",
+      "title": "G20-Gipfel in den USA: Trump attackiert Selenskyj und CNN-Reporterin",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-trump-attackiert-selenskyj-und-cnn-reporterin-a-6347f348-a35e-4c10-8255-d65184d3246f#ref=rss",
+          "headline": "G20-Gipfel in den USA: Trump attackiert Selenskyj und CNN-Reporterin",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T01:55:00+00:00",
+      "last_seen": "2026-12-16T01:55:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
+      "resonance": 0.2116
+    },
+    {
+      "id": "04eebb51b0",
+      "title": "Schauspielerin Isolde Barth überraschend gestorben",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/leute/Schauspielerin-Isolde-Barth-im-Alter-von-78-Jahren-gestorben-id31649990.html",
+          "headline": "Star der Fassbinder-Filme: Schauspielerin Isolde Barth im Alter von 78 Jahren gestorben",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/vermischtes/article6b21a6520a225cf940a83599/schauspielerin-isolde-barth-78-gestorben.html",
+          "headline": "Schauspielerin Isolde Barth gestorben",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/panorama/leute/schauspielerin-isolde-barth-ueberraschend-gestorben-a-46ff627b-0f27-412a-b56f-cbf787c62634#ref=rss",
+          "headline": "Schauspielerin Isolde Barth überraschend gestorben",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.05,
+        "spread": 0.187,
+        "left": 0,
+        "center": 2,
+        "right": 1
+      },
+      "first_seen": "2026-12-15T20:14:00+00:00",
+      "last_seen": "2026-12-15T22:07:17+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "language": "de",
+      "resonance": 0.1545
+    },
+    {
+      "id": "dd9bed9576",
+      "title": "Oscarshortlist: »Das geträumte Abenteuer« von Valeska Grisebach in Vorrunde der Oscars",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/feuilleton/2026-12/oscar-shortlist-das-getraeumte-abenteuer-valeska-grisebach-international-feature-film",
+          "headline": "Oscarshortlist: »Das geträumte Abenteuer« von Valeska Grisebach in Vorrunde der Oscars",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/kultur/article6b219506f68742fe093f0dd2/bester-internationaler-film-das-getraeumte-abenteuer-schafft-es-in-die-oscar-vorrunde.html",
+          "headline": "„Das geträumte Abenteuer“ schafft es in die Oscar-Vorrunde",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/medien/das-getraeumte-abenteuer-valeska-grisebach-oscars-bulgarien-international-feature-film-li.3596950",
+          "headline": "Film: „Das geträumte Abenteuer“ auf Oscar-Shortlist",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.067,
+        "spread": 0.262,
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "first_seen": "2026-12-15T19:50:20+00:00",
+      "last_seen": "2026-12-15T22:04:03+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.1181
+    },
+    {
+      "id": "6bdbea28ac",
+      "title": "Künstliche Intelligenz: Japans Exporte wachsen dank KI-Boom – Hohe Importkosten sorgen für Defizit",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/kuenstliche-intelligenz-japans-exporte-wachsen-dank-ki-boom-hohe-importkosten-sorgen-fuer-defizit/100278135.html",
+          "headline": "Künstliche Intelligenz: Japans Exporte wachsen dank KI-Boom – Hohe Importkosten sorgen für Defizit",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-16T01:09:05+00:00",
+      "last_seen": "2026-12-16T01:09:05+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
+      "resonance": 0.0993
+    },
+    {
+      "id": "0178cab52c",
+      "title": "G20-Gipfel: G20-Abschlusserklärung erwähnt weder Ukrainekrieg noch Klimaschutz",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/g20-gipfel-miami-abschlusserklaerung-donald-trump-klimawandel",
+          "headline": "G20-Gipfel: G20-Abschlusserklärung erwähnt weder Ukrainekrieg noch Klimaschutz",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc#ref=rss",
+          "headline": "G20-Gipfel in Miami: Keine Erwähnung von Klimawandel und Ukrainekrieg in Abschlusserklärung",
           "platform": "rss"
         }
       ],
@@ -119,801 +897,126 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-15T12:38:00+00:00",
-      "last_seen": "2026-12-15T14:03:42+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.3855
-    },
-    {
-      "id": "6422285eea",
-      "title": "Partei: Schweiger kandidiert nicht für Freie-Wähler-Vorsitz",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/schweiger-kandidiert-nicht-fuer-freie-waehler-vorsitz",
-          "headline": "Partei: Schweiger kandidiert nicht für Freie-Wähler-Vorsitz",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:14:25+00:00",
-      "last_seen": "2026-12-15T14:14:25+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.1243
-    },
-    {
-      "id": "683592d21a",
-      "title": "„Zu viel in Magdeburg demonstriert? Was haben wir nur für Versager auf der Berliner Regierungsbank“",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/politik/deutschland/article6b213d59f68742fe093f04f0/sahra-wagenknecht-zu-viel-in-magdeburg-demonstriert-was-haben-wir-nur-fuer-versager-auf-der-berliner-regierungsbank.html",
-          "headline": "„Zu viel in Magdeburg demonstriert? Was haben wir nur für Versager auf der Berliner Regierungsbank“",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-15T14:14:22+00:00",
-      "last_seen": "2026-12-15T14:14:22+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.1242
-    },
-    {
-      "id": "e7af65adac",
-      "title": "Trumps G-20-Gipfel: Wie nach einer Gehirnwäsche von Putin",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/ausland/g20-gipfel-warum-europa-nicht-auf-einen-neustart-hoffen-sollte-201776959.html",
-          "headline": "Trumps G-20-Gipfel: Wie nach einer Gehirnwäsche von Putin",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:13:17+00:00",
-      "last_seen": "2026-12-15T14:13:17+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1215
-    },
-    {
-      "id": "cffafb76ac",
-      "title": "Volkswagen: „Mit diesem Konzernvorstand kannst du nicht mehr arbeiten!“",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/vw-tarifstreit-eskaliert-ig-metall-fordert-personelle-aenderungen-im-vorstand-201777048.html",
-          "headline": "Volkswagen: „Mit diesem Konzernvorstand kannst du nicht mehr arbeiten!“",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:12:13+00:00",
-      "last_seen": "2026-12-15T14:12:13+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1188
-    },
-    {
-      "id": "c95e539b27",
-      "title": "Aggressives Verhalten: Wachsende Gewalt gegen Lehrkräfte in MV",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/verband-beklagt-zunehmende-gewalt-gegen-lehrkraefte",
-          "headline": "Aggressives Verhalten: Wachsende Gewalt gegen Lehrkräfte in MV",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:12:09+00:00",
-      "last_seen": "2026-12-15T14:12:09+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1187
-    },
-    {
-      "id": "66379bfb2e",
-      "title": "Pflaster für Alle: Blasphemie",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/technik-motor/ein-blasenpflaster-ist-ein-wundermittel-201756691.html",
-          "headline": "Pflaster für Alle: Blasphemie",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:11:49+00:00",
-      "last_seen": "2026-12-15T14:11:49+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1178
-    },
-    {
-      "id": "750acb38a9",
-      "title": "Krieg gegen die Ukraine: Größter Gefangenenaustausch seit Kriegsbeginn beginnt",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "headline": "Krieg gegen die Ukraine: Größter Gefangenenaustausch seit Kriegsbeginn beginnt",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:10:57+00:00",
-      "last_seen": "2026-12-15T14:10:57+00:00",
+      "first_seen": "2026-12-15T21:10:00+00:00",
+      "last_seen": "2026-12-15T23:54:23+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "conflict",
       "language": "de",
-      "resonance": 0.1157
+      "resonance": 0.0964
     },
     {
-      "id": "b4226ece2c",
-      "title": "Quiz des Tages beim SPIEGEL: 7 Fragen zum Allgemeinwissen pro Tag",
-      "signal_count": 1,
+      "id": "b3fac1c81c",
+      "title": "Minnesota: ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
+      "signal_count": 2,
       "sources": [
         {
           "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss",
-          "headline": "Quiz des Tages beim SPIEGEL: 7 Fragen zum Allgemeinwissen pro Tag",
+          "url": "https://www.spiegel.de/ausland/minnesota-ice-beamter-wegen-toetung-von-alex-pretti-angeklagt-a-77a283a7-f222-42ed-9e20-c382ef8abaf5#ref=rss",
+          "headline": "Minnesota: ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
           "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:10:00+00:00",
-      "last_seen": "2026-12-15T14:10:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1134
-    },
-    {
-      "id": "32ff63f85c",
-      "title": "Barça-Frauen beim FC Bayern zu Gast: Unerschöpfliche neue Kräfte",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "taz",
-          "url": "https://taz.de/Barca-Frauen-beim-FC-Bayern-zu-Gast/!6238677/",
-          "headline": "Barça-Frauen beim FC Bayern zu Gast: Unerschöpfliche neue Kräfte",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.55,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:09:00+00:00",
-      "last_seen": "2026-12-15T14:09:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1109
-    },
-    {
-      "id": "a5c2e0ea92",
-      "title": "US-Ausbau: Apple startet Fertigung des Computers Mac Mini in den USA",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/apple-startet-fertigung-des-computers-mac-mini-in-den-usa",
-          "headline": "US-Ausbau: Apple startet Fertigung des Computers Mac Mini in den USA",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:08:58+00:00",
-      "last_seen": "2026-12-15T14:08:58+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1108
-    },
-    {
-      "id": "0604736545",
-      "title": "Europa-Park: Wehmut und Freude vor dem Abschied der «Euro-Mir»",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/wehmut-und-freude-vor-dem-abschied-der-euro-mir",
-          "headline": "Europa-Park: Wehmut und Freude vor dem Abschied der «Euro-Mir»",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:08:40+00:00",
-      "last_seen": "2026-12-15T14:08:40+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1101
-    },
-    {
-      "id": "3c4545166d",
-      "title": "Linkes Szeneobjekt: Böller und Barrikaden - Polizei in Berlin in linker Hochburg",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/raeumungseinsatz-in-rigaer-94-demonstranten-protestieren",
-          "headline": "Linkes Szeneobjekt: Böller und Barrikaden - Polizei in Berlin in linker Hochburg",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:07:51+00:00",
-      "last_seen": "2026-12-15T14:07:51+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "language": "de",
-      "resonance": 0.1081
-    },
-    {
-      "id": "bdcca96e22",
-      "title": "Nach 70 Jahren: Zwei Bischofsfiguren kehren in Halberstädter Dom zurück",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/zwei-bischofsfiguren-kehren-in-halberstaedter-dom-zurueck",
-          "headline": "Nach 70 Jahren: Zwei Bischofsfiguren kehren in Halberstädter Dom zurück",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:07:14+00:00",
-      "last_seen": "2026-12-15T14:07:14+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1066
-    },
-    {
-      "id": "bf036a87b0",
-      "title": "Vorläufige Festnahme: Flucht vor Polizei endet in Sackgasse",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/flucht-vor-polizei-endet-in-sackgasse",
-          "headline": "Vorläufige Festnahme: Flucht vor Polizei endet in Sackgasse",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:05:59+00:00",
-      "last_seen": "2026-12-15T14:05:59+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "language": "de",
-      "resonance": 0.1035
-    },
-    {
-      "id": "015365faf4",
-      "title": "Freiwillige Leistungen: Schmachtenberg: Ostseeschutz kommt voran",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/15/schmachtenberg-ostseeschutz-kommt-voran",
-          "headline": "Freiwillige Leistungen: Schmachtenberg: Ostseeschutz kommt voran",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:05:39+00:00",
-      "last_seen": "2026-12-15T14:05:39+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1027
-    },
-    {
-      "id": "98c83a81bf",
-      "title": "Mimik am Arbeitsplatz: Frauen können ja vieles besser als Männer. Vor allem: einem zuzwinkern",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/2026/54/zwinkern-frau-maenner-arbeitsplatz-gestik",
-          "headline": "Mimik am Arbeitsplatz: Frauen können ja vieles besser als Männer. Vor allem: einem zuzwinkern",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:03:47+00:00",
-      "last_seen": "2026-12-15T14:03:47+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0982
-    },
-    {
-      "id": "aa326bccf0",
-      "title": "EU-Antirassismusrichtlinie verletzt: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "taz",
-          "url": "https://taz.de/Slowakei-wegen-Diskriminierung-von-Roma-Kindern-verurteilt/!6238803/",
-          "headline": "EU-Antirassismusrichtlinie verletzt: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.55,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:03:00+00:00",
-      "last_seen": "2026-12-15T14:03:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "language": "de",
-      "resonance": 0.0963
-    },
-    {
-      "id": "6bc73c45ea",
-      "title": "G20-Gipfel in Miami: Trump und Erdoğan kommen ins Geschäft",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "taz",
-          "url": "https://taz.de/G20-Gipfel-in-Miami/!6238716/",
-          "headline": "G20-Gipfel in Miami: Trump und Erdoğan kommen ins Geschäft",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.55,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T14:00:00+00:00",
-      "last_seen": "2026-12-15T14:00:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0891
-    },
-    {
-      "id": "5c0cddfa90",
-      "title": "Gerüchte um Blitzwechsel: Leroy Sané soll sich mit neuem Klub schon einig sein",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/sport/fussball/Leroy-Sane-soll-sich-mit-neuem-Klub-schon-einig-sein-id31648009.html",
-          "headline": "Gerüchte um Blitzwechsel: Leroy Sané soll sich mit neuem Klub schon einig sein",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T13:59:38+00:00",
-      "last_seen": "2026-12-15T13:59:38+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0882
-    },
-    {
-      "id": "64cbc3ff1d",
-      "title": "Wohnungsmarkt: Frankfurt geht hart gegen Mietwucher und Wohnungsnot vor",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/panorama/wer-sich-nicht-wehrt-wird-ausgenommen-a-bdb2946e-764a-4f66-bd3d-2e52338f8755#ref=rss",
-          "headline": "Wohnungsmarkt: Frankfurt geht hart gegen Mietwucher und Wohnungsnot vor",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T13:59:00+00:00",
-      "last_seen": "2026-12-15T13:59:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "economy",
-      "language": "de",
-      "resonance": 0.0867
-    },
-    {
-      "id": "b6d2e11e62",
-      "title": "EU macht Weg für Genehmigung von Teslas Fahrassistenten frei",
-      "signal_count": 1,
-      "sources": [
+        },
         {
           "outlet": "Welt",
-          "url": "https://www.welt.de/wirtschaft/article6b211f1821942aee3d534e5e/teilautonomes-fahren-eu-macht-weg-fuer-genehmigung-von-teslas-fahrassistenten-frei.html",
-          "headline": "EU macht Weg für Genehmigung von Teslas Fahrassistenten frei",
+          "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b219c270a225cf940a8350a/minnesota-ice-beamter-wegen-des-todes-von-alex-pretti-angeklagt.html",
+          "headline": "ICE-Beamter wegen des Todes von Alex Pretti angeklagt",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-15T13:57:25+00:00",
-      "last_seen": "2026-12-15T13:57:25+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0829
-    },
-    {
-      "id": "f55881f024",
-      "title": "E-Autos: Rivian-Gründer: „Ich würde mich nicht als ‚Anti-Elon‘ bezeichnen“",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/it-internet/elektroautobauer-ich-wuerde-mich-nicht-als-anti-elon-bezeichnen/100276878.html",
-          "headline": "E-Autos: Rivian-Gründer: „Ich würde mich nicht als ‚Anti-Elon‘ bezeichnen“",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.15,
-        "spread": 0.0,
+        "mean": 0.075,
+        "spread": 0.225,
         "left": 0,
         "center": 1,
-        "right": 0
+        "right": 1
       },
-      "first_seen": "2026-12-15T13:56:52+00:00",
-      "last_seen": "2026-12-15T13:56:52+00:00",
+      "first_seen": "2026-12-15T20:09:51+00:00",
+      "last_seen": "2026-12-15T23:59:00+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
-      "language": "de",
-      "resonance": 0.0816
-    },
-    {
-      "id": "33d7058f59",
-      "title": "Erste AfD-Regierungserklärung: Kaffee, Kuchen, klamme Kasse",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/politik/Erste-Regierungserklaerung-von-AfD-Ministerpraesident-Siegmund-Kaffee-Kuchen-klamme-Kasse-id31647427.html",
-          "headline": "Erste AfD-Regierungserklärung: Kaffee, Kuchen, klamme Kasse",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T13:56:15+00:00",
-      "last_seen": "2026-12-15T13:56:15+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.0801
-    },
-    {
-      "id": "3b51c1c086",
-      "title": "„Halte das schlichtweg für ein schwieriges Signal“",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/videos/video6b213d3304944194581be113/afd-in-sachsen-anhalt-halte-das-schlichtweg-fuer-ein-schwieriges-signal.html",
-          "headline": "„Halte das schlichtweg für ein schwieriges Signal“",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-15T13:55:49+00:00",
-      "last_seen": "2026-12-15T13:55:49+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0791
-    },
-    {
-      "id": "91b741443b",
-      "title": "Versicherung: Barmenia Gothaer wächst – aber nicht in allen Sparten",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-barmenia-gothaer-waechst-aber-nicht-in-allen-sparten/100277939.html",
-          "headline": "Versicherung: Barmenia Gothaer wächst – aber nicht in allen Sparten",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-15T13:51:51+00:00",
-      "last_seen": "2026-12-15T13:51:51+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0697
-    },
-    {
-      "id": "4f6b8a8b0e",
-      "title": "Lawrow-Sprecherin wirft Kanzler „Dummheit“ vor – Merz bezeichnet Putins Auftritt als „misslungen“",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/politik/ausland/article6b1fe158f2ae1d5916e090cb/g20gipfel-lawrow-sprecherin-wirft-kanzler-dummheit-vor-merz-bezeichnet-putins-auftritt-als-misslungen-liveticker.html",
-          "headline": "Lawrow-Sprecherin wirft Kanzler „Dummheit“ vor – Merz bezeichnet Putins Auftritt als „misslungen“",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-15T13:48:00+00:00",
-      "last_seen": "2026-12-15T13:48:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.0607
-    },
-    {
-      "id": "e284d7dbc8",
-      "title": "Warum Europa auf einmal die Nähe zu Afrikas Militärregimen sucht",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Welt",
-          "url": "https://www.welt.de/politik/ausland/plus6b20ee1121942aee3d53478d/neuer-pragmatismus-warum-europa-auf-einmal-die-naehe-zu-afrikas-militaerregimen-sucht.html",
-          "headline": "Warum Europa auf einmal die Nähe zu Afrikas Militärregimen sucht",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-15T13:43:24+00:00",
-      "last_seen": "2026-12-15T13:43:24+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
       "language": "de",
       "resonance": 0.05
     }
   ],
-  "edges": [],
+  "edges": [
+    {
+      "source": "26fc714b73",
+      "target": "6a637b757e",
+      "weight": 0.073,
+      "type": "thematic"
+    },
+    {
+      "source": "26fc714b73",
+      "target": "34c848191b",
+      "weight": 0.012,
+      "type": "thematic"
+    },
+    {
+      "source": "c831104474",
+      "target": "c17b4c49b5",
+      "weight": 0.026,
+      "type": "thematic"
+    },
+    {
+      "source": "c831104474",
+      "target": "0178cab52c",
+      "weight": 0.155,
+      "type": "thematic"
+    },
+    {
+      "source": "2694200601",
+      "target": "e012fcbc42",
+      "weight": 0.284,
+      "type": "thematic"
+    },
+    {
+      "source": "6a637b757e",
+      "target": "e17048cecd",
+      "weight": 0.603,
+      "type": "thematic"
+    },
+    {
+      "source": "6a637b757e",
+      "target": "51ab89d29f",
+      "weight": 0.316,
+      "type": "thematic"
+    },
+    {
+      "source": "e17048cecd",
+      "target": "51ab89d29f",
+      "weight": 0.266,
+      "type": "thematic"
+    },
+    {
+      "source": "34c848191b",
+      "target": "5ddd1ae1cc",
+      "weight": 0.144,
+      "type": "thematic"
+    },
+    {
+      "source": "707d745084",
+      "target": "c17b4c49b5",
+      "weight": 0.383,
+      "type": "thematic"
+    },
+    {
+      "source": "707d745084",
+      "target": "0178cab52c",
+      "weight": 0.176,
+      "type": "thematic"
+    },
+    {
+      "source": "c17b4c49b5",
+      "target": "0178cab52c",
+      "weight": 0.277,
+      "type": "thematic"
+    }
+  ],
   "sources_status": {
     "Der Spiegel": {
       "ok": true,

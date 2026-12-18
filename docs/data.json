@@ -1,101 +1,35 @@
 {
-  "generated_at": "2026-12-17T20:24:42.466337+00:00",
+  "generated_at": "2026-12-18T04:45:23.461061+00:00",
   "node_count": 35,
-  "edge_count": 9,
+  "edge_count": 3,
   "nodes": [
     {
-      "id": "6cead18cce",
-      "title": "Mistral 5 Nano and Flash",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Hacker News",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "headline": "Mistral 5 Nano and Flash",
-          "platform": "hackernews"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T18:33:57+00:00",
-      "last_seen": "2026-12-17T18:33:57+00:00",
-      "platforms": [
-        "hackernews"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.28
-    },
-    {
-      "id": "127f57d085",
-      "title": "Technical analysis of the November 2026 security incident",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Hacker News",
-          "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-          "headline": "Technical analysis of the November 2026 security incident",
-          "platform": "hackernews"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T17:40:40+00:00",
-      "last_seen": "2026-12-17T17:40:40+00:00",
-      "platforms": [
-        "hackernews"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.28
-    },
-    {
-      "id": "9fd309c93f",
-      "title": "Claude Conjectures",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Hacker News",
-          "url": "https://www.anthropic.com/conjectures",
-          "headline": "Claude Conjectures",
-          "platform": "hackernews"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T17:05:34+00:00",
-      "last_seen": "2026-12-17T17:05:34+00:00",
-      "platforms": [
-        "hackernews"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.28
-    },
-    {
-      "id": "0861d92647",
-      "title": "US Congress overrides Trump's Epstein veto after Senate approval",
-      "signal_count": 6,
+      "id": "de27c70b9f",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "signal_count": 8,
       "sources": [
         {
           "outlet": "The Hindu",
           "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
           "headline": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+          "platform": "rss"
+        },
+        {
+          "outlet": "BBC World Service",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+          "headline": "Trump blasts Congress for overriding his Epstein files bill",
+          "platform": "rss"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+          "headline": "US Congress override veto of Epstein bill",
           "platform": "rss"
         },
         {
@@ -117,255 +51,197 @@
           "platform": "rss"
         },
         {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote",
-          "headline": "Senate overrides Trump's Epstein files veto as Tuberville casts lone 'no' vote",
-          "platform": "rss"
-        },
-        {
-          "outlet": "The Atlantic",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/trump-epstein-veto/689810/?utm_source=feed",
-          "headline": "Trump’s Epstein Veto Is a Tantrum",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.033,
-        "spread": 0.288,
-        "left": 1,
-        "center": 4,
-        "right": 1
-      },
-      "first_seen": "2026-12-17T16:38:00+00:00",
-      "last_seen": "2026-12-17T19:34:58+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.5279
-    },
-    {
-      "id": "888f250ea8",
-      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-      "signal_count": 4,
-      "sources": [
-        {
-          "outlet": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "headline": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-          "headline": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
-          "platform": "rss"
-        },
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
-          "headline": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-          "headline": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.225,
-        "spread": 0.083,
-        "left": 2,
-        "center": 2,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T16:51:48+00:00",
-      "last_seen": "2026-12-17T19:21:42+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.3719
-    },
-    {
-      "id": "0edfa83533",
-      "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-      "signal_count": 4,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-          "headline": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-          "platform": "rss"
-        },
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-          "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-          "platform": "rss"
-        },
-        {
-          "outlet": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
-          "headline": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
-          "headline": "U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.25,
-        "spread": 0.087,
-        "left": 3,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T17:33:39+00:00",
-      "last_seen": "2026-12-17T19:31:23+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.3167
-    },
-    {
-      "id": "eb0c6d35ab",
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "signal_count": 2,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-          "headline": "US House votes to approve Chinese car ban, sends to Trump",
-          "platform": "rss"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
-          "headline": "US House votes to approve Chinese car ban, sends to Trump",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.05,
-        "spread": 0.15,
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T18:11:21+00:00",
-      "last_seen": "2026-12-17T19:16:08+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.2331
-    },
-    {
-      "id": "50de81384b",
-      "title": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
-      "signal_count": 4,
-      "sources": [
-        {
           "outlet": "France 24",
           "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
           "headline": "🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill",
           "platform": "rss"
-        },
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-          "headline": "Why did Donald Trump veto the Epstein files transparency bill?",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-          "headline": "Democrats vow to override Trump’s veto of Epstein files bill",
-          "platform": "rss"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
-          "headline": "US lawmakers override Epstein bill veto in rebuke to Trump",
-          "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.1,
-        "spread": 0.122,
+        "mean": -0.119,
+        "spread": 0.061,
         "left": 0,
-        "center": 4,
+        "center": 8,
         "right": 0
       },
-      "first_seen": "2026-12-17T15:53:02+00:00",
-      "last_seen": "2026-12-17T18:49:19+00:00",
+      "first_seen": "2026-12-17T18:49:19+00:00",
+      "last_seen": "2026-12-18T04:22:59+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
-      "resonance": 0.1995
+      "resonance": 0.7111
     },
     {
-      "id": "9072fc4d19",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "signal_count": 2,
+      "id": "9f0a076486",
+      "title": "Australian inquiry finds no intelligence failure behind Bondi Beach shootings",
+      "signal_count": 3,
       "sources": [
         {
-          "outlet": "WIRED",
-          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-          "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+          "headline": "Australia inquiry finds no intelligence failure before Bondi attack",
           "platform": "rss"
         },
         {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-          "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+          "headline": "Bondi attack may not have been preventable, Australia inquiry says",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/18/australian-inquiry-finds-no-intelligence-failure-behind-bondi-beach-shootings_6806725_4.html",
+          "headline": "Australian inquiry finds no intelligence failure behind Bondi Beach shootings",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
+        "mean": -0.133,
+        "spread": 0.047,
         "left": 0,
-        "center": 2,
+        "center": 3,
         "right": 0
       },
-      "first_seen": "2026-12-17T18:29:37+00:00",
-      "last_seen": "2026-12-17T18:42:51+00:00",
+      "first_seen": "2026-12-18T01:38:29+00:00",
+      "last_seen": "2026-12-18T04:16:03+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "tech",
-      "resonance": 0.1864
+      "resonance": 0.4943
     },
     {
-      "id": "ac99ea0538",
-      "title": "Watch: Why has TikTok been fined €1.9 billion?",
+      "id": "3b74463e82",
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "signal_count": 2,
       "sources": [
         {
-          "outlet": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-          "headline": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "outlet": "Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+          "headline": "Key takeaways from Philippine VP Sara Duterte’s impeachment trial",
           "platform": "rss"
         },
         {
-          "outlet": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o?at_medium=RSS&at_campaign=rss",
-          "headline": "Watch: Why has TikTok been fined €1.9 billion?",
+          "outlet": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.15,
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T02:06:54+00:00",
+      "last_seen": "2026-12-18T02:45:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.3209
+    },
+    {
+      "id": "b270553003",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "signal_count": 4,
+      "sources": [
+        {
+          "outlet": "BBC World Service",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+          "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+          "headline": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+          "platform": "rss"
+        },
+        {
+          "outlet": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "headline": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-signs-deal-train-gaza-police-force",
+          "headline": "Egypt signs deal to train Gaza police force",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.188,
+        "spread": 0.114,
+        "left": 2,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-17T21:08:48+00:00",
+      "last_seen": "2026-12-18T02:02:10+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.3008
+    },
+    {
+      "id": "0b3972e324",
+      "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+          "headline": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+          "headline": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+          "platform": "rss"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+          "headline": "Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.067,
+        "spread": 0.125,
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "first_seen": "2026-12-17T22:48:20+00:00",
+      "last_seen": "2026-12-18T02:37:58+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.281
+    },
+    {
+      "id": "9d10c296ed",
+      "title": "Foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece",
+          "headline": "Foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
           "platform": "rss"
         }
       ],
@@ -373,67 +249,111 @@
         "mean": -0.1,
         "spread": 0.0,
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-17T17:40:54+00:00",
-      "last_seen": "2026-12-17T18:46:25+00:00",
+      "first_seen": "2026-12-18T04:40:18+00:00",
+      "last_seen": "2026-12-18T04:40:18+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.1854
+      "topic": "tech",
+      "resonance": 0.2785
     },
     {
-      "id": "534fafa4c6",
-      "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-      "signal_count": 2,
+      "id": "c6ce168ac7",
+      "title": "Pakistan, China agree to deepen bilateral maritime cooperation",
+      "signal_count": 1,
       "sources": [
         {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-          "headline": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-          "headline": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/pakistan-china-agree-to-deepen-bilateral-maritime-cooperation/article71829800.ece",
+          "headline": "Pakistan, China agree to deepen bilateral maritime cooperation",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.25,
-        "spread": 0.05,
-        "left": 1,
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-17T17:37:09+00:00",
-      "last_seen": "2026-12-17T18:57:04+00:00",
+      "first_seen": "2026-12-18T04:40:05+00:00",
+      "last_seen": "2026-12-18T04:40:05+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.2781
+    },
+    {
+      "id": "d3b44593d5",
+      "title": "US strike kills three 'narco-terrorists' in Caribbean",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
+          "headline": "US strike kills three 'narco-terrorists' in Caribbean",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:39:00+00:00",
+      "last_seen": "2026-12-18T04:39:00+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "conflict",
-      "resonance": 0.1757
+      "resonance": 0.2763
     },
     {
-      "id": "144054725d",
-      "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
-      "signal_count": 2,
+      "id": "f3ecc2bcac",
+      "title": "Under their wing: the human ‘mothers’ who led an ibis odyssey",
+      "signal_count": 1,
       "sources": [
         {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342",
-          "headline": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
+          "outlet": "Japan Times",
+          "url": "https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/",
+          "headline": "Under their wing: the human ‘mothers’ who led an ibis odyssey",
           "platform": "rss"
-        },
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:38:00+00:00",
+      "last_seen": "2026-12-18T04:38:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.2746
+    },
+    {
+      "id": "94fd496994",
+      "title": "At least 15 people injured in clashes in southwestern Bangladesh ahead of Hasina’s planned return",
+      "signal_count": 1,
+      "sources": [
         {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
-          "headline": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/several-people-injured-in-clashes-in-southwestern-bangladesh-ahead-of-hasinas-planned-return/article71829789.ece",
+          "headline": "At least 15 people injured in clashes in southwestern Bangladesh ahead of Hasina’s planned return",
           "platform": "rss"
         }
       ],
@@ -441,27 +361,111 @@
         "mean": -0.1,
         "spread": 0.0,
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-17T15:48:53+00:00",
-      "last_seen": "2026-12-17T19:55:36+00:00",
+      "first_seen": "2026-12-18T04:37:48+00:00",
+      "last_seen": "2026-12-18T04:37:48+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.2742
+    },
+    {
+      "id": "c183ad6f21",
+      "title": "Ukrainian soldiers increasingly write posthumous letters to their loved ones: 'I've almost died so many times this year, it's finally time to write my farewell letter'",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/18/ukrainian-soldiers-increasingly-write-posthumous-letters-to-their-loved-ones-i-ve-almost-died-so-many-times-this-year-it-s-finally-time-to-write-my-farewell-letter_6806857_4.html",
+          "headline": "Ukrainian soldiers increasingly write posthumous letters to their loved ones: 'I've almost died so many times this year, it's finally time to write my farewell letter'",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:30:04+00:00",
+      "last_seen": "2026-12-18T04:30:04+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2611
+    },
+    {
+      "id": "320f88f7ef",
+      "title": "‘Kidults’ make their mark on toy market",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/",
+          "headline": "‘Kidults’ make their mark on toy market",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:29:00+00:00",
+      "last_seen": "2026-12-18T04:29:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "resonance": 0.2593
+    },
+    {
+      "id": "26a327cc10",
+      "title": "Lawyer questions witness accounts in alleged netball antisemitism case",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300",
+          "headline": "Lawyer questions witness accounts in alleged netball antisemitism case",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:27:06+00:00",
+      "last_seen": "2026-12-18T04:27:06+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
-      "resonance": 0.1341
+      "resonance": 0.2561
     },
     {
-      "id": "ca94ef2118",
-      "title": "How Polluters Have Gone Unpunished Under Trump",
+      "id": "0b4318e82c",
+      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
-          "headline": "How Polluters Have Gone Unpunished Under Trump",
+          "outlet": "The Guardian World",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+          "headline": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
           "platform": "rss"
         }
       ],
@@ -472,64 +476,24 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-17T20:22:33+00:00",
-      "last_seen": "2026-12-17T20:22:33+00:00",
+      "first_seen": "2026-12-18T04:22:24+00:00",
+      "last_seen": "2026-12-18T04:22:24+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1273
+      "topic": "conflict",
+      "resonance": 0.2483
     },
     {
-      "id": "70de17516b",
-      "title": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
-      "signal_count": 3,
-      "sources": [
-        {
-          "outlet": "El País (EN)",
-          "url": "https://english.elpais.com/usa/2026-12-17/us-commerce-secretary-says-that-alice-huang-nvidia-ceos-mistress-will-be-charged-very-soon.html",
-          "headline": "US commerce secretary says Alice Huang, Nvidia CEO’s mistress, will be charged ‘very soon’",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
-          "headline": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
-          "headline": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.167,
-        "spread": 0.047,
-        "left": 0,
-        "center": 3,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T15:30:49+00:00",
-      "last_seen": "2026-12-17T16:40:33+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.126
-    },
-    {
-      "id": "4a9b1b84af",
-      "title": "Live: US markets soar on last day of trading, Aussie dollar recovers",
+      "id": "430f849e60",
+      "title": "Indigenous anti-logging activist not punished for 'principled' protest",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
-          "headline": "Live: US markets soar on last day of trading, Aussie dollar recovers",
+          "url": "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806",
+          "headline": "Indigenous anti-logging activist not punished for 'principled' protest",
           "platform": "rss"
         }
       ],
@@ -540,58 +504,276 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-17T20:20:21+00:00",
-      "last_seen": "2026-12-17T20:20:21+00:00",
+      "first_seen": "2026-12-18T04:18:50+00:00",
+      "last_seen": "2026-12-18T04:18:50+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "economy",
-      "resonance": 0.1238
+      "topic": "society",
+      "resonance": 0.2424
     },
     {
-      "id": "fd58dda3c0",
-      "title": "US Congress overturns Trump’s veto on the release of new files in Epstein Case",
-      "signal_count": 2,
+      "id": "9efc254f04",
+      "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+      "signal_count": 1,
       "sources": [
         {
-          "outlet": "El País (EN)",
-          "url": "https://english.elpais.com/usa/2026-12-17/us-house-backs-overturning-trumps-veto-on-release-of-new-documents-related-to-the-epstein-case.html",
-          "headline": "US Congress overturns Trump’s veto on the release of new files in Epstein Case",
-          "platform": "rss"
-        },
-        {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
-          "headline": "‘Sickening’: Trump vetoes release of more Epstein files",
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+          "headline": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.15,
-        "spread": 0.05,
+        "mean": 0.1,
+        "spread": 0.0,
         "left": 0,
-        "center": 2,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-17T15:10:22+00:00",
-      "last_seen": "2026-12-17T19:54:29+00:00",
+      "first_seen": "2026-12-18T04:15:08+00:00",
+      "last_seen": "2026-12-18T04:15:08+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2364
+    },
+    {
+      "id": "440cad7262",
+      "title": "China’s brain-computer interface gains put it ahead in tech race",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+          "headline": "China’s brain-computer interface gains put it ahead in tech race",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:15:06+00:00",
+      "last_seen": "2026-12-18T04:15:06+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2363
+    },
+    {
+      "id": "3d0a30fa07",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Japan Times",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/",
+          "headline": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:09:00+00:00",
+      "last_seen": "2026-12-18T04:09:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2265
+    },
+    {
+      "id": "f13e3195f3",
+      "title": "Antisemitism report just the starting point, Jewish leaders say",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
+          "headline": "Antisemitism report just the starting point, Jewish leaders say",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:08:27+00:00",
+      "last_seen": "2026-12-18T04:08:27+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.2256
+    },
+    {
+      "id": "34cb935317",
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Guardian World",
+          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+          "headline": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:02:24+00:00",
+      "last_seen": "2026-12-18T04:02:24+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.216
+    },
+    {
+      "id": "d49d7859b8",
+      "title": "China’s coming AI-powered smart rifle could cut sniper training from a decade to days",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3378558/chinas-coming-ai-powered-smart-rifle-could-cut-sniper-training-decade-days",
+          "headline": "China’s coming AI-powered smart rifle could cut sniper training from a decade to days",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T04:00:42+00:00",
+      "last_seen": "2026-12-18T04:00:42+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2133
+    },
+    {
+      "id": "511521d4fb",
+      "title": "Israelis block roads in violent anti-government protests",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+          "headline": "Israelis block roads in violent anti-government protests",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:53:14+00:00",
+      "last_seen": "2026-12-18T03:53:14+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
-      "resonance": 0.1192
+      "resonance": 0.2017
     },
     {
-      "id": "c9ec447d1b",
-      "title": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
+      "id": "53957b5fef",
+      "title": "Cuba strengthens defences as US military pressure mounts",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+          "headline": "Cuba strengthens defences as US military pressure mounts",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:46:28+00:00",
+      "last_seen": "2026-12-18T03:46:28+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.1913
+    },
+    {
+      "id": "be53eed36a",
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+          "headline": "Romania says it foiled multiple Russian-linked sabotage attempts",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:39:16+00:00",
+      "last_seen": "2026-12-18T03:39:16+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1804
+    },
+    {
+      "id": "ad286dccb7",
+      "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Fox News",
-          "url": "https://www.foxnews.com/politics/families-shouldnt-pay-new-york-citys-war-gas-stoves-montana-ag-warns-supreme-court",
-          "headline": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
+          "url": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
+          "headline": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
           "platform": "rss"
         }
       ],
@@ -602,24 +784,276 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2026-12-17T20:15:38+00:00",
-      "last_seen": "2026-12-17T20:15:38+00:00",
+      "first_seen": "2026-12-18T03:36:53+00:00",
+      "last_seen": "2026-12-18T03:36:53+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.1769
+    },
+    {
+      "id": "cd43801992",
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+          "headline": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:33:59+00:00",
+      "last_seen": "2026-12-18T03:33:59+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.1726
+    },
+    {
+      "id": "58e092439f",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:17:44+00:00",
+      "last_seen": "2026-12-18T03:17:44+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.149
+    },
+    {
+      "id": "b51c9c6c06",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+          "headline": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:13:59+00:00",
+      "last_seen": "2026-12-18T03:13:59+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1437
+    },
+    {
+      "id": "bab2d037b3",
+      "title": "'Africa should be a priority for Europe'",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/opinion/article/2026/12/18/africa-should-be-a-priority-for-europe_6806791_23.html",
+          "headline": "'Africa should be a priority for Europe'",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:03:16+00:00",
+      "last_seen": "2026-12-18T03:03:16+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1288
+    },
+    {
+      "id": "a543a478b2",
+      "title": "Death row inmate served three last meals walks free from prison",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Sky News",
+          "url": "https://news.sky.com/story/richard-glossip-death-row-inmate-who-faced-nine-execution-dates-walks-free-13625172",
+          "headline": "Death row inmate served three last meals walks free from prison",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T03:00:00+00:00",
+      "last_seen": "2026-12-18T03:00:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1243
+    },
+    {
+      "id": "e91fe3e78a",
+      "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses",
+          "headline": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-18T02:44:20+00:00",
+      "last_seen": "2026-12-18T02:44:20+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.1033
+    },
+    {
+      "id": "2c3dcfca8d",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "headline": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T02:38:57+00:00",
+      "last_seen": "2026-12-18T02:38:57+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
-      "resonance": 0.1163
+      "resonance": 0.0963
     },
     {
-      "id": "e2e5da26c1",
-      "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+      "id": "687ed7d331",
+      "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+          "headline": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-18T02:34:54+00:00",
+      "last_seen": "2026-12-18T02:34:54+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.091
+    },
+    {
+      "id": "e1bcff3f35",
+      "title": "US population growth slows to 80-year low as more people leave than enter",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/18/us-population-growth-slows-to-80-year-low-as-more-people-leave-than-enter_6806758_4.html",
+          "headline": "US population growth slows to 80-year low as more people leave than enter",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-18T02:28:07+00:00",
+      "last_seen": "2026-12-18T02:28:07+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.0823
+    },
+    {
+      "id": "e1d7ed80a6",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-          "headline": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
           "platform": "rss"
         }
       ],
@@ -630,551 +1064,33 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-17T20:15:00+00:00",
-      "last_seen": "2026-12-17T20:15:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "sport",
-      "resonance": 0.1153
-    },
-    {
-      "id": "6bbc73b669",
-      "title": "Mariners captain says women's side 'left for dead' after club sale",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104",
-          "headline": "Mariners captain says women's side 'left for dead' after club sale",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T20:14:44+00:00",
-      "last_seen": "2026-12-17T20:14:44+00:00",
+      "first_seen": "2026-12-18T02:01:55+00:00",
+      "last_seen": "2026-12-18T02:01:55+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "tech",
-      "resonance": 0.1149
-    },
-    {
-      "id": "d1184a4b13",
-      "title": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
-          "headline": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T20:11:10+00:00",
-      "last_seen": "2026-12-17T20:11:10+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.1093
-    },
-    {
-      "id": "951a7c4ee8",
-      "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956",
-          "headline": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T20:08:14+00:00",
-      "last_seen": "2026-12-17T20:08:14+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1048
-    },
-    {
-      "id": "3675f7e454",
-      "title": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
-      "signal_count": 2,
-      "sources": [
-        {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty",
-          "headline": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/news/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty-report",
-          "headline": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.25,
-        "spread": 0.0,
-        "left": 2,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:01:22+00:00",
-      "last_seen": "2026-12-17T20:12:02+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.0959
-    },
-    {
-      "id": "16a91b7f88",
-      "title": "AI that turned mathematics upside down, named scientific milestone of the year",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El País (EN)",
-          "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
-          "headline": "AI that turned mathematics upside down, named scientific milestone of the year",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:59:45+00:00",
-      "last_seen": "2026-12-17T19:59:45+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0918
-    },
-    {
-      "id": "e50783ea20",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-          "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:55:41+00:00",
-      "last_seen": "2026-12-17T19:55:41+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0856
-    },
-    {
-      "id": "e7d0057725",
-      "title": "How Travis Pastrana helped Brandon Semenuk become the rally champion who would eventually beat him",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/travis-pastrana-helped-brandon-semenuk-become-rally-champion-beat-him",
-          "headline": "How Travis Pastrana helped Brandon Semenuk become the rally champion who would eventually beat him",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-17T19:54:14+00:00",
-      "last_seen": "2026-12-17T19:54:14+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0835
-    },
-    {
-      "id": "f86c2f42b1",
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-          "headline": "Apple and Micron announce $8.5 billion deal for American-made memory",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:51:27+00:00",
-      "last_seen": "2026-12-17T19:51:27+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0793
-    },
-    {
-      "id": "4600c3ac6b",
-      "title": "Elle Duncan calls coaching Caitlin Clark a ‘thankless job’ and takes a shot at former colleagues",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/elle-duncan-calls-coaching-caitlin-clark-thankless-job-takes-shot-former-colleagues",
-          "headline": "Elle Duncan calls coaching Caitlin Clark a ‘thankless job’ and takes a shot at former colleagues",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-17T19:48:47+00:00",
-      "last_seen": "2026-12-17T19:48:47+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "sport",
-      "resonance": 0.0754
-    },
-    {
-      "id": "e35fbc932b",
-      "title": "Comics to the rescue: The antidote for a post-literate world?",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world",
-          "headline": "Comics to the rescue: The antidote for a post-literate world?",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:45:28+00:00",
-      "last_seen": "2026-12-17T19:45:28+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0705
-    },
-    {
-      "id": "8bdc82cc5c",
-      "title": "Iran attacks most tankers in single day since start of war",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-          "headline": "Iran attacks most tankers in single day since start of war",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:44:09+00:00",
-      "last_seen": "2026-12-17T19:44:09+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.0685
-    },
-    {
-      "id": "1e0b4de199",
-      "title": "Bengal mine explosion LIVE: Officials say 18 more bodies recovered, death toll rises to 36",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-          "headline": "Bengal mine explosion LIVE: Officials say 18 more bodies recovered, death toll rises to 36",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:39:15+00:00",
-      "last_seen": "2026-12-17T19:39:15+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0614
-    },
-    {
-      "id": "525050e072",
-      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-          "headline": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:37:13+00:00",
-      "last_seen": "2026-12-17T19:37:13+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0585
-    },
-    {
-      "id": "14a0970b1a",
-      "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/news/china-sought-safe-transit-red-sea-oil-shipments-houthis-report",
-          "headline": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.25,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:37:03+00:00",
-      "last_seen": "2026-12-17T19:37:03+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0582
-    },
-    {
-      "id": "82d4bda689",
-      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "WIRED",
-          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-          "headline": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:36:49+00:00",
-      "last_seen": "2026-12-17T19:36:49+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.0579
-    },
-    {
-      "id": "c35bf78982",
-      "title": "Israel-Syria security deal in high demand, but details still unclear",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Deutsche Welle",
-          "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
-          "headline": "Israel-Syria security deal in high demand, but details still unclear",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:32:00+00:00",
-      "last_seen": "2026-12-17T19:32:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.051
-    },
-    {
-      "id": "432e3f7379",
-      "title": "UN chief 'strongly condemns' Israel's killing of peacekeepers in Syria",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-strongly-condemns-killing-peacekeepers-syria",
-          "headline": "UN chief 'strongly condemns' Israel's killing of peacekeepers in Syria",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.25,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-17T19:31:17+00:00",
-      "last_seen": "2026-12-17T19:31:17+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
       "resonance": 0.05
     }
   ],
   "edges": [
     {
-      "source": "6cead18cce",
-      "target": "9072fc4d19",
-      "weight": 0.088,
+      "source": "de27c70b9f",
+      "target": "2c3dcfca8d",
+      "weight": 0.144,
       "type": "thematic"
     },
     {
-      "source": "0861d92647",
-      "target": "50de81384b",
-      "weight": 0.893,
+      "source": "de27c70b9f",
+      "target": "e1d7ed80a6",
+      "weight": 0.138,
       "type": "thematic"
     },
     {
-      "source": "eb0c6d35ab",
-      "target": "50de81384b",
-      "weight": 0.027,
-      "type": "thematic"
-    },
-    {
-      "source": "50de81384b",
-      "target": "fd58dda3c0",
-      "weight": 0.373,
-      "type": "thematic"
-    },
-    {
-      "source": "ac99ea0538",
-      "target": "f86c2f42b1",
-      "weight": 0.033,
-      "type": "thematic"
-    },
-    {
-      "source": "144054725d",
-      "target": "70de17516b",
-      "weight": 0.702,
-      "type": "thematic"
-    },
-    {
-      "source": "144054725d",
-      "target": "82d4bda689",
-      "weight": 0.236,
-      "type": "thematic"
-    },
-    {
-      "source": "3675f7e454",
-      "target": "8bdc82cc5c",
-      "weight": 0.174,
-      "type": "thematic"
-    },
-    {
-      "source": "c35bf78982",
-      "target": "432e3f7379",
-      "weight": 0.296,
+      "source": "53957b5fef",
+      "target": "687ed7d331",
+      "weight": 0.325,
       "type": "thematic"
     }
   ],
@@ -1221,7 +1137,7 @@
     },
     "Washington Post": {
       "ok": true,
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "The Atlantic": {

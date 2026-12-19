@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-19T19:38:12.974631+00:00",
+  "generated_at": "2026-12-19T22:52:05.858547+00:00",
   "node_count": 35,
-  "edge_count": 6,
+  "edge_count": 10,
   "nodes": [
+    {
+      "id": "4f06ff65f6",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Hacker News",
+          "url": "https://dumpclaude.com/",
+          "headline": "Cancel Claude and Keep AI Research Open",
+          "platform": "hackernews"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:29:21+00:00",
+      "last_seen": "2026-12-19T21:29:21+00:00",
+      "platforms": [
+        "hackernews"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.28
+    },
     {
       "id": "de592c46a1",
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
@@ -32,14 +60,14 @@
       "resonance": 0.28
     },
     {
-      "id": "e4bbb79362",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "id": "2527e36f39",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Hacker News",
-          "url": "https://github.com/the-shop/mitnc",
-          "headline": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://news.ycombinator.com/item?id=50968901",
+          "headline": "Tell HN: LinkedIn is resorting to fraud to sell premium",
           "platform": "hackernews"
         }
       ],
@@ -50,58 +78,458 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-19T16:14:51+00:00",
-      "last_seen": "2026-12-19T16:14:51+00:00",
+      "first_seen": "2026-12-19T19:18:21+00:00",
+      "last_seen": "2026-12-19T19:18:21+00:00",
       "platforms": [
         "hackernews"
       ],
       "geo_regions": [],
-      "topic": "tech",
+      "topic": "world",
       "resonance": 0.28
     },
     {
-      "id": "b3c2cda43c",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "signal_count": 1,
+      "id": "bb8c33be3f",
+      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+      "signal_count": 2,
       "sources": [
         {
-          "outlet": "Hacker News",
-          "url": "https://twitter.com/mark_k/status/2134189805395120497",
-          "headline": "Anthropic is becoming one of the greatest threats to scientific freedom",
-          "platform": "hackernews"
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+          "headline": "Three people survive strike on drug boat in Pacific, U.S. military says",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "headline": "Three survivors rescued after US boat strike in Pacific",
+          "platform": "rss"
         }
       ],
       "bias": {
-        "mean": 0.0,
+        "mean": -0.15,
+        "spread": 0.05,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:10:29+00:00",
+      "last_seen": "2026-12-19T22:10:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.3499
+    },
+    {
+      "id": "12ae4b65c1",
+      "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/19/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments_6808474_4.html",
+          "headline": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+          "headline": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T20:56:48+00:00",
+      "last_seen": "2026-12-19T21:23:12+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.2738
+    },
+    {
+      "id": "326559a03a",
+      "title": "Netanyahu vows to fight new Israeli government 'everywhere'",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/19/netanyahu-vows-to-fight-new-israeli-government-everywhere_6808507_4.html",
+          "headline": "Netanyahu vows to fight new Israeli government 'everywhere'",
+          "platform": "rss"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+          "headline": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.05,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T20:17:34+00:00",
+      "last_seen": "2026-12-19T22:06:01+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.2679
+    },
+    {
+      "id": "a910c1bd0b",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "BBC World Service",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "headline": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "platform": "rss"
+        },
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+          "headline": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.05,
+        "spread": 0.05,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T20:28:35+00:00",
+      "last_seen": "2026-12-19T20:38:17+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.2093
+    },
+    {
+      "id": "d727ff1dbd",
+      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+          "headline": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+          "headline": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+          "platform": "rss"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
+          "headline": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.033,
+        "spread": 0.094,
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T15:06:01+00:00",
+      "last_seen": "2026-12-19T21:10:43+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.1915
+    },
+    {
+      "id": "e83dd46637",
+      "title": "Fence installed around historic cathedral in Darwin over crime concerns",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252",
+          "headline": "Fence installed around historic cathedral in Darwin over crime concerns",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
         "spread": 0.0,
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-19T14:06:24+00:00",
-      "last_seen": "2026-12-19T14:06:24+00:00",
+      "first_seen": "2026-12-19T22:41:43+00:00",
+      "last_seen": "2026-12-19T22:41:43+00:00",
       "platforms": [
-        "hackernews"
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "society",
+      "resonance": 0.1853
+    },
+    {
+      "id": "83a2b5beff",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+          "headline": "Chile suspends Anglo American copper mine after pollution spill",
+          "platform": "rss"
+        },
+        {
+          "outlet": "BBC World Service",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.05,
+        "spread": 0.05,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T19:07:20+00:00",
+      "last_seen": "2026-12-19T21:30:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1843
+    },
+    {
+      "id": "6a5afc9300",
+      "title": "Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/entertainment/denis-villeneuve-robert-pattinson-rock-star-james-bond-inner-darkness",
+          "headline": "Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-19T22:40:36+00:00",
+      "last_seen": "2026-12-19T22:40:36+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1837
+    },
+    {
+      "id": "bc34eedb58",
+      "title": "Experts warn of privacy concerns with AI toys targeted at children",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
+          "headline": "Experts warn of privacy concerns with AI toys targeted at children",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:35:21+00:00",
+      "last_seen": "2026-12-19T22:35:21+00:00",
+      "platforms": [
+        "rss"
       ],
       "geo_regions": [],
       "topic": "tech",
-      "resonance": 0.28
+      "resonance": 0.1759
+    },
+    {
+      "id": "2eb68a8c8a",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+          "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:33:45+00:00",
+      "last_seen": "2026-12-19T22:33:45+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.1736
+    },
+    {
+      "id": "e74d065484",
+      "title": "Advocates say partners staying on maternity wards overnight 'necessary, needed'",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434",
+          "headline": "Advocates say partners staying on maternity wards overnight 'necessary, needed'",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:32:27+00:00",
+      "last_seen": "2026-12-19T22:32:27+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.1717
+    },
+    {
+      "id": "6f7e89290c",
+      "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
+          "headline": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-19T22:32:26+00:00",
+      "last_seen": "2026-12-19T22:32:26+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1716
+    },
+    {
+      "id": "7983cec3d2",
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "NPR News",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+          "headline": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:31:42+00:00",
+      "last_seen": "2026-12-19T22:31:42+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1706
+    },
+    {
+      "id": "bb2fbbe2c1",
+      "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/outkick-sports/bills-star-james-cook-verge-setting-nfl-record-most-consecutive-games-touchdown",
+          "headline": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-19T22:22:29+00:00",
+      "last_seen": "2026-12-19T22:22:29+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.1573
     },
     {
       "id": "cd9789f0ad",
       "title": "Romania blames Russia over drone attacks on ships in Black Sea",
-      "signal_count": 6,
+      "signal_count": 4,
       "sources": [
         {
           "outlet": "ABC Australia",
           "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
           "headline": "Romania blames Russia for Black Sea drone strikes on ships",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
-          "headline": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
           "platform": "rss"
         },
         {
@@ -121,29 +549,399 @@
           "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
           "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
           "platform": "rss"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-          "headline": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-          "platform": "rss"
         }
       ],
       "bias": {
-        "mean": 0.033,
-        "spread": 0.269,
+        "mean": -0.075,
+        "spread": 0.109,
         "left": 0,
-        "center": 5,
-        "right": 1
+        "center": 4,
+        "right": 0
       },
-      "first_seen": "2026-12-19T08:51:02+00:00",
+      "first_seen": "2026-12-19T15:39:29+00:00",
       "last_seen": "2026-12-19T18:51:13+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "conflict",
-      "resonance": 0.4377
+      "resonance": 0.1548
+    },
+    {
+      "id": "5b143ec45a",
+      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "headline": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:11:36+00:00",
+      "last_seen": "2026-12-19T22:11:36+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "resonance": 0.142
+    },
+    {
+      "id": "99f7ec394a",
+      "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+          "headline": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:07:15+00:00",
+      "last_seen": "2026-12-19T22:07:15+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.136
+    },
+    {
+      "id": "456c167e46",
+      "title": "King's Christmas message to come from Highgrove for first time",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+          "headline": "King's Christmas message to come from Highgrove for first time",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:02:29+00:00",
+      "last_seen": "2026-12-19T22:02:29+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1295
+    },
+    {
+      "id": "68e43fc256",
+      "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+          "headline": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:01:45+00:00",
+      "last_seen": "2026-12-19T22:01:45+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.1285
+    },
+    {
+      "id": "3d0b9e0087",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+          "headline": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:00:39+00:00",
+      "last_seen": "2026-12-19T22:00:39+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.127
+    },
+    {
+      "id": "7e0da909be",
+      "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
+          "headline": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T22:00:09+00:00",
+      "last_seen": "2026-12-19T22:00:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.1263
+    },
+    {
+      "id": "c5962b95aa",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+          "headline": "Police fire tear gas as anti-government protests sweep France",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:53:46+00:00",
+      "last_seen": "2026-12-19T21:53:46+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "society",
+      "resonance": 0.1178
+    },
+    {
+      "id": "93d7f1d428",
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+          "headline": "Strictly Come Dancing crowns its latest winner",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:49:01+00:00",
+      "last_seen": "2026-12-19T21:49:01+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1115
+    },
+    {
+      "id": "0ec5361c2d",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:46:30+00:00",
+      "last_seen": "2026-12-19T21:46:30+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1082
+    },
+    {
+      "id": "c07b4e18cf",
+      "title": "France deploys 70,000 police to stanch protests over high costs",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+          "headline": "France deploys 70,000 police to stanch protests over high costs",
+          "platform": "rss"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+          "headline": "France deploys 70,000 police and imposes restrictions on cost of living",
+          "platform": "rss"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+          "headline": "France deploys police and imposes restrictions ahead of cost of living protests",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.167,
+        "spread": 0.094,
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T14:08:11+00:00",
+      "last_seen": "2026-12-19T21:45:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "society",
+      "resonance": 0.1072
+    },
+    {
+      "id": "283f9850cf",
+      "title": "Hong Kong is back. But it’s a reinvention, not a return",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378372/hong-kong-back-its-reinvention-not-return",
+          "headline": "Hong Kong is back. But it’s a reinvention, not a return",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:30:05+00:00",
+      "last_seen": "2026-12-19T21:30:05+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.0871
+    },
+    {
+      "id": "9c7676a680",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+          "headline": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:26:42+00:00",
+      "last_seen": "2026-12-19T21:26:42+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.0829
+    },
+    {
+      "id": "b900a3404b",
+      "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/massacre-them-all-we-want-videos-french-pupils-jewish-schools-sent-help-israeli-army-during",
+          "headline": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.25,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:21:59+00:00",
+      "last_seen": "2026-12-19T21:21:59+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "resonance": 0.077
     },
     {
       "id": "641f3f7c9e",
@@ -159,7 +957,7 @@
         {
           "outlet": "Sky News",
           "url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
-          "headline": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
+          "headline": "Hundreds arrested in French cost-of-living protests",
           "platform": "rss"
         }
       ],
@@ -177,883 +975,91 @@
       ],
       "geo_regions": [],
       "topic": "society",
-      "resonance": 0.3054
+      "resonance": 0.0733
     },
     {
-      "id": "a5fb2e7047",
-      "title": "Antisemitic terror attack fears persist after royal commission findings",
+      "id": "2b151e2cc2",
+      "title": "Nigeria faces widespread electricity outage",
       "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
-          "headline": "Antisemitic terror attack fears persist after royal commission findings",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:33:35+00:00",
-      "last_seen": "2026-12-19T19:33:35+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.1853
-    },
-    {
-      "id": "d727ff1dbd",
-      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-      "signal_count": 2,
-      "sources": [
-        {
-          "outlet": "Deutsche Welle",
-          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-          "headline": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-          "platform": "rss"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
-          "headline": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.1,
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T15:06:01+00:00",
-      "last_seen": "2026-12-19T18:57:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.1841
-    },
-    {
-      "id": "25336e9559",
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-          "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:27:45+00:00",
-      "last_seen": "2026-12-19T19:27:45+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1773
-    },
-    {
-      "id": "f629ca4cb2",
-      "title": "China 'Dune' premiere canceled amid rumored costume furor",
-      "signal_count": 3,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-          "headline": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-          "platform": "rss"
-        },
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
-          "headline": "China cancels Dune screenings after Dalai Lama cited as costume inspiration",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Deutsche Welle",
-          "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furor/a-80265577?maca=en-rss-en-all-1573-rdf",
-          "headline": "China 'Dune' premiere canceled amid rumored costume furor",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.133,
-        "spread": 0.047,
-        "left": 0,
-        "center": 3,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T08:53:00+00:00",
-      "last_seen": "2026-12-19T18:04:30+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1701
-    },
-    {
-      "id": "77195be87d",
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:21:33+00:00",
-      "last_seen": "2026-12-19T19:21:33+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.1689
-    },
-    {
-      "id": "e8c2c66e12",
-      "title": "The 'closing of a chapter' in Tyrrell case to leave questions unanswered",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
-          "headline": "The 'closing of a chapter' in Tyrrell case to leave questions unanswered",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:21:16+00:00",
-      "last_seen": "2026-12-19T19:21:16+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1685
-    },
-    {
-      "id": "237f40e418",
-      "title": "Alleged AI usage, wrong answers, poor questions and rank disparities in CLAT 2027: Online petitioners seek reform and accountability",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/bangalore/alleged-ai-usage-wrong-answers-poor-questions-and-rank-disparities-in-clat-2027-online-petitioners-seek-reform-and-accountability/article71834476.ece",
-          "headline": "Alleged AI usage, wrong answers, poor questions and rank disparities in CLAT 2027: Online petitioners seek reform and accountability",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:19:43+00:00",
-      "last_seen": "2026-12-19T19:19:43+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1664
-    },
-    {
-      "id": "e1a862fe6c",
-      "title": "AAP targets Delhi government over Private Universities Bill; Minister expected to give reply in Assembly next week",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/Delhi/aap-targets-delhi-government-over-private-universities-bill-minister-expected-to-give-reply-in-assembly-next-week/article71835766.ece",
-          "headline": "AAP targets Delhi government over Private Universities Bill; Minister expected to give reply in Assembly next week",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:19:29+00:00",
-      "last_seen": "2026-12-19T19:19:29+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.1661
-    },
-    {
-      "id": "cfa9e29368",
-      "title": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/cities/bangalore/karnataka-lokayukta-probes-alleged-irregularities-in-khata-transfer-of-34-acres/article71835737.ece",
-          "headline": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:18:21+00:00",
-      "last_seen": "2026-12-19T19:18:21+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1646
-    },
-    {
-      "id": "7c4fe633e0",
-      "title": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/former-ny-mets-infielder-mike-phillips-buddy-keith-hernandez-passes-away-76",
-          "headline": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-19T19:15:10+00:00",
-      "last_seen": "2026-12-19T19:15:10+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1603
-    },
-    {
-      "id": "e97c49e5a8",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "BBC World Service",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-          "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:12:38+00:00",
-      "last_seen": "2026-12-19T19:12:38+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.1569
-    },
-    {
-      "id": "03486201ea",
-      "title": "Liz Bullen works seven days a week to help others but food charities need support",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396",
-          "headline": "Liz Bullen works seven days a week to help others but food charities need support",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:12:28+00:00",
-      "last_seen": "2026-12-19T19:12:28+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1567
-    },
-    {
-      "id": "83a2b5beff",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "BBC World Service",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:07:20+00:00",
-      "last_seen": "2026-12-19T19:07:20+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.15
-    },
-    {
-      "id": "b06a6f7d21",
-      "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-      "signal_count": 2,
       "sources": [
         {
           "outlet": "France 24",
-          "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-          "headline": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+          "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+          "headline": "Nigeria faces widespread electricity outage",
           "platform": "rss"
-        },
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-19T21:17:44+00:00",
+      "last_seen": "2026-12-19T21:17:44+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.0718
+    },
+    {
+      "id": "99ab6451ca",
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "signal_count": 1,
+      "sources": [
         {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-          "headline": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+          "outlet": "NPR News",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+          "headline": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
           "platform": "rss"
         }
       ],
       "bias": {
         "mean": -0.15,
-        "spread": 0.05,
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T12:27:30+00:00",
-      "last_seen": "2026-12-19T18:57:38+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.1466
-    },
-    {
-      "id": "fb73872967",
-      "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Guardian World",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-          "headline": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T19:00:45+00:00",
-      "last_seen": "2026-12-19T19:00:45+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1415
-    },
-    {
-      "id": "b5385890f8",
-      "title": "Trigger warnings at the theater: How much is too much?",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Le Monde (EN)",
-          "url": "https://www.lemonde.fr/en/culture/article/2026/12/19/trigger-warnings-and-the-theater-how-much-is-too-much_6808441_30.html",
-          "headline": "Trigger warnings at the theater: How much is too much?",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
         "spread": 0.0,
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-19T19:00:07+00:00",
-      "last_seen": "2026-12-19T19:00:07+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.1406
-    },
-    {
-      "id": "fb12597082",
-      "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/us/colorado-mom-disappeared-hike-nearly-20-years-later-pastors-dream-helped-solve-mountain-mystery",
-          "headline": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-19T19:00:04+00:00",
-      "last_seen": "2026-12-19T19:00:04+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1406
-    },
-    {
-      "id": "a448ca6800",
-      "title": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/entertainment/jennifer-beals-slept-new-york-park-landing-flashdance-breakout-role",
-          "headline": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-19T19:00:03+00:00",
-      "last_seen": "2026-12-19T19:00:03+00:00",
+      "first_seen": "2026-12-19T21:00:36+00:00",
+      "last_seen": "2026-12-19T21:00:36+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
-      "resonance": 0.1406
+      "resonance": 0.0512
     },
     {
-      "id": "cdfbe7013d",
-      "title": "France moves to normalise ties with Israel without demanding concessions on Palestine",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
-          "headline": "France moves to normalise ties with Israel without demanding concessions on Palestine",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.25,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:49:30+00:00",
-      "last_seen": "2026-12-19T18:49:30+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1272
-    },
-    {
-      "id": "f6bb054f16",
-      "title": "Fresh nationwide protests in France, thousands of police officers deployed",
-      "signal_count": 3,
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
-          "headline": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
-          "platform": "rss"
-        },
-        {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
-          "headline": "Fresh nationwide protests in France, thousands of police officers deployed",
-          "platform": "rss"
-        },
-        {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
-          "headline": "French protests: 70,000 officers deployed amid fears of violence",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 3,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T11:44:13+00:00",
-      "last_seen": "2026-12-19T18:35:54+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "resonance": 0.1164
-    },
-    {
-      "id": "632dc2f686",
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "headline": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:33:08+00:00",
-      "last_seen": "2026-12-19T18:33:08+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1071
-    },
-    {
-      "id": "6272ff568f",
-      "title": "Three dead in Londonderry house fire",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-          "headline": "Three dead in Londonderry house fire",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:27:37+00:00",
-      "last_seen": "2026-12-19T18:27:37+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1005
-    },
-    {
-      "id": "16fdd695e8",
-      "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-          "headline": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:25:32+00:00",
-      "last_seen": "2026-12-19T18:25:32+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "resonance": 0.098
-    },
-    {
-      "id": "e1b3ad3b5d",
-      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-          "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:17:53+00:00",
-      "last_seen": "2026-12-19T18:17:53+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.089
-    },
-    {
-      "id": "7a072a52db",
-      "title": "Spectacular judo and golden moments at the Dushanbe World Judo Masters",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/19/spectacular-judo-and-golden-moments-at-the-dushanbe-world-judo-masters",
-          "headline": "Spectacular judo and golden moments at the Dushanbe World Judo Masters",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:12:02+00:00",
-      "last_seen": "2026-12-19T18:12:02+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0822
-    },
-    {
-      "id": "c0f5a66e39",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "id": "b979f4fbe7",
+      "title": "Short Story",
       "signal_count": 2,
       "sources": [
         {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-          "headline": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
+          "headline": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
           "platform": "rss"
         },
         {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-hit-power-station-saudi-arabia-second-time",
-          "headline": "Yemen's Houthis say they hit power station in Saudi Arabia for second time",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.225,
-        "spread": 0.025,
-        "left": 1,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T14:03:07+00:00",
-      "last_seen": "2026-12-19T17:19:35+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.0809
-    },
-    {
-      "id": "60f0c79a95",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-          "headline": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:00:00+00:00",
-      "last_seen": "2026-12-19T18:00:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0686
-    },
-    {
-      "id": "15750e0e4f",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-          "headline": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T18:00:00+00:00",
-      "last_seen": "2026-12-19T18:00:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0686
-    },
-    {
-      "id": "252dabd062",
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-          "headline": "As the US slashes food aid, charities in its capital struggle to keep up",
+          "outlet": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+          "headline": "Short Story",
           "platform": "rss"
         }
       ],
       "bias": {
         "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
+        "spread": 0.1,
+        "left": 1,
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-19T17:52:54+00:00",
-      "last_seen": "2026-12-19T17:52:54+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0608
-    },
-    {
-      "id": "db788182a3",
-      "title": "The Dangers of the Anti-Aging Obsession",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Atlantic",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/?utm_source=feed",
-          "headline": "The Dangers of the Anti-Aging Obsession",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.25,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-19T17:43:00+00:00",
-      "last_seen": "2026-12-19T17:43:00+00:00",
+      "first_seen": "2026-12-19T11:23:10+00:00",
+      "last_seen": "2026-12-19T21:06:19+00:00",
       "platforms": [
         "rss"
       ],
@@ -1064,39 +1070,63 @@
   ],
   "edges": [
     {
-      "source": "641f3f7c9e",
-      "target": "77195be87d",
-      "weight": 0.148,
+      "source": "12ae4b65c1",
+      "target": "a910c1bd0b",
+      "weight": 0.132,
       "type": "thematic"
     },
     {
-      "source": "641f3f7c9e",
-      "target": "f6bb054f16",
+      "source": "326559a03a",
+      "target": "99f7ec394a",
+      "weight": 0.361,
+      "type": "thematic"
+    },
+    {
+      "source": "6a5afc9300",
+      "target": "bb2fbbe2c1",
+      "weight": 0.068,
+      "type": "thematic"
+    },
+    {
+      "source": "2eb68a8c8a",
+      "target": "99f7ec394a",
+      "weight": 0.124,
+      "type": "thematic"
+    },
+    {
+      "source": "99f7ec394a",
+      "target": "c5962b95aa",
+      "weight": 0.072,
+      "type": "thematic"
+    },
+    {
+      "source": "456c167e46",
+      "target": "93d7f1d428",
+      "weight": 0.012,
+      "type": "thematic"
+    },
+    {
+      "source": "456c167e46",
+      "target": "641f3f7c9e",
+      "weight": 0.003,
+      "type": "thematic"
+    },
+    {
+      "source": "c5962b95aa",
+      "target": "c07b4e18cf",
+      "weight": 0.485,
+      "type": "thematic"
+    },
+    {
+      "source": "c5962b95aa",
+      "target": "641f3f7c9e",
+      "weight": 0.135,
+      "type": "thematic"
+    },
+    {
+      "source": "c07b4e18cf",
+      "target": "641f3f7c9e",
       "weight": 0.157,
-      "type": "thematic"
-    },
-    {
-      "source": "77195be87d",
-      "target": "f6bb054f16",
-      "weight": 0.1,
-      "type": "thematic"
-    },
-    {
-      "source": "03486201ea",
-      "target": "252dabd062",
-      "weight": 0.185,
-      "type": "thematic"
-    },
-    {
-      "source": "f6bb054f16",
-      "target": "16fdd695e8",
-      "weight": 0.065,
-      "type": "thematic"
-    },
-    {
-      "source": "632dc2f686",
-      "target": "6272ff568f",
-      "weight": 0.11,
       "type": "thematic"
     }
   ],
@@ -1143,7 +1173,7 @@
     },
     "Washington Post": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "The Atlantic": {

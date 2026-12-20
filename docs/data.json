@@ -1,8 +1,36 @@
 {
-  "generated_at": "2026-12-20T19:52:27.071038+00:00",
+  "generated_at": "2026-12-20T23:13:14.901035+00:00",
   "node_count": 35,
-  "edge_count": 4,
+  "edge_count": 2,
   "nodes": [
+    {
+      "id": "6af0662aa4",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Hacker News",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "headline": "I got a live feed of everyone's Gemini chat titles",
+          "platform": "hackernews"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T19:52:05+00:00",
+      "last_seen": "2026-12-20T19:52:05+00:00",
+      "platforms": [
+        "hackernews"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.28
+    },
     {
       "id": "2f6568cc89",
       "title": "It's already too late",
@@ -32,14 +60,14 @@
       "resonance": 0.28
     },
     {
-      "id": "dbfc190e91",
-      "title": "3FS: High Performance Distributed Filesystem",
+      "id": "da697f7f0e",
+      "title": "Ask HN: What are your predictions for 2027?",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Hacker News",
-          "url": "https://github.com/deepseek-ai/3fs",
-          "headline": "3FS: High Performance Distributed Filesystem",
+          "url": "https://news.ycombinator.com/item?id=50977627",
+          "headline": "Ask HN: What are your predictions for 2027?",
           "platform": "hackernews"
         }
       ],
@@ -50,8 +78,8 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-20T18:22:56+00:00",
-      "last_seen": "2026-12-20T18:22:56+00:00",
+      "first_seen": "2026-12-20T15:06:01+00:00",
+      "last_seen": "2026-12-20T15:06:01+00:00",
       "platforms": [
         "hackernews"
       ],
@@ -60,14 +88,526 @@
       "resonance": 0.28
     },
     {
-      "id": "5a9909c437",
-      "title": "Man United to spend Christmas at the bottom of the Premier League",
+      "id": "058b03f42e",
+      "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
       "signal_count": 2,
       "sources": [
         {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+          "headline": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "platform": "rss"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship",
+          "headline": "Fuel leak halts launch countdown for SpaceX’s supersized Starship",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.1,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T21:54:25+00:00",
+      "last_seen": "2026-12-20T21:55:40+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "science",
+      "resonance": 0.3783
+    },
+    {
+      "id": "4a6f8ab1b0",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "BBC World Service",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+          "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "platform": "rss"
+        },
+        {
+          "outlet": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "headline": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.133,
+        "spread": 0.125,
+        "left": 1,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T16:54:43+00:00",
+      "last_seen": "2026-12-20T22:19:15+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.3535
+    },
+    {
+      "id": "348e324f27",
+      "title": "France's foreign minister urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/french-fm-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion/article71839314.ece",
+          "headline": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/20/france-s-foreign-minister-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion_6809035_4.html",
+          "headline": "France's foreign minister urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.05,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T17:49:07+00:00",
+      "last_seen": "2026-12-20T22:55:44+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.2698
+    },
+    {
+      "id": "948dc904a3",
+      "title": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/outkick-sports/three-nfl-head-coaches-hot-seat-turn-heat-higher-day-brutal-inexplicable-losses",
+          "headline": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-20T23:03:48+00:00",
+      "last_seen": "2026-12-20T23:03:48+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "resonance": 0.2497
+    },
+    {
+      "id": "bbe7fb6f98",
+      "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+          "headline": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-20T23:02:03+00:00",
+      "last_seen": "2026-12-20T23:02:03+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2464
+    },
+    {
+      "id": "137f691e28",
+      "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+          "headline": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T23:00:12+00:00",
+      "last_seen": "2026-12-20T23:00:12+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2429
+    },
+    {
+      "id": "73ea6756ed",
+      "title": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/presented/news/hong-kong/topics/principals-forum/article/3378639/principals-forum-unites-school-leaders-strengthen-youth-wellbeing-ai-driven-era",
+          "headline": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T23:00:11+00:00",
+      "last_seen": "2026-12-20T23:00:11+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.2429
+    },
+    {
+      "id": "28aa9133ec",
+      "title": "Israel’s Eisenkot condemns violence at anti-government protests",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent",
+          "headline": "Israel’s PM Eisenkot condemns anti-government protest that turned violent",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
+          "headline": "Israel’s Eisenkot condemns violence at anti-government protests",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.2,
+        "left": 1,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T16:00:00+00:00",
+      "last_seen": "2026-12-20T22:34:35+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.2079
+    },
+    {
+      "id": "c42ba8af6f",
+      "title": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack",
+          "headline": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.25,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:39:29+00:00",
+      "last_seen": "2026-12-20T22:39:29+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "resonance": 0.2049
+    },
+    {
+      "id": "dd6823ed0b",
+      "title": "Farmer who is 'not the best swimmer' becomes first to conquer Darling River",
+      "signal_count": 1,
+      "sources": [
+        {
           "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522",
-          "headline": "Man United to spend Christmas at the bottom of the Premier League",
+          "url": "https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494",
+          "headline": "Farmer who is 'not the best swimmer' becomes first to conquer Darling River",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:39:07+00:00",
+      "last_seen": "2026-12-20T22:39:07+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.2042
+    },
+    {
+      "id": "d65c7ccc38",
+      "title": "'The Middle East has been partly reshaped from besieged enclaves'",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/20/the-middle-east-has-been-partly-reshaped-from-besieged-enclaves_6809167_4.html",
+          "headline": "'The Middle East has been partly reshaped from besieged enclaves'",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:36:34+00:00",
+      "last_seen": "2026-12-20T22:36:34+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1997
+    },
+    {
+      "id": "dba7bc5f70",
+      "title": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/us/four-arrests-mark-sharp-turn-probe-florida-commissioners-son-shot-dead-inside-tent-while-camping",
+          "headline": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.6,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-20T22:35:32+00:00",
+      "last_seen": "2026-12-20T22:35:32+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "science",
+      "resonance": 0.1979
+    },
+    {
+      "id": "8325ded6c0",
+      "title": "Greaves's stunning comeback equals best world championship result by female",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924",
+          "headline": "Greaves's stunning comeback equals best world championship result by female",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:34:01+00:00",
+      "last_seen": "2026-12-20T22:34:01+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "resonance": 0.1952
+    },
+    {
+      "id": "a845985e69",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+          "headline": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:28:58+00:00",
+      "last_seen": "2026-12-20T22:28:58+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1863
+    },
+    {
+      "id": "33aba96c6a",
+      "title": "Eight killed, seven wounded in Colombia shooting",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/colombia-quinchia-risaralda-shooting/article71839311.ece",
+          "headline": "Eight killed, seven wounded in Colombia shooting",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:25:45+00:00",
+      "last_seen": "2026-12-20T22:25:45+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1807
+    },
+    {
+      "id": "e33d429005",
+      "title": "SA braces for record temperatures, total fire bans",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
+          "headline": "SA braces for record temperatures, total fire bans",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:18:29+00:00",
+      "last_seen": "2026-12-20T22:18:29+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1682
+    },
+    {
+      "id": "a7b8cd095b",
+      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+          "headline": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+          "platform": "rss"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+          "headline": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.1,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T17:31:13+00:00",
+      "last_seen": "2026-12-20T21:44:04+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.1638
+    },
+    {
+      "id": "95a46bbefe",
+      "title": "Manchester United hit rock bottom as Arsenal maintain lead",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sport/football/manchester-united-hit-rock-bottom-as-arsenal-maintain-lead/article71839194.ece",
+          "headline": "Manchester United hit rock bottom as Arsenal maintain lead",
           "platform": "rss"
         },
         {
@@ -85,41 +625,13 @@
         "right": 0
       },
       "first_seen": "2026-12-20T18:33:17+00:00",
-      "last_seen": "2026-12-20T19:30:27+00:00",
+      "last_seen": "2026-12-20T21:05:41+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "sport",
-      "resonance": 0.3859
-    },
-    {
-      "id": "a8fbefe300",
-      "title": "Block Anthropic traffic from your websites",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Hacker News",
-          "url": "https://github.com/LEXUGE/robotic",
-          "headline": "Block Anthropic traffic from your websites",
-          "platform": "hackernews"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T12:37:23+00:00",
-      "last_seen": "2026-12-20T12:37:23+00:00",
-      "platforms": [
-        "hackernews"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.28
+      "resonance": 0.1627
     },
     {
       "id": "b998e3dfb3",
@@ -177,7 +689,159 @@
       ],
       "geo_regions": [],
       "topic": "politics",
-      "resonance": 0.3657
+      "resonance": 0.1497
+    },
+    {
+      "id": "8bd72548f2",
+      "title": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build",
+          "headline": "Artur Ekert on AI, encryption and why quantum computers are so hard to build",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:00:18+00:00",
+      "last_seen": "2026-12-20T22:00:18+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.1379
+    },
+    {
+      "id": "ba0a66a1ce",
+      "title": "A different kind of Christmas classic for the holidays",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Japan Times",
+          "url": "https://www.japantimes.co.jp/culture/2026/12/21/film/christmas-film-japan-taniguchi-oshima-mifune-sakamoto-bowie/",
+          "headline": "A different kind of Christmas classic for the holidays",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T22:00:00+00:00",
+      "last_seen": "2026-12-20T22:00:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.1374
+    },
+    {
+      "id": "8a95c91fa2",
+      "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "Le Monde (EN)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/20/at-major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits_6809134_4.html",
+          "headline": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'",
+          "platform": "rss"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+          "headline": "Hezbollah supporters set for show of force in major Beirut rally",
+          "platform": "rss"
+        },
+        {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
+          "headline": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.133,
+        "spread": 0.047,
+        "left": 0,
+        "center": 3,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T10:17:00+00:00",
+      "last_seen": "2026-12-20T22:08:24+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "resonance": 0.1363
+    },
+    {
+      "id": "104fbce225",
+      "title": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece",
+          "headline": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T21:55:43+00:00",
+      "last_seen": "2026-12-20T21:55:43+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "resonance": 0.1304
+    },
+    {
+      "id": "d762b645cf",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "headline": "‘Dune’ director says ‘there’s no AI in the film’",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T21:48:42+00:00",
+      "last_seen": "2026-12-20T21:48:42+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "resonance": 0.1191
     },
     {
       "id": "7d07c7291e",
@@ -211,53 +875,91 @@
       ],
       "geo_regions": [],
       "topic": "tech",
-      "resonance": 0.3479
+      "resonance": 0.1148
     },
     {
-      "id": "4a6f8ab1b0",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "signal_count": 4,
+      "id": "4e189162dd",
+      "title": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
+      "signal_count": 1,
       "sources": [
         {
-          "outlet": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-          "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-          "platform": "rss"
-        },
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-          "headline": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-          "platform": "rss"
-        },
-        {
-          "outlet": "BBC World Service",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says",
-          "headline": "Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes",
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/sport/cricket/india-backed-in-form-spinners-after-finding-newlands-pitch-dry-shafali/article71839196.ece",
+          "headline": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.125,
-        "spread": 0.109,
-        "left": 1,
-        "center": 3,
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-20T09:30:06+00:00",
-      "last_seen": "2026-12-20T19:04:00+00:00",
+      "first_seen": "2026-12-20T21:35:41+00:00",
+      "last_seen": "2026-12-20T21:35:41+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.3327
+      "topic": "world",
+      "resonance": 0.0987
+    },
+    {
+      "id": "1995ace420",
+      "title": "Serbia to seek international help over arms factory blast",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Deutsche Welle",
+          "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+          "headline": "Serbia to seek international help over arms factory blast",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T21:28:00+00:00",
+      "last_seen": "2026-12-20T21:28:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "resonance": 0.087
+    },
+    {
+      "id": "b954f5c11d",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+          "headline": "What will the end of the UN mission in Lebanon mean?",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-20T21:16:55+00:00",
+      "last_seen": "2026-12-20T21:16:55+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "science",
+      "resonance": 0.0704
     },
     {
       "id": "046d338485",
@@ -291,17 +993,17 @@
       ],
       "geo_regions": [],
       "topic": "tech",
-      "resonance": 0.2797
+      "resonance": 0.0568
     },
     {
-      "id": "6c478e7a0a",
-      "title": "Haryana Congress holds women’s empowerment, leadership training camp",
+      "id": "4ab152936d",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
-          "headline": "Haryana Congress holds women’s empowerment, leadership training camp",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+          "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
           "platform": "rss"
         }
       ],
@@ -312,558 +1014,24 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-20T19:45:38+00:00",
-      "last_seen": "2026-12-20T19:45:38+00:00",
+      "first_seen": "2026-12-20T21:06:14+00:00",
+      "last_seen": "2026-12-20T21:06:14+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "politics",
-      "resonance": 0.1897
+      "resonance": 0.0548
     },
     {
-      "id": "169c7cbe93",
-      "title": "French police detain 2 teenagers over ‘terror’ plot targeting Melenchon’s far-left party",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378778/french-police-detain-2-teenagers-over-terror-plot-targeting-melenchons-far-left-party",
-          "headline": "French police detain 2 teenagers over ‘terror’ plot targeting Melenchon’s far-left party",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:39:55+00:00",
-      "last_seen": "2026-12-20T19:39:55+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.181
-    },
-    {
-      "id": "cd2d34faca",
-      "title": "Martin Scorsese's 'The Saints' returns with new episodes on St Christopher and St Paul",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/media/martin-scorsese-saints-returns-new-episodes-st-christopher-st-paul",
-          "headline": "Martin Scorsese's 'The Saints' returns with new episodes on St Christopher and St Paul",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-20T19:37:42+00:00",
-      "last_seen": "2026-12-20T19:37:42+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1776
-    },
-    {
-      "id": "85c04714f7",
-      "title": "Cochin Carnival celebrations kick off",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
-          "headline": "Cochin Carnival celebrations kick off",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:35:37+00:00",
-      "last_seen": "2026-12-20T19:35:37+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1745
-    },
-    {
-      "id": "39a893f572",
-      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-          "headline": "Beirut shooting leaves one person dead after Hezbollah rally",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:32:57+00:00",
-      "last_seen": "2026-12-20T19:32:57+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1705
-    },
-    {
-      "id": "06beb3e295",
-      "title": "Research centre linked to Kathleen Folbigg exoneration in evidence bungle",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150",
-          "headline": "Research centre linked to Kathleen Folbigg exoneration in evidence bungle",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:32:45+00:00",
-      "last_seen": "2026-12-20T19:32:45+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "science",
-      "resonance": 0.1702
-    },
-    {
-      "id": "39ccf40ac2",
-      "title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
-          "headline": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:22:05+00:00",
-      "last_seen": "2026-12-20T19:22:05+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "resonance": 0.1545
-    },
-    {
-      "id": "e5ba6e4f32",
-      "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
-      "signal_count": 2,
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-          "headline": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
-          "platform": "rss"
-        },
-        {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-          "headline": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.1,
-        "left": 0,
-        "center": 2,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T12:44:28+00:00",
-      "last_seen": "2026-12-20T19:08:41+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.1464
-    },
-    {
-      "id": "789a68b7b8",
-      "title": "Hopes traffic cones will restore 'devastated' fish habitat",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322",
-          "headline": "Hopes traffic cones will restore 'devastated' fish habitat",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:10:23+00:00",
-      "last_seen": "2026-12-20T19:10:23+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1378
-    },
-    {
-      "id": "5c7c072b19",
-      "title": "One simple weekly habit could cut dementia risk by up to 67%, study finds",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/health/one-simple-weekly-habit-could-cut-dementia-risk-up-67-study-finds",
-          "headline": "One simple weekly habit could cut dementia risk by up to 67%, study finds",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-20T19:08:23+00:00",
-      "last_seen": "2026-12-20T19:08:23+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "science",
-      "resonance": 0.135
-    },
-    {
-      "id": "b323d327a3",
-      "title": "Revenge killing of police witness prompts family to push for review",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "ABC Australia",
-          "url": "https://www.abc.net.au/news/2026-12-21/charlie-gander-murdered-police-witness-protection-review-push/107482966",
-          "headline": "Revenge killing of police witness prompts family to push for review",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:07:29+00:00",
-      "last_seen": "2026-12-20T19:07:29+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "resonance": 0.1337
-    },
-    {
-      "id": "63291c7503",
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "The Guardian World",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "headline": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:07:28+00:00",
-      "last_seen": "2026-12-20T19:07:28+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1337
-    },
-    {
-      "id": "fdb2133713",
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Deutsche Welle",
-          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-          "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:05:00+00:00",
-      "last_seen": "2026-12-20T19:05:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1302
-    },
-    {
-      "id": "a612cf8499",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "signal_count": 4,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-          "headline": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Deutsche Welle",
-          "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
-          "headline": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-          "platform": "rss"
-        },
-        {
-          "outlet": "BBC World Service",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
-          "headline": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.125,
-        "spread": 0.109,
-        "left": 1,
-        "center": 3,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T07:53:06+00:00",
-      "last_seen": "2026-12-20T16:34:34+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "resonance": 0.1288
-    },
-    {
-      "id": "6c57af9e72",
-      "title": "Will politics ruin Christmas in France? The presidential election is taking a toll on relationships like never before",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Le Monde (EN)",
-          "url": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/20/will-politics-ruin-christmas-in-france-the-presidential-election-is-taking-a-toll-on-relationships-like-never-before_6809101_117.html",
-          "headline": "Will politics ruin Christmas in France? The presidential election is taking a toll on relationships like never before",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T19:00:11+00:00",
-      "last_seen": "2026-12-20T19:00:11+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.1235
-    },
-    {
-      "id": "ffc858ec64",
-      "title": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/entertainment/home-alone-sequel-macaulay-culkin-works-where-original-cast-now",
-          "headline": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.6,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-20T19:00:00+00:00",
-      "last_seen": "2026-12-20T19:00:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1233
-    },
-    {
-      "id": "79d06b3e52",
-      "title": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
-      "signal_count": 2,
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "url": "https://www.foxnews.com/media/rubio-calls-cuba-failed-state-says-trump-administration-push-accelerate-change",
-          "headline": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
-          "platform": "rss"
-        },
-        {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/20/rubio-brands-cuba-failed-state-says-us-will-accelerate-change/",
-          "headline": "Rubio brands Cuba a failed state, says U.S. will accelerate change",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.15,
-        "spread": 0.45,
-        "left": 1,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2026-12-20T15:30:00+00:00",
-      "last_seen": "2026-12-20T16:21:09+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.1151
-    },
-    {
-      "id": "180833f30c",
-      "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
-          "headline": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:45:50+00:00",
-      "last_seen": "2026-12-20T18:45:50+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.1041
-    },
-    {
-      "id": "193b23db54",
-      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-          "headline": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:41:30+00:00",
-      "last_seen": "2026-12-20T18:41:30+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "climate",
-      "resonance": 0.0983
-    },
-    {
-      "id": "afbd954f3d",
-      "title": "The underrated pleasures of an internet radio",
+      "id": "31a8e24dd1",
+      "title": "US Senate passes new chip export controls",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-          "headline": "The underrated pleasures of an internet radio",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "headline": "US Senate passes new chip export controls",
           "platform": "rss"
         }
       ],
@@ -874,58 +1042,30 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-20T18:34:00+00:00",
-      "last_seen": "2026-12-20T18:34:00+00:00",
+      "first_seen": "2026-12-20T21:05:06+00:00",
+      "last_seen": "2026-12-20T21:05:06+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0885
+      "topic": "politics",
+      "resonance": 0.0531
     },
     {
-      "id": "be889a8353",
-      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "id": "f2fbdd958e",
+      "title": "William drags Christmas tree as family laugh in festive photos",
       "signal_count": 2,
       "sources": [
         {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-          "headline": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+          "outlet": "ABC Australia",
+          "url": "https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520",
+          "headline": "Prince William retrieves Christmas tree in festive family photos",
           "platform": "rss"
         },
         {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/dozens-palestinians-detained-israeli-forces-during-west-bank-raids",
-          "headline": "Dozens of Palestinians detained by Israeli forces during West Bank raids",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.225,
-        "spread": 0.025,
-        "left": 1,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T07:59:24+00:00",
-      "last_seen": "2026-12-20T18:37:44+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0829
-    },
-    {
-      "id": "763f354109",
-      "title": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026",
-          "headline": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+          "headline": "William drags Christmas tree as family laugh in festive photos",
           "platform": "rss"
         }
       ],
@@ -933,182 +1073,30 @@
         "mean": -0.1,
         "spread": 0.0,
         "left": 0,
-        "center": 1,
+        "center": 2,
         "right": 0
       },
-      "first_seen": "2026-12-20T18:26:39+00:00",
-      "last_seen": "2026-12-20T18:26:39+00:00",
+      "first_seen": "2026-12-20T13:33:23+00:00",
+      "last_seen": "2026-12-20T21:01:20+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
-      "resonance": 0.0791
-    },
-    {
-      "id": "e1720c3455",
-      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-          "headline": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:25:29+00:00",
-      "last_seen": "2026-12-20T18:25:29+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "resonance": 0.0776
-    },
-    {
-      "id": "380bf4b46f",
-      "title": "Chile suspends Anglo American copper mine after toxic river spill",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Al Jazeera English",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-          "headline": "Chile suspends Anglo American copper mine after toxic river spill",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:09:55+00:00",
-      "last_seen": "2026-12-20T18:09:55+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "resonance": 0.0581
-    },
-    {
-      "id": "5e470878f3",
-      "title": "French police arrest hundreds as mass protests disrupt Christmas season",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/20/french-police-arrest-hundreds-mass-protests-disrupt-christmas-season/",
-          "headline": "French police arrest hundreds as mass protests disrupt Christmas season",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:05:00+00:00",
-      "last_seen": "2026-12-20T18:05:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "resonance": 0.0521
-    },
-    {
-      "id": "2afe2bab30",
-      "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
-          "headline": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:04:32+00:00",
-      "last_seen": "2026-12-20T18:04:32+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "resonance": 0.0516
-    },
-    {
-      "id": "886f4d270d",
-      "title": "Iran announces one-day government shutdown to conserve fuel",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Le Monde (EN)",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/20/iran-announces-one-day-government-shutdown-to-conserve-fuel_6809069_4.html",
-          "headline": "Iran announces one-day government shutdown to conserve fuel",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-20T18:03:15+00:00",
-      "last_seen": "2026-12-20T18:03:15+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
       "resonance": 0.05
     }
   ],
   "edges": [
     {
-      "source": "b998e3dfb3",
-      "target": "39a893f572",
-      "weight": 0.181,
+      "source": "da697f7f0e",
+      "target": "137f691e28",
+      "weight": 0.026,
       "type": "thematic"
     },
     {
       "source": "b998e3dfb3",
-      "target": "e5ba6e4f32",
-      "weight": 0.132,
-      "type": "thematic"
-    },
-    {
-      "source": "169c7cbe93",
-      "target": "5e470878f3",
-      "weight": 0.09,
-      "type": "thematic"
-    },
-    {
-      "source": "39a893f572",
-      "target": "e5ba6e4f32",
-      "weight": 0.659,
+      "target": "8a95c91fa2",
+      "weight": 0.589,
       "type": "thematic"
     }
   ],
@@ -1179,8 +1167,8 @@
       "error": null
     },
     "France 24": {
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 20,
       "error": null
     },
     "Le Monde (EN)": {

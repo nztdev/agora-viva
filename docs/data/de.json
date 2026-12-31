@@ -1,322 +1,184 @@
 {
-  "generated_at": "2026-12-31T15:38:27.239941+00:00",
+  "generated_at": "2026-12-31T23:48:18.495814+00:00",
   "country_code": "de",
   "country_name": "Deutschland",
   "language": "de",
   "node_count": 30,
-  "edge_count": 2,
+  "edge_count": 11,
   "nodes": [
     {
-      "id": "aee99f97c6",
-      "title": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+      "id": "5d8b951e9e",
+      "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
+      "signal_count": 4,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+          "headline": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss",
+          "headline": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
+          "headline": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-berichte-ueber-verstoesse-gegen-neujahrs-waffenruhe-im-ukraine-krieg/27982126.html",
+          "headline": "+++ Ukraine-Krieg +++: Berichte über Verstöße gegen Neujahrs-Waffenruhe im Ukraine-Krieg",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.125,
+        "spread": 0.168,
+        "left": 1,
+        "center": 3,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T10:35:00+00:00",
+      "last_seen": "2026-12-31T23:32:02+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "tech",
+      "language": "de",
+      "resonance": 0.6613
+    },
+    {
+      "id": "956d5e2b57",
+      "title": "Nahost: Israel setzt Trumps »Friedensrat« Frist zur Entwaffnung der Hamas",
       "signal_count": 3,
       "sources": [
         {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet",
-          "headline": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+          "outlet": "Welt",
+          "url": "https://www.welt.de/politik/ausland/article6b36c5cf5a25007e0a373114/gaza-streifen-israel-setzt-trumps-friedensrat-frist-um-hamas-zu-entwaffnen-und-beansprucht-danach-freie-hand.html",
+          "headline": "Israel setzt Trumps Friedensrat Frist, um Hamas zu entwaffnen – und beansprucht danach „freie Hand“",
           "platform": "rss"
         },
         {
           "outlet": "n-tv",
-          "url": "https://www.n-tv.de/politik/Mann-erschiesst-nach-rassistischen-Drohungen-Roma-Maedchen-in-Ungarn-id31691907.html",
-          "headline": "Magyar bricht Urlaub ab: Mann erschießt nach rassistischen Drohungen Roma-Mädchen in Ungarn",
+          "url": "https://www.n-tv.de/politik/Israel-setzt-Trumps-Friedensrat-Frist-zur-Entwaffnung-der-Hamas-id31692508.html",
+          "headline": "\"Recht, auf jede Art zu handeln\": Israel setzt Trumps \"Friedensrat\" Frist zur Entwaffnung der Hamas",
           "platform": "rss"
         },
         {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010#ref=rss",
-          "headline": "Zalaszentbalazs in Ungarn: Mann tötet Roma-Mädchen",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.122,
-        "left": 1,
-        "center": 2,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T11:15:00+00:00",
-      "last_seen": "2026-12-31T15:15:44+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.6517
-    },
-    {
-      "id": "b6752f3acb",
-      "title": "Tierseuche: Neuer Fall von Schweinepest in Brandenburg bestätigt",
-      "signal_count": 1,
-      "sources": [
-        {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/neuer-fall-von-schweinepest-in-brandenburg-bestaetigt",
-          "headline": "Tierseuche: Neuer Fall von Schweinepest in Brandenburg bestätigt",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:32:45+00:00",
-      "last_seen": "2026-12-31T15:32:45+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.28
-    },
-    {
-      "id": "022bf742d1",
-      "title": "Abschied vom alten Jahr - Silvesterlauf sorgt für gute Laune",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/video/2026-12/abschied-vom-alten-jahr-silvesterlauf-sorgt-fuer-gute-laune",
-          "headline": "Abschied vom alten Jahr - Silvesterlauf sorgt für gute Laune",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:29:42+00:00",
-      "last_seen": "2026-12-31T15:29:42+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.28
-    },
-    {
-      "id": "ee215edc4a",
-      "title": "Brandstiftung: Brände in Geilenkirchen - Mordkommission eingerichtet",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/braende-in-geilenkirchen-mordkommission-eingerichtet",
-          "headline": "Brandstiftung: Brände in Geilenkirchen - Mordkommission eingerichtet",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:27:49+00:00",
-      "last_seen": "2026-12-31T15:27:49+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.28
-    },
-    {
-      "id": "14def75df2",
-      "title": "Arbeitsrecht 2026/2027: Was freie Mitarbeit und Befristungen für Beschäftigte bedeuten",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/karriere/arbeitsrecht-2026-2027-was-freie-mitarbeit-und-befristungen-fuer-beschaeftigte-bedeuten-a-69fcbaf3-b58d-4c11-9912-d8df26112f19#ref=rss",
-          "headline": "Arbeitsrecht 2026/2027: Was freie Mitarbeit und Befristungen für Beschäftigte bedeuten",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:26:00+00:00",
-      "last_seen": "2026-12-31T15:26:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.2744
-    },
-    {
-      "id": "73995a2ee8",
-      "title": "\"Werden mich hassen\": Verbandschef provoziert Formel-1-Stars mit Gehaltsansage",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/sport/formel1/Verbandschef-provoziert-Formel-1-Stars-mit-Gehaltsansage-id31691692.html",
-          "headline": "\"Werden mich hassen\": Verbandschef provoziert Formel-1-Stars mit Gehaltsansage",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/israel-avigdor-liberman-gazastreifen-friedensrat-usa-hamas",
+          "headline": "Nahost: Israel setzt Trumps »Friedensrat« Frist zur Entwaffnung der Hamas",
           "platform": "rss"
         }
       ],
       "bias": {
         "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
+        "spread": 0.245,
+        "left": 1,
         "center": 1,
-        "right": 0
+        "right": 1
       },
-      "first_seen": "2026-12-31T15:25:59+00:00",
-      "last_seen": "2026-12-31T15:25:59+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.2743
-    },
-    {
-      "id": "a88f4f91c5",
-      "title": "Könnte Aufschwung gefährden: Fratzscher: Mehrwertsteuer-Erhöhung wäre \"wirtschaftlicher\" Fehler",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/politik/Fratzscher-Mehrwertsteuer-Erhoehung-waere-wirtschaftlicher-Fehler-id31692246.html",
-          "headline": "Könnte Aufschwung gefährden: Fratzscher: Mehrwertsteuer-Erhöhung wäre \"wirtschaftlicher\" Fehler",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:25:37+00:00",
-      "last_seen": "2026-12-31T15:25:37+00:00",
+      "first_seen": "2026-12-31T20:16:38+00:00",
+      "last_seen": "2026-12-31T21:29:12+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "economy",
       "language": "de",
-      "resonance": 0.2732
+      "resonance": 0.5383
     },
     {
-      "id": "7af1a957e0",
-      "title": "Israel: Polizei untersucht Schusswaffen-Vorfall am Flughafen Ben Gurion",
-      "signal_count": 1,
+      "id": "11b3a8b184",
+      "title": "Einsatzgeschehen an Silvester: Spritprobleme bei Feuerwehr – Engpässe an Tankstellen",
+      "signal_count": 2,
       "sources": [
         {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/ausland/2026-12/ben-gurion-flughafen-tel-aviv-schuesse-autofahrer-sicherheitskraefte-gxe",
-          "headline": "Israel: Polizei untersucht Schusswaffen-Vorfall am Flughafen Ben Gurion",
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-tankstellen-2027-li.3603424",
+          "headline": "Einsatzgeschehen an Silvester: Spritprobleme bei Feuerwehr – Engpässe an Tankstellen",
+          "platform": "rss"
+        },
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/panorama/Tankstellen-Engpaesse-Teils-Spritprobleme-bei-Berliner-Feuerwehr-id31692532.html",
+          "headline": "Engpässe an Tankstellen: Berliner Feuerwehr meldet teils Spritprobleme",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
+        "mean": -0.1,
+        "spread": 0.1,
+        "left": 0,
+        "center": 2,
         "right": 0
       },
-      "first_seen": "2026-12-31T15:25:03+00:00",
-      "last_seen": "2026-12-31T15:25:03+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "society",
-      "language": "de",
-      "resonance": 0.2714
-    },
-    {
-      "id": "1b0291869f",
-      "title": "Leichtathletik: Imanizabayo und Bremm gewinnen Silvesterlauf von Trier",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/imanizabayo-und-bremm-gewinnen-silvesterlauf-von-trier",
-          "headline": "Leichtathletik: Imanizabayo und Bremm gewinnen Silvesterlauf von Trier",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:24:53+00:00",
-      "last_seen": "2026-12-31T15:24:53+00:00",
+      "first_seen": "2026-12-31T21:28:19+00:00",
+      "last_seen": "2026-12-31T22:45:07+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.2709
+      "resonance": 0.5005
     },
     {
-      "id": "113a3d43a6",
-      "title": "Cameron Winter: Rettung naht",
-      "signal_count": 1,
+      "id": "bf80ae4195",
+      "title": "Silvester: Der Norden feiert ins neue Jahr 2027",
+      "signal_count": 3,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/zeit-magazin/2027/01/cameron-winter-musiker-saenger-geese-heavy-metal",
-          "headline": "Cameron Winter: Rettung naht",
+          "url": "https://www.zeit.de/news/2027-01/01/der-norden-feiert-ins-neue-jahr-2027",
+          "headline": "Silvester: Der Norden feiert ins neue Jahr 2027",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2027-01/01/berlin-heisst-das-neue-jahr-willkommen",
+          "headline": "Jahreswechsel: Berlin feiert ins neue Jahr 2027",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2027-01/01/hamburg-begruesst-2027-tausende-feiern-ins-neue-jahr",
+          "headline": "Jahreswechsel: Hamburg begrüßt 2027 - Tausende feiern ins neue Jahr",
           "platform": "rss"
         }
       ],
       "bias": {
         "mean": -0.3,
         "spread": 0.0,
-        "left": 1,
+        "left": 3,
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-31T15:19:21+00:00",
-      "last_seen": "2026-12-31T15:19:21+00:00",
+      "first_seen": "2026-12-31T23:06:22+00:00",
+      "last_seen": "2026-12-31T23:36:56+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.2535
+      "resonance": 0.3328
     },
     {
-      "id": "a64616f03f",
-      "title": "Fotografie: Bilder des Tages",
+      "id": "37eb4ecff9",
+      "title": "Unfall: Panik durch Böller: Pferd stirbt auf Landstraße",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/bilder-des-tages",
-          "headline": "Fotografie: Bilder des Tages",
+          "url": "https://www.zeit.de/news/2027-01/01/panik-durch-boeller-pferd-stirbt-auf-landstrasse",
+          "headline": "Unfall: Panik durch Böller: Pferd stirbt auf Landstraße",
           "platform": "rss"
         }
       ],
@@ -327,25 +189,25 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-31T15:19:00+00:00",
-      "last_seen": "2026-12-31T15:19:00+00:00",
+      "first_seen": "2026-12-31T23:36:33+00:00",
+      "last_seen": "2026-12-31T23:36:33+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.2524
+      "resonance": 0.28
     },
     {
-      "id": "d08a8bae54",
-      "title": "Basketball-Bundesliga: Rostock Seawolves gewinnen bei Alba Berlin",
+      "id": "5c529f60bb",
+      "title": "Notfälle: Firmenhalle steht in Flammen - Ursache unklar",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/rostock-seawolves-gewinnen-bei-alba-berlin",
-          "headline": "Basketball-Bundesliga: Rostock Seawolves gewinnen bei Alba Berlin",
+          "url": "https://www.zeit.de/news/2027-01/01/firmenhalle-steht-in-flammen-ursache-unklar",
+          "headline": "Notfälle: Firmenhalle steht in Flammen - Ursache unklar",
           "platform": "rss"
         }
       ],
@@ -356,25 +218,25 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-31T15:14:54+00:00",
-      "last_seen": "2026-12-31T15:14:54+00:00",
+      "first_seen": "2026-12-31T23:30:20+00:00",
+      "last_seen": "2026-12-31T23:30:20+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "sport",
+      "topic": "world",
       "language": "de",
-      "resonance": 0.2397
+      "resonance": 0.28
     },
     {
-      "id": "830a773036",
-      "title": "Vierschanzentournee: Skisprung-Sensation: Scharfenberg wird Dritte und weint",
+      "id": "de3ffe6bd9",
+      "title": "Pakistan: Bewaffnete Kämpfer töten 18 Soldaten in Pakistan",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/news/2026-12/31/skisprung-sensation-scharfenberg-wird-dritte-und-weint",
-          "headline": "Vierschanzentournee: Skisprung-Sensation: Scharfenberg wird Dritte und weint",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/baluchistan-angriff-pakistan-soldaten-nushki",
+          "headline": "Pakistan: Bewaffnete Kämpfer töten 18 Soldaten in Pakistan",
           "platform": "rss"
         }
       ],
@@ -385,141 +247,25 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-31T15:14:47+00:00",
-      "last_seen": "2026-12-31T15:14:47+00:00",
+      "first_seen": "2026-12-31T23:29:01+00:00",
+      "last_seen": "2026-12-31T23:29:01+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "tech",
       "language": "de",
-      "resonance": 0.2393
+      "resonance": 0.28
     },
     {
-      "id": "a86e74c613",
-      "title": "Krieg gegen die Ukraine: Militärchef der Ukraine warnt vor »Terror« und beschwört Zuversicht",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-          "headline": "Krieg gegen die Ukraine: Militärchef der Ukraine warnt vor »Terror« und beschwört Zuversicht",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.3,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:10:18+00:00",
-      "last_seen": "2026-12-31T15:10:18+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "language": "de",
-      "resonance": 0.2255
-    },
-    {
-      "id": "6235e32e40",
-      "title": "Icon League: Toni Kroos steigt offenbar aus der Hallenfußball-Liga aus",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013#ref=rss",
-          "headline": "Icon League: Toni Kroos steigt offenbar aus der Hallenfußball-Liga aus",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:07:00+00:00",
-      "last_seen": "2026-12-31T15:07:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "sport",
-      "language": "de",
-      "resonance": 0.2155
-    },
-    {
-      "id": "1fb86d233d",
-      "title": "Kassen zahlen nicht mehr für Globuli: Endlich ist Schluss damit",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "taz",
-          "url": "https://taz.de/Kassen-zahlen-nicht-mehr-fuer-Globuli/!6241816/",
-          "headline": "Kassen zahlen nicht mehr für Globuli: Endlich ist Schluss damit",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.55,
-        "spread": 0.0,
-        "left": 1,
-        "center": 0,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T15:07:00+00:00",
-      "last_seen": "2026-12-31T15:07:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.2155
-    },
-    {
-      "id": "215ffe0e85",
-      "title": "Vingroup: Vietnams Aufstieg hängt an einem Mann, der in der Ukraine reich wurde",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/unternehmen/vingroup-vietnams-aufstieg-haengt-an-einem-mann-der-in-der-ukraine-reich-wurde/100274021.html",
-          "headline": "Vingroup: Vietnams Aufstieg hängt an einem Mann, der in der Ukraine reich wurde",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:52:43+00:00",
-      "last_seen": "2026-12-31T14:52:43+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1729
-    },
-    {
-      "id": "1475c46a9f",
-      "title": "Kuba-Experte: „Aus Sicht der Institutionalisten sind dies die gefährlichen Figuren“",
+      "id": "5d35838584",
+      "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/politik/ausland/wer-hat-einfluss-in-kuba-warum-die-usa-offenbar-mit-castros-enkel-sprechen-accg-201817307.html",
-          "headline": "Kuba-Experte: „Aus Sicht der Institutionalisten sind dies die gefährlichen Figuren“",
+          "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
+          "headline": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
           "platform": "rss"
         }
       ],
@@ -530,286 +276,25 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2026-12-31T14:45:54+00:00",
-      "last_seen": "2026-12-31T14:45:54+00:00",
+      "first_seen": "2026-12-31T23:20:54+00:00",
+      "last_seen": "2026-12-31T23:20:54+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.1531
+      "resonance": 0.28
     },
     {
-      "id": "24ba5d05f7",
-      "title": "Etliche Verletzte durch Böller: Silvester startet mit Pyro-Angriffen auf die Polizei",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/panorama/Silvester-startet-mit-Pyro-Angriffen-auf-die-Polizei-id31692103.html",
-          "headline": "Etliche Verletzte durch Böller: Silvester startet mit Pyro-Angriffen auf die Polizei",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:41:05+00:00",
-      "last_seen": "2026-12-31T14:41:05+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "language": "de",
-      "resonance": 0.1392
-    },
-    {
-      "id": "06fb12b80a",
-      "title": "\"Größte Nacht des Jahres\": Australien begrüßt das neue Jahr mit farbenfrohem Spektakel",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/panorama/Australien-begruesst-das-neue-Jahr-mit-farbenfrohem-Spektakel-id31692197.html",
-          "headline": "\"Größte Nacht des Jahres\": Australien begrüßt das neue Jahr mit farbenfrohem Spektakel",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:39:07+00:00",
-      "last_seen": "2026-12-31T14:39:07+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1336
-    },
-    {
-      "id": "cbf9b289e4",
-      "title": "Wetterwoche im Schnellcheck: Das neue Jahr startet für viele Menschen ungemütlich",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "n-tv",
-          "url": "https://www.n-tv.de/panorama/Das-neue-Jahr-startet-fuer-viele-Menschen-ungemuetlich-id31692206.html",
-          "headline": "Wetterwoche im Schnellcheck: Das neue Jahr startet für viele Menschen ungemütlich",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:37:01+00:00",
-      "last_seen": "2026-12-31T14:37:01+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1277
-    },
-    {
-      "id": "ddb545324c",
-      "title": "SPIEGEL-Pop-Kanon: Die 25 wichtigsten Alben aus 25 Jahren Abgehört-Kolumne",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8#ref=rss",
-          "headline": "SPIEGEL-Pop-Kanon: Die 25 wichtigsten Alben aus 25 Jahren Abgehört-Kolumne",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:36:00+00:00",
-      "last_seen": "2026-12-31T14:36:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.1248
-    },
-    {
-      "id": "6a450e5d81",
-      "title": "Steuererhöhungen: Politik gegen die Mitte",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "FAZ",
-          "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/steuererhoehungen-politik-gegen-die-mitte-201814610.html",
-          "headline": "Steuererhöhungen: Politik gegen die Mitte",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:32:30+00:00",
-      "last_seen": "2026-12-31T14:32:30+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.115
-    },
-    {
-      "id": "261c17ec0e",
-      "title": "Kuba: Regierungskritiker Cuesta Morúa wieder freigelassen",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss",
-          "headline": "Kuba: Regierungskritiker Cuesta Morúa wieder freigelassen",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:31:00+00:00",
-      "last_seen": "2026-12-31T14:31:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "de",
-      "resonance": 0.1108
-    },
-    {
-      "id": "a3bd8ec0f6",
-      "title": "Künstliche Intelligenz: Wie uns KI das Denken abtrainiert – und wir uns dagegen stemmen können",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/meinung/kommentare/kuenstliche-intelligenz-technologiesprung-in-ein-neues-mittelalter/100278733.html",
-          "headline": "Künstliche Intelligenz: Wie uns KI das Denken abtrainiert – und wir uns dagegen stemmen können",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:28:49+00:00",
-      "last_seen": "2026-12-31T14:28:49+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "language": "de",
-      "resonance": 0.1047
-    },
-    {
-      "id": "95509860f4",
-      "title": "+++ Nahost-Konflikt +++: US-Sicherheitsberater besprechen weitere Schritte gegen Iran – Ölpreise steigen deutlich",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/politik/international/nahost-konflikt-us-sicherheitsberater-besprechen-weitere-schritte-gegen-iran/100136895.html",
-          "headline": "+++ Nahost-Konflikt +++: US-Sicherheitsberater besprechen weitere Schritte gegen Iran – Ölpreise steigen deutlich",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:24:33+00:00",
-      "last_seen": "2026-12-31T14:24:33+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "de",
-      "resonance": 0.0929
-    },
-    {
-      "id": "bbc84d5fe9",
-      "title": "Kindesmissbrauch: Anwaltskanzlei stellt Schadensersatzforderungen gegen Hunderte Laienbrüder",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "Der Spiegel",
-          "url": "https://www.spiegel.de/panorama/kindesmissbrauch-anwaltskanzlei-stellt-schadensersatzforderungen-gegen-hunderte-laienbrueder-a-efa07add-e8bc-4b8e-9070-4076e73249d7#ref=rss",
-          "headline": "Kindesmissbrauch: Anwaltskanzlei stellt Schadensersatzforderungen gegen Hunderte Laienbrüder",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.15,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2026-12-31T14:19:00+00:00",
-      "last_seen": "2026-12-31T14:19:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "language": "de",
-      "resonance": 0.0778
-    },
-    {
-      "id": "8f53d4c8c2",
-      "title": "Parteispenden: Großspenden an Parteien gingen 2026 deutlich zurück",
+      "id": "266f7d3423",
+      "title": "Silvester: Verstöße gegen Böllerverbotszone: Verletzungsgefahr",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/politik/deutschland/2026-12/parteispenden-grossspenden-cdu-bundestagswahl-unternehmen-gxe",
-          "headline": "Parteispenden: Großspenden an Parteien gingen 2026 deutlich zurück",
+          "url": "https://www.zeit.de/news/2027-01/01/verstoesse-gegen-boellerverbotszone-verletzungsgefahr",
+          "headline": "Silvester: Verstöße gegen Böllerverbotszone: Verletzungsgefahr",
           "platform": "rss"
         }
       ],
@@ -820,25 +305,54 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-31T14:18:07+00:00",
-      "last_seen": "2026-12-31T14:18:07+00:00",
+      "first_seen": "2026-12-31T23:19:21+00:00",
+      "last_seen": "2026-12-31T23:19:21+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "politics",
+      "topic": "world",
       "language": "de",
-      "resonance": 0.0754
+      "resonance": 0.28
     },
     {
-      "id": "27fcb45196",
-      "title": "„Hier ist eure Heimat“ – Bovenschulte sichert Zuwanderern Solidarität zu",
+      "id": "c71142df71",
+      "title": "Silvester: Menschen begrüßen das neue Jahr 2027 im Nordosten",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2027-01/01/menschen-begruessen-das-neue-jahr-2027-im-nordosten",
+          "headline": "Silvester: Menschen begrüßen das neue Jahr 2027 im Nordosten",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T23:15:08+00:00",
+      "last_seen": "2026-12-31T23:15:08+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.276
+    },
+    {
+      "id": "f4b501e153",
+      "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Welt",
-          "url": "https://www.welt.de/politik/deutschland/article6b365ac24c0bb151399da25f/bremens-buergermeister-hier-ist-eure-heimat-bovenschulte-sichert-zuwanderern-solidaritaet-zu.html",
-          "headline": "„Hier ist eure Heimat“ – Bovenschulte sichert Zuwanderern Solidarität zu",
+          "url": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html",
+          "headline": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
           "platform": "rss"
         }
       ],
@@ -849,25 +363,25 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2026-12-31T14:13:34+00:00",
-      "last_seen": "2026-12-31T14:13:34+00:00",
+      "first_seen": "2026-12-31T23:13:42+00:00",
+      "last_seen": "2026-12-31T23:13:42+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "de",
-      "resonance": 0.0631
+      "resonance": 0.2727
     },
     {
-      "id": "9d0154aaad",
-      "title": "Debatten 2026: Darüber wurde gestritten",
+      "id": "37eed61379",
+      "title": "Katja Eichinger: »Meine Geburt war sehr schnell«",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "Die Zeit",
-          "url": "https://www.zeit.de/2027/01/debatten-2026-preisdeckel-afd-spd-krise-migration",
-          "headline": "Debatten 2026: Darüber wurde gestritten",
+          "url": "https://www.zeit.de/entdecken/2026-12/katja-eichinger-punk-wochenende-tipps-podcast",
+          "headline": "Katja Eichinger: »Meine Geburt war sehr schnell«",
           "platform": "rss"
         }
       ],
@@ -878,8 +392,542 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2026-12-31T14:08:38+00:00",
-      "last_seen": "2026-12-31T14:08:38+00:00",
+      "first_seen": "2026-12-31T23:10:05+00:00",
+      "last_seen": "2026-12-31T23:10:05+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2645
+    },
+    {
+      "id": "91583bbf07",
+      "title": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/news/2027-01/01/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an",
+          "headline": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T23:05:41+00:00",
+      "last_seen": "2026-12-31T23:05:41+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2546
+    },
+    {
+      "id": "52be768a2d",
+      "title": "7 Fragen, die 2027 über unsere Welt entscheiden",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss",
+          "headline": "7 Fragen, die 2027 über unsere Welt entscheiden",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T23:02:00+00:00",
+      "last_seen": "2026-12-31T23:02:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2464
+    },
+    {
+      "id": "f5b878c9de",
+      "title": "ntv wünscht frohes neues Jahr: Deutschland begrüßt 2027",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/panorama/Deutschland-begruesst-2027-id31692530.html",
+          "headline": "ntv wünscht frohes neues Jahr: Deutschland begrüßt 2027",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T23:01:00+00:00",
+      "last_seen": "2026-12-31T23:01:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2442
+    },
+    {
+      "id": "1188f915f7",
+      "title": "Nachfolge für Mike Waltz: Trump besetzt UN-Posten mit Umweltbehörden-Chef Lee Zeldin",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/politik/Trump-besetzt-UN-Posten-mit-Umweltbehoerden-Chef-Lee-Zeldin-id31692575.html",
+          "headline": "Nachfolge für Mike Waltz: Trump besetzt UN-Posten mit Umweltbehörden-Chef Lee Zeldin",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:55:31+00:00",
+      "last_seen": "2026-12-31T22:55:31+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2321
+    },
+    {
+      "id": "2197a376c7",
+      "title": "Glatte Autobahnen: Mehrere tödliche Unfälle am Silvestertag",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/panorama/Mehrere-toedliche-Unfaelle-am-Silvestertag-id31692576.html",
+          "headline": "Glatte Autobahnen: Mehrere tödliche Unfälle am Silvestertag",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:52:32+00:00",
+      "last_seen": "2026-12-31T22:52:32+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2256
+    },
+    {
+      "id": "0b14b6a8c6",
+      "title": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss",
+          "headline": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:49:00+00:00",
+      "last_seen": "2026-12-31T22:49:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.218
+    },
+    {
+      "id": "d1f98d1bb7",
+      "title": "»GTA 6«: Schauspieler verklagt Rockstar Games wegen Ähnlichkeit zu Boobie Ike",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss",
+          "headline": "»GTA 6«: Schauspieler verklagt Rockstar Games wegen Ähnlichkeit zu Boobie Ike",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:45:00+00:00",
+      "last_seen": "2026-12-31T22:45:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "sport",
+      "language": "de",
+      "resonance": 0.2094
+    },
+    {
+      "id": "af340bc99c",
+      "title": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Süddeutsche",
+          "url": "https://www.sueddeutsche.de/panorama/silvester-2027-feuerwerk-bilder-sydney-li.3603387",
+          "headline": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:40:40+00:00",
+      "last_seen": "2026-12-31T22:40:40+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.2002
+    },
+    {
+      "id": "f209d64fa2",
+      "title": "Panzerfahrzeuge in Havanna: Kubanischer Machthaber fordert \"respektvolle\" Gespräche mit US-Regierung",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/politik/Kubanischer-Machthaber-fordert-respektvolle-Gespraeche-mit-US-Regierung-id31692549.html",
+          "headline": "Panzerfahrzeuge in Havanna: Kubanischer Machthaber fordert \"respektvolle\" Gespräche mit US-Regierung",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:27:40+00:00",
+      "last_seen": "2026-12-31T22:27:40+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "politics",
+      "language": "de",
+      "resonance": 0.1731
+    },
+    {
+      "id": "c464ca4c5f",
+      "title": "Turbulenter Börsenjahrgang 2026: Wall Street verliert zum Jahresende an Schwung",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "n-tv",
+          "url": "https://www.n-tv.de/wirtschaft/Wall-Street-verliert-zum-Jahresende-an-Schwung-id31692551.html",
+          "headline": "Turbulenter Börsenjahrgang 2026: Wall Street verliert zum Jahresende an Schwung",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T22:26:58+00:00",
+      "last_seen": "2026-12-31T22:26:58+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "economy",
+      "language": "de",
+      "resonance": 0.1717
+    },
+    {
+      "id": "c7d3ca1b10",
+      "title": "Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
+          "headline": "Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-31T22:12:00+00:00",
+      "last_seen": "2026-12-31T22:12:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.1416
+    },
+    {
+      "id": "f69ac31f80",
+      "title": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Welt",
+          "url": "https://www.welt.de/vermischtes/article6b36ccee5a25007e0a373161/schweiz-mann-angegriffen-und-aufs-gleis-geworfen-zwei-deutsche-festgenommen.html",
+          "headline": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2026-12-31T22:03:50+00:00",
+      "last_seen": "2026-12-31T22:03:50+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.1256
+    },
+    {
+      "id": "0c42c4af44",
+      "title": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
+          "headline": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T21:58:00+00:00",
+      "last_seen": "2026-12-31T21:58:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.1143
+    },
+    {
+      "id": "bc12cced10",
+      "title": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+          "headline": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T21:52:27+00:00",
+      "last_seen": "2026-12-31T21:52:27+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "society",
+      "language": "de",
+      "resonance": 0.1038
+    },
+    {
+      "id": "eee69d68ed",
+      "title": "Angriffe mit Feuerwerk: Polizei meldet zahlreiche Zwischenfälle mit Pyrotechnik an Silvester",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/feuerwerk-angriffe-bremen-lingen-buxtehude-gxe",
+          "headline": "Angriffe mit Feuerwerk: Polizei meldet zahlreiche Zwischenfälle mit Pyrotechnik an Silvester",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.3,
+        "spread": 0.0,
+        "left": 1,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T21:48:30+00:00",
+      "last_seen": "2026-12-31T21:48:30+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "de",
+      "resonance": 0.0963
+    },
+    {
+      "id": "86f2edb492",
+      "title": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-regelt-100-teilnehmer-bei-silvester-protest-in-frankfurt-201813512.html",
+          "headline": "Frankfurt: „Gen Z regelt“: 100 Teilnehmer bei Silvesterprotest",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T21:37:40+00:00",
+      "last_seen": "2026-12-31T21:37:40+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "society",
+      "language": "de",
+      "resonance": 0.0762
+    },
+    {
+      "id": "a79a5d8817",
+      "title": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "FAZ",
+          "url": "https://www.faz.net/aktuell/sport/wintersport/anna-fay-scharfenberg-dritte-bei-vierschanzentournee-in-garmisch-accg-201817900.html",
+          "headline": "Vierschanzentournee: „Ich weine schon wieder“: Anna-Fay Scharfenberg überrascht alle",
+          "platform": "rss"
+        },
+        {
+          "outlet": "Der Spiegel",
+          "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss",
+          "headline": "Vierschanzentournee: Newcomerin Anna-Fay Scharfenberg begeistert mit Rang drei",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.025,
+        "spread": 0.175,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T18:02:00+00:00",
+      "last_seen": "2026-12-31T18:35:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "de",
+      "resonance": 0.0528
+    },
+    {
+      "id": "6c2922107d",
+      "title": "UNIFIL-Mission im Libanon: UN-Mandat für Blauhelme im Südlibanon ist ausgelaufen",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "Die Zeit",
+          "url": "https://www.zeit.de/politik/ausland/2026-12/unifil-libanon-mission-mandat-ende-uno",
+          "headline": "UNIFIL-Mission im Libanon: UN-Mandat für Blauhelme im Südlibanon ist ausgelaufen",
+          "platform": "rss"
+        },
+        {
+          "outlet": "taz",
+          "url": "https://taz.de/Unifil-Mission-im-Libanon-endet-Wie-geht-es-weiter-Die-wichtigsten-Fragen-und-Antworten/!6241719/",
+          "headline": "Ende der Unifil-Mission im Libanon: Eine Mission zwischen den Fronten",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.425,
+        "spread": 0.125,
+        "left": 2,
+        "center": 0,
+        "right": 0
+      },
+      "first_seen": "2026-12-31T08:44:00+00:00",
+      "last_seen": "2026-12-31T21:25:59+00:00",
       "platforms": [
         "rss"
       ],
@@ -891,15 +939,69 @@
   ],
   "edges": [
     {
-      "source": "a86e74c613",
-      "target": "215ffe0e85",
-      "weight": 0.124,
+      "source": "5d8b951e9e",
+      "target": "266f7d3423",
+      "weight": 0.691,
       "type": "thematic"
     },
     {
-      "source": "06fb12b80a",
-      "target": "cbf9b289e4",
-      "weight": 0.061,
+      "source": "bf80ae4195",
+      "target": "c71142df71",
+      "weight": 0.961,
+      "type": "thematic"
+    },
+    {
+      "source": "bf80ae4195",
+      "target": "f5b878c9de",
+      "weight": 0.194,
+      "type": "thematic"
+    },
+    {
+      "source": "bf80ae4195",
+      "target": "af340bc99c",
+      "weight": 0.085,
+      "type": "thematic"
+    },
+    {
+      "source": "5d35838584",
+      "target": "c7d3ca1b10",
+      "weight": 0.816,
+      "type": "thematic"
+    },
+    {
+      "source": "c71142df71",
+      "target": "f5b878c9de",
+      "weight": 0.555,
+      "type": "thematic"
+    },
+    {
+      "source": "c71142df71",
+      "target": "af340bc99c",
+      "weight": 0.014,
+      "type": "thematic"
+    },
+    {
+      "source": "c71142df71",
+      "target": "6c2922107d",
+      "weight": 0.067,
+      "type": "thematic"
+    },
+    {
+      "source": "52be768a2d",
+      "target": "af340bc99c",
+      "weight": 0.368,
+      "type": "thematic"
+    },
+    {
+      "source": "0b14b6a8c6",
+      "target": "f69ac31f80",
+      "weight": 0.968,
+      "type": "thematic"
+    },
+    {
+      "source": "bc12cced10",
+      "target": "eee69d68ed",
+      "weight": 0.025,
       "type": "thematic"
     }
   ],

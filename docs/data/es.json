@@ -1,178 +1,137 @@
 {
-  "generated_at": "2027-01-01T23:56:28.010529+00:00",
+  "generated_at": "2027-01-02T14:45:15.556209+00:00",
   "country_code": "es",
   "country_name": "España",
   "language": "es",
   "node_count": 30,
-  "edge_count": 5,
+  "edge_count": 26,
   "nodes": [
     {
-      "id": "f9d1c66663",
-      "title": "EE UU e Israel lanzan una nueva ola de ataques contra Irán",
+      "id": "1be604b1ed",
+      "title": "Muere Raúl Cimas, cómico y actor, repentinamente a los 50 años",
       "signal_count": 5,
+      "sources": [
+        {
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/cultura/2027/01/02/6b38d9cbe4d4d8fd698b459a.html",
+          "headline": "Muere Raúl Cimas a los 50 años, el genio que cambió la forma de reír de un país",
+          "platform": "rss"
+        },
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/gente/muere-raul-cimas-anos-manera-repentina_7079753_0.html",
+          "headline": "Muere Raúl Cimas a los 50 años de manera repentina",
+          "platform": "rss"
+        },
+        {
+          "outlet": "El Español",
+          "url": "https://www.elespanol.com/el-cultural/cine/20270102/muere-humorista-raul-cimas-anos/1003744513839_0.html",
+          "headline": "Muere el actor y humorista 'chanante' Raúl Cimas a los 50 años, uno de los maestros del humor manchego",
+          "platform": "rss"
+        },
+        {
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html",
+          "headline": "Muere el actor y cómico Raúl Cimas a los 50 años",
+          "platform": "rss"
+        },
+        {
+          "outlet": "El País",
+          "url": "https://elpais.com/cultura/2027-01-02/muere-raul-cimas-comico-y-actor-repentinamente-a-los-50-anos.html",
+          "headline": "Muere Raúl Cimas, cómico y actor, repentinamente a los 50 años",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.01,
+        "spread": 0.317,
+        "left": 1,
+        "center": 2,
+        "right": 2
+      },
+      "first_seen": "2027-01-02T10:58:32+00:00",
+      "last_seen": "2027-01-02T12:58:23+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.6877
+    },
+    {
+      "id": "766ddbab60",
+      "title": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Trump justifica los ataques contra Irán: “Estados Unidos contraataca para ganar”",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "El País",
+          "url": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html",
+          "headline": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Trump justifica los ataques contra Irán: “Estados Unidos contraataca para ganar”",
+          "platform": "rss"
+        },
+        {
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/internacional/20270102/11720833/conflicto-iran-directo-iran-lanza-misiles-drones-objetivos-ee-uu-e-israel.html",
+          "headline": "Conflicto Estados Unidos e Israel contra Irán, en directo | Trump defiende la ofensiva militar: “Contraatacamos para ganar”",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.15,
+        "spread": 0.05,
+        "left": 0,
+        "center": 2,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T06:48:28+00:00",
+      "last_seen": "2027-01-02T14:40:03+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "es",
+      "resonance": 0.3472
+    },
+    {
+      "id": "5a52b5aabb",
+      "title": "EEUU e Israel atacan Irán, en directo | Trump: \"La dictadura iraní ha sido el principal patrocinador estatal del terrorismo\"",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "El Español",
+          "url": "https://www.elespanol.com/mundo/20270102/eeuu-israel-atacan-iran-ultima-hora-directo-mojtaba-jamenei-donald-trump/1003744513732_10.html",
+          "headline": "EEUU e Israel atacan Irán, en directo | Trump: \"La dictadura iraní ha sido el principal patrocinador estatal del terrorismo\"",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.35,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2027-01-02T14:37:00+00:00",
+      "last_seen": "2027-01-02T14:37:00+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.28
+    },
+    {
+      "id": "a35d6ac8f7",
+      "title": "EEUU e Israel atacan de nuevo Irán, que dispara misiles contra territorio israelí",
+      "signal_count": 1,
       "sources": [
         {
           "outlet": "El Mundo",
           "url": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html",
-          "headline": "EEUU e Israel lanzan nuevos ataques a gran escala contra Irán",
-          "platform": "rss"
-        },
-        {
-          "outlet": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
-          "headline": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
-          "platform": "rss"
-        },
-        {
-          "outlet": "20minutos",
-          "url": "https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html",
-          "headline": "Estados Unidos e Israel lanzan una nueva ofensiva a gran escala contra Irán y bombardean Teherán",
-          "platform": "rss"
-        },
-        {
-          "outlet": "El Español",
-          "url": "https://www.elespanol.com/mundo/oriente-proximo/20270102/unidos-israel-lanzan-nuevos-ataques-iran-suenan-sirenas-antiaereas-jerusalen/1003744513716_0.html",
-          "headline": "Estados Unidos e Israel lanzan un ataque \"sin precedentes\" contra Irán y suenan las sirenas antiaéreas en Jerusalén",
-          "platform": "rss"
-        },
-        {
-          "outlet": "El País",
-          "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html",
-          "headline": "EE UU e Israel lanzan una nueva ola de ataques contra Irán",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.01,
-        "spread": 0.317,
-        "left": 1,
-        "center": 2,
-        "right": 2
-      },
-      "first_seen": "2027-01-01T23:05:11+00:00",
-      "last_seen": "2027-01-01T23:52:18+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "language": "es",
-      "resonance": 0.7754
-    },
-    {
-      "id": "017dc55826",
-      "title": "Cuba dice que los drones en la instalación militar bombardeada eran estrictamente para la defensa",
-      "signal_count": 4,
-      "sources": [
-        {
-          "outlet": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-militar-atacada-eeuu_1_13769649.html",
-          "headline": "Cuba reconoce que fabricaba drones \"defensivos\" en la instalación militar atacada por EEUU",
-          "platform": "rss"
-        },
-        {
-          "outlet": "20minutos",
-          "url": "https://www.20minutos.es/internacional/cuba-reconoce-que-fabricaba-drones-instalacion-militar-atacada-por-eeuu-pero-asegura-que-son-defensivos_7079684_0.html",
-          "headline": "Cuba reconoce que fabricaba drones en la instalación militar atacada por EEUU pero dice que son defensivos",
-          "platform": "rss"
-        },
-        {
-          "outlet": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/internacional/20270101/11720610/cuba-dice-drones-instalacion-militar-bombardeada-estrictamente-defensa.html",
-          "headline": "Cuba dice que los drones en la instalación militar bombardeada eran estrictamente para la defensa",
-          "platform": "rss"
-        },
-        {
-          "outlet": "El Español",
-          "url": "https://www.elespanol.com/mundo/america/20270101/cuba-reconoce-fabricaba-drones-defensivos-base-bombardeada-eeuu-apunta-respaldo-china-rusia/1003744513607_0.html",
-          "headline": "Cuba reconoce que fabricaba drones \"defensivos\" en la base bombardeada: EEUU apunta al respaldo de China y Rusia",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.062,
-        "spread": 0.303,
-        "left": 1,
-        "center": 2,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T18:00:50+00:00",
-      "last_seen": "2027-01-01T19:01:52+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "language": "es",
-      "resonance": 0.3569
-    },
-    {
-      "id": "57bfcad2a3",
-      "title": "Cuba amplió su programa de drones tras la captura de Maduro, dicen jefes de inteligencia sin dar pruebas de un ataque inminente",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El País",
-          "url": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html",
-          "headline": "Cuba amplió su programa de drones tras la captura de Maduro, dicen jefes de inteligencia sin dar pruebas de un ataque inminente",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T23:28:31+00:00",
-      "last_seen": "2027-01-01T23:28:31+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "conflict",
-      "language": "es",
-      "resonance": 0.28
-    },
-    {
-      "id": "2291301a35",
-      "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja al menos “31 narcoterroristas muertos” en La Guajira",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El País",
-          "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
-          "headline": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja al menos “31 narcoterroristas muertos” en La Guajira",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T23:26:21+00:00",
-      "last_seen": "2027-01-01T23:26:21+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.28
-    },
-    {
-      "id": "f0b933f1ac",
-      "title": "Narges Mohammadi, activista iraní y Premio Nobel de la Paz 2023: \"La represión se ha intensificado en Irán\"",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/02/6afd90a921efa08b268b4578.html",
-          "headline": "Narges Mohammadi, activista iraní y Premio Nobel de la Paz 2023: \"La represión se ha intensificado en Irán\"",
+          "headline": "EEUU e Israel atacan de nuevo Irán, que dispara misiles contra territorio israelí",
           "platform": "rss"
         }
       ],
@@ -183,54 +142,25 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2027-01-01T23:03:50+00:00",
-      "last_seen": "2027-01-01T23:03:50+00:00",
+      "first_seen": "2027-01-02T14:29:01+00:00",
+      "last_seen": "2027-01-02T14:29:01+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "world",
+      "topic": "conflict",
       "language": "es",
       "resonance": 0.28
     },
     {
-      "id": "0c25a75fc2",
-      "title": "Dura es la Nochevieja madrileña",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Confidencial",
-          "url": "https://www.elconfidencial.com/espana/madrid/2027-01-02/dura-es-la-nochevieja-madrilena_4496584/",
-          "headline": "Dura es la Nochevieja madrileña",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T23:00:00+00:00",
-      "last_seen": "2027-01-01T23:00:00+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.28
-    },
-    {
-      "id": "5d7a227abe",
-      "title": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+      "id": "157f99b1e5",
+      "title": "Amigos, instituciones y Pedro Sánchez despiden a Raul Cimas: \"Gracias por tantos personajes inolvidables y momentos de risas que se quedan para siempre\"\"",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
-          "headline": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+          "url": "https://www.elmundo.es/cultura/2027/01/02/6b38e5d2e9cf4ace5d8b4579.html",
+          "headline": "Amigos, instituciones y Pedro Sánchez despiden a Raul Cimas: \"Gracias por tantos personajes inolvidables y momentos de risas que se quedan para siempre\"\"",
           "platform": "rss"
         }
       ],
@@ -241,25 +171,25 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2027-01-01T21:43:58+00:00",
-      "last_seen": "2027-01-01T21:43:58+00:00",
+      "first_seen": "2027-01-02T14:26:14+00:00",
+      "last_seen": "2027-01-02T14:26:14+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "politics",
+      "topic": "world",
       "language": "es",
-      "resonance": 0.213
+      "resonance": 0.28
     },
     {
-      "id": "7fde984304",
-      "title": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+      "id": "d3325af3e6",
+      "title": "Eisenkot: “Israel busca una campaña contra Irán lo más breve posible”",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html",
-          "headline": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+          "url": "https://www.lavanguardia.com/internacional/20270102/11720996/eisenkot-israel-busca-campana-iran-mas-breve-posible.html",
+          "headline": "Eisenkot: “Israel busca una campaña contra Irán lo más breve posible”",
           "platform": "rss"
         }
       ],
@@ -270,78 +200,89 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T21:37:25+00:00",
-      "last_seen": "2027-01-01T21:37:25+00:00",
+      "first_seen": "2027-01-02T14:15:34+00:00",
+      "last_seen": "2027-01-02T14:15:34+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "es",
-      "resonance": 0.2074
+      "resonance": 0.28
     },
     {
-      "id": "6940f471af",
-      "title": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
-      "signal_count": 5,
+      "id": "276fa60588",
+      "title": "Estados Unidos lanza la “madre de todas las bombas” contra Irán",
+      "signal_count": 2,
       "sources": [
         {
-          "outlet": "20minutos",
-          "url": "https://www.20minutos.es/nacional/calendario-laboral-2027-tendra-9-festivos-comunes-toda-espana-con-varios-fines-semana-largos_7079677_0.html",
-          "headline": "Así queda el calendario laboral de 2027: hay nueve festivos comunes, con varios fines de semana largos",
-          "platform": "rss"
-        },
-        {
-          "outlet": "El Español",
-          "url": "https://www.elespanol.com/invertia/economia/empleo/20270101/calendario-laboral-recoge-dias-festivos-comunes-pais/1003744513380_0.html",
-          "headline": "El calendario laboral de 2027 recoge 14 días festivos y nueve de ellos son comunes en todo el territorio nacional",
-          "platform": "rss"
-        },
-        {
           "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/economia/2027/01/01/6b377929e85ece8b2d8b4582.html",
-          "headline": "El calendario laboral de 2027 recoge 9 festivos comunes en toda España, con varios fines de semana largos",
-          "platform": "rss"
-        },
-        {
-          "outlet": "elDiario.es",
-          "url": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
-          "headline": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda España",
+          "url": "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html",
+          "headline": "Trump lanza \"la madre de todas las bombas\", el arma no nuclear más poderosa del arsenal estadounidense",
           "platform": "rss"
         },
         {
           "outlet": "El País",
-          "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html",
-          "headline": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
+          "url": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html",
+          "headline": "Estados Unidos lanza la “madre de todas las bombas” contra Irán",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": -0.01,
-        "spread": 0.317,
-        "left": 1,
-        "center": 2,
-        "right": 2
+        "mean": 0.05,
+        "spread": 0.25,
+        "left": 0,
+        "center": 1,
+        "right": 1
       },
-      "first_seen": "2027-01-01T04:45:01+00:00",
-      "last_seen": "2027-01-01T17:30:57+00:00",
+      "first_seen": "2027-01-02T04:15:05+00:00",
+      "last_seen": "2027-01-02T14:15:18+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "es",
-      "resonance": 0.191
+      "resonance": 0.291
     },
     {
-      "id": "d2ffb878cc",
-      "title": "El Centro Dramático Nacional y Michelin, las dos primeras víctimas de la oleada de ciberataques en 2027",
+      "id": "c4eec1da7c",
+      "title": "Adiós a Raúl Cimas, nuestro gigante de la comedia",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/cultura/20270102/11720990/adios-raul-cimas-nuestro-gigante-comedia.html",
+          "headline": "Adiós a Raúl Cimas, nuestro gigante de la comedia",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T14:08:59+00:00",
+      "last_seen": "2027-01-02T14:08:59+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.28
+    },
+    {
+      "id": "95aaeeb237",
+      "title": "Sólo Vox justifica el ataque a Irán: \"El régimen de los ayatolás masacra a su pueblo y es una amenaza para Occidente\"",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "El Español",
-          "url": "https://www.elespanol.com/omicrono/20270101/centro-dramatico-nacional-michelin-primeras-victimas-oleada-ciberataques/1003744513703_0.html",
-          "headline": "El Centro Dramático Nacional y Michelin, las dos primeras víctimas de la oleada de ciberataques en 2027",
+          "url": "https://www.elespanol.com/espana/politica/20270102/solo-vox-justifica-ataque-iran-regimen-ayatolas-masacra-pueblo-amenaza-occidente/1003744513954_0.html",
+          "headline": "Sólo Vox justifica el ataque a Irán: \"El régimen de los ayatolás masacra a su pueblo y es una amenaza para Occidente\"",
           "platform": "rss"
         }
       ],
@@ -352,25 +293,25 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2027-01-01T21:03:29+00:00",
-      "last_seen": "2027-01-01T21:03:29+00:00",
+      "first_seen": "2027-01-02T13:58:29+00:00",
+      "last_seen": "2027-01-02T13:58:29+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "tech",
+      "topic": "conflict",
       "language": "es",
-      "resonance": 0.1796
+      "resonance": 0.2628
     },
     {
-      "id": "fd27fb7623",
-      "title": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+      "id": "bff269d940",
+      "title": "Trump incendia Oriente Próximo con su nueva ofensiva contra Irán",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "El País",
-          "url": "https://elpais.com/us/2027-01-01/trump-intensifica-la-presion-comercial-en-visperas-de-perder-el-control-del-congreso.html",
-          "headline": "Trump intensifica la presión comercial en vísperas de perder el control del Congreso",
+          "url": "https://elpais.com/us/2027-01-02/trump-incendia-oriente-proximo-con-su-nueva-ofensiva-contra-iran.html",
+          "headline": "Trump incendia Oriente Próximo con su nueva ofensiva contra Irán",
           "platform": "rss"
         }
       ],
@@ -381,83 +322,54 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T20:52:31+00:00",
-      "last_seen": "2027-01-01T20:52:31+00:00",
+      "first_seen": "2027-01-02T13:54:46+00:00",
+      "last_seen": "2027-01-02T13:54:46+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "politics",
+      "topic": "world",
       "language": "es",
-      "resonance": 0.1711
+      "resonance": 0.2565
     },
     {
-      "id": "a212f29781",
-      "title": "Granada tiembla de nuevo: registrado un terremoto de magnitud 3,3 con epicentro en Ogíjares",
+      "id": "d3fc5f045d",
+      "title": "Decenas de muertos y heridos en los países de la región atrapados por el intercambio de misiles entre Estados Unidos, Israel e Irán",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "20minutos",
-          "url": "https://www.20minutos.es/andalucia/granada/granada-tiembla-nuevo-registrado-un-terremoto-magnitud-3-3-con-epicentro-ogijares_7079696_0.html",
-          "headline": "Granada tiembla de nuevo: registrado un terremoto de magnitud 3,3 con epicentro en Ogíjares",
+          "outlet": "El País",
+          "url": "https://elpais.com/internacional/2027-01-02/decenas-de-muertos-y-heridos-en-los-paises-de-la-region-atrapados-por-el-intercambio-de-misiles-entre-estados-unidos-israel-e-iran.html",
+          "headline": "Decenas de muertos y heridos en los países de la región atrapados por el intercambio de misiles entre Estados Unidos, Israel e Irán",
           "platform": "rss"
         }
       ],
       "bias": {
-        "mean": 0.0,
+        "mean": -0.2,
         "spread": 0.0,
         "left": 0,
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T20:37:09+00:00",
-      "last_seen": "2027-01-01T20:37:09+00:00",
+      "first_seen": "2027-01-02T13:51:33+00:00",
+      "last_seen": "2027-01-02T13:51:33+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "world",
+      "topic": "conflict",
       "language": "es",
-      "resonance": 0.1595
+      "resonance": 0.2511
     },
     {
-      "id": "8358f489c2",
-      "title": "El escolta Johnny Davis confirma que será la próxima incorporación del Real Madrid de baloncesto",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Español",
-          "url": "https://www.elespanol.com/deportes/baloncesto/20270101/escolta-johnny-davis-confirma-proxima-incorporacion-real-madrid-baloncesto/1003744513705_0.html",
-          "headline": "El escolta Johnny Davis confirma que será la próxima incorporación del Real Madrid de baloncesto",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.35,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T20:35:28+00:00",
-      "last_seen": "2027-01-01T20:35:28+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.1582
-    },
-    {
-      "id": "89b382064e",
-      "title": "Las burbujas pierden a Josep Lluís Gramona, que fallece a los 96 años",
+      "id": "5ec312e196",
+      "title": "La última aparición de Raúl Cimas en televisión antes de su repentina muerte: “En esto soy especialista”",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/vida/20270101/11720628/burbujas-pierden-josep-lluis-gramona.html",
-          "headline": "Las burbujas pierden a Josep Lluís Gramona, que fallece a los 96 años",
+          "url": "https://www.lavanguardia.com/television/20270102/11720982/ultima-aparicion-raul-cimas-television-repentina-muerte-esto-especialista.html",
+          "headline": "La última aparición de Raúl Cimas en televisión antes de su repentina muerte: “En esto soy especialista”",
           "platform": "rss"
         }
       ],
@@ -468,25 +380,83 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T20:00:30+00:00",
-      "last_seen": "2027-01-01T20:00:30+00:00",
+      "first_seen": "2027-01-02T13:45:19+00:00",
+      "last_seen": "2027-01-02T13:45:19+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "es",
-      "resonance": 0.1333
+      "resonance": 0.2408
     },
     {
-      "id": "f352bf30de",
-      "title": "El Centro Dramático Nacional suspende la venta de entradas por un \"incidente de ciberseguridad\"",
+      "id": "d8516738eb",
+      "title": "Todo el mundo quería ser amigo de Cimas",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "El País",
+          "url": "https://elpais.com/cultura/2027-01-02/todo-el-mundo-queria-ser-amigo-de-cimas.html",
+          "headline": "Todo el mundo quería ser amigo de Cimas",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T13:30:52+00:00",
+      "last_seen": "2027-01-02T13:30:52+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.2174
+    },
+    {
+      "id": "77d74d5ac3",
+      "title": "Las embajadas de EEUU en Arabia Saudí, Irak y Catar, atacadas por los drones lanzados por Irán",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "El Español",
+          "url": "https://www.elespanol.com/mundo/oriente-proximo/20270102/embajadas-eeuu-arabia-saudi-irak-catar-atacadas-drones-lanzados-iran/1003744513932_0.html",
+          "headline": "Las embajadas de EEUU en Arabia Saudí, Irak y Catar, atacadas por los drones lanzados por Irán",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.35,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2027-01-02T13:30:21+00:00",
+      "last_seen": "2027-01-02T13:30:21+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.2166
+    },
+    {
+      "id": "88861f68c4",
+      "title": "Trump intentó liquidar a la cúpula iraní en febrero y no funcionó: por qué el nuevo ataque es una apuesta muy arriesgada",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "elDiario.es",
-          "url": "https://www.eldiario.es/cultura/centro-dramatico-nacional-suspende-venta-entradas-incidente-seguridad_1_13769675.html",
-          "headline": "El Centro Dramático Nacional suspende la venta de entradas por un \"incidente de ciberseguridad\"",
+          "url": "https://www.eldiario.es/internacional/theguardian/trump-liquidar-cupula-irani-febrero-no-funciono-nuevo-ataque-apuesta-arriesgada_129_13770261.html",
+          "headline": "Trump intentó liquidar a la cúpula iraní en febrero y no funcionó: por qué el nuevo ataque es una apuesta muy arriesgada",
           "platform": "rss"
         }
       ],
@@ -497,199 +467,25 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2027-01-01T19:59:42+00:00",
-      "last_seen": "2027-01-01T19:59:42+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.1327
-    },
-    {
-      "id": "43c218f83b",
-      "title": "Centenares de vehículos en una 'rave' ilegal en Lérida",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/cataluna/2027/01/01/6b3801e9e4d4d82b048b4595.html",
-          "headline": "Centenares de vehículos en una 'rave' ilegal en Lérida",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T19:48:49+00:00",
-      "last_seen": "2027-01-01T19:48:49+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.1253
-    },
-    {
-      "id": "2c2a5f569e",
-      "title": "Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El País",
-          "url": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html",
-          "headline": "Un nuevo naufragio en el Mediterráneo deja al menos 25 migrantes desaparecidos",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.2,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T19:46:17+00:00",
-      "last_seen": "2027-01-01T19:46:17+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.1236
-    },
-    {
-      "id": "e6d094f9e0",
-      "title": "Nuevo terremoto en Granada: un seísmo de magnitud 3,3 sacude la capital y una veintena de municipios",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Español",
-          "url": "https://www.elespanol.com/espana/andalucia/20270101/nuevo-terremoto-granada-seismo-magnitud-sacude-capital-veintena-municipios/1003744513683_0.html",
-          "headline": "Nuevo terremoto en Granada: un seísmo de magnitud 3,3 sacude la capital y una veintena de municipios",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.35,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T19:42:59+00:00",
-      "last_seen": "2027-01-01T19:42:59+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.1214
-    },
-    {
-      "id": "7751a18692",
-      "title": "Ceuta recibe 2027 entre reyertas, incendios y ataques a los bomberos: la Policía tuvo que movilizar refuerzos",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Español",
-          "url": "https://www.elespanol.com/reportajes/20270101/ceuta-recibe-reyertas-incendios-ataques-bomberos-policia-movilizar-refuerzos/1003744513669_0.html",
-          "headline": "Ceuta recibe 2027 entre reyertas, incendios y ataques a los bomberos: la Policía tuvo que movilizar refuerzos",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.35,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T19:39:47+00:00",
-      "last_seen": "2027-01-01T19:39:47+00:00",
+      "first_seen": "2027-01-02T13:20:29+00:00",
+      "last_seen": "2027-01-02T13:20:29+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "conflict",
       "language": "es",
-      "resonance": 0.1193
+      "resonance": 0.2011
     },
     {
-      "id": "3495c349d0",
-      "title": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/01/6b37fd26fc6c839f6e8b4588.html",
-          "headline": "Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T19:28:10+00:00",
-      "last_seen": "2027-01-01T19:28:10+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "es",
-      "resonance": 0.1117
-    },
-    {
-      "id": "f8d1925781",
-      "title": "El régimen cubano cambia su versión y asegura ahora que Estados Unidos atacó una fábrica de drones defensivos",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/01/6b37e015e4d4d86d178b4570.html",
-          "headline": "El régimen cubano cambia su versión y asegura ahora que Estados Unidos atacó una fábrica de drones defensivos",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T19:07:40+00:00",
-      "last_seen": "2027-01-01T19:07:40+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.0989
-    },
-    {
-      "id": "b44a9839ee",
-      "title": "El Extra de Navidad de la ONCE deja diez millones en 11 comunidades: consulta si tu boleto ha sido premiado",
+      "id": "bf00358a7b",
+      "title": "Exteriores confirma que los españoles en Irán y Oriente Próximo están bien y que las embajadas siguen operativas",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "20minutos",
-          "url": "https://www.20minutos.es/nacional/extra-navidad-once-deja-10-500-000-euros-once-comunidades-autonomas-con-sus-tres-premios-mayores_7079680_0.html",
-          "headline": "El Extra de Navidad de la ONCE deja diez millones en 11 comunidades: consulta si tu boleto ha sido premiado",
+          "url": "https://www.20minutos.es/nacional/exteriores-confirma-que-los-espanoles-iran-oriente-proximo-estan-bien-que-las-embajadas-siguen-operativas_7079775_0.html",
+          "headline": "Exteriores confirma que los españoles en Irán y Oriente Próximo están bien y que las embajadas siguen operativas",
           "platform": "rss"
         }
       ],
@@ -700,83 +496,25 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T18:41:53+00:00",
-      "last_seen": "2027-01-01T18:41:53+00:00",
+      "first_seen": "2027-01-02T13:13:26+00:00",
+      "last_seen": "2027-01-02T13:13:26+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "es",
-      "resonance": 0.0834
+      "resonance": 0.1902
     },
     {
-      "id": "4728394977",
-      "title": "Nuevas normas para perros y gatos desde el 2 de enero: qué cambia con el microchip y qué hacer si ya lo tienen",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "20minutos",
-          "url": "https://www.20minutos.es/animaleros/nuevo-decreto-identificacion-animales-compania-cambios-gatos-comunitarios_7065059_0.html",
-          "headline": "Nuevas normas para perros y gatos desde el 2 de enero: qué cambia con el microchip y qué hacer si ya lo tienen",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T18:36:34+00:00",
-      "last_seen": "2027-01-01T18:36:34+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.0803
-    },
-    {
-      "id": "7b66bbe280",
-      "title": "El gobierno del alcalde Collboni inaugurará dos veces la nueva Rambla de Barcelona",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "La Vanguardia",
-          "url": "https://www.lavanguardia.com/local/barcelona/20270101/11720614/gobierno-alcalde-collboni-inaugurara-dos-veces-nueva-rambla-barcelona.html",
-          "headline": "El gobierno del alcalde Collboni inaugurará dos veces la nueva Rambla de Barcelona",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": -0.1,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T18:29:47+00:00",
-      "last_seen": "2027-01-01T18:29:47+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "politics",
-      "language": "es",
-      "resonance": 0.0764
-    },
-    {
-      "id": "2bf490f132",
-      "title": "El Gobierno de De la Espriella bombardea a un grupo de paramilitares y mata al menos a 29 personas en Colombia",
+      "id": "6e8a384806",
+      "title": "Una visita a la base militar atacada en Cuba evidencia que EEUU tenía poco que temer sobre sus drones",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "elDiario.es",
-          "url": "https://www.eldiario.es/internacional/gobierno-espriella-bombardea-grupo-paramilitares-deja-29-muertos_1_13769627.html",
-          "headline": "El Gobierno de De la Espriella bombardea a un grupo de paramilitares y mata al menos a 29 personas en Colombia",
+          "url": "https://www.eldiario.es/internacional/theguardian/visita-base-militar-atacada-cuba-evidencia-eeuu-tenia-temer-drones_1_13770255.html",
+          "headline": "Una visita a la base militar atacada en Cuba evidencia que EEUU tenía poco que temer sobre sus drones",
           "platform": "rss"
         }
       ],
@@ -787,83 +525,25 @@
         "center": 0,
         "right": 0
       },
-      "first_seen": "2027-01-01T18:26:47+00:00",
-      "last_seen": "2027-01-01T18:26:47+00:00",
+      "first_seen": "2027-01-02T13:07:48+00:00",
+      "last_seen": "2027-01-02T13:07:48+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
-      "topic": "politics",
+      "topic": "conflict",
       "language": "es",
-      "resonance": 0.0747
+      "resonance": 0.1816
     },
     {
-      "id": "5010d294da",
-      "title": "Israel mata a 19 gazatíes en el primer día de 2027, la cifra más alta desde la llegada de Eisenkot",
+      "id": "cf872c03b2",
+      "title": "Muere Raúl Cimas de un infarto a los 50 años, última hora y reacciones en directo | Personalidades de la cultura expresan su dolor",
       "signal_count": 1,
       "sources": [
         {
-          "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2027/01/01/6b37cbf0fc6c836c6c8b45a4.html",
-          "headline": "Israel mata a 19 gazatíes en el primer día de 2027, la cifra más alta desde la llegada de Eisenkot",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.3,
-        "spread": 0.0,
-        "left": 0,
-        "center": 0,
-        "right": 1
-      },
-      "first_seen": "2027-01-01T18:13:54+00:00",
-      "last_seen": "2027-01-01T18:13:54+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "world",
-      "language": "es",
-      "resonance": 0.0675
-    },
-    {
-      "id": "7e348924d3",
-      "title": "Michelin se suma a la ola de ciberataques tras ser víctima de un hackeo que puede afectar a sus servicios",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "20minutos",
-          "url": "https://www.20minutos.es/tecnologia/michelin-victima-un-ciberataque-que-puede-afectar-sus-servicios_7079681_0.html",
-          "headline": "Michelin se suma a la ola de ciberataques tras ser víctima de un hackeo que puede afectar a sus servicios",
-          "platform": "rss"
-        }
-      ],
-      "bias": {
-        "mean": 0.0,
-        "spread": 0.0,
-        "left": 0,
-        "center": 1,
-        "right": 0
-      },
-      "first_seen": "2027-01-01T18:06:23+00:00",
-      "last_seen": "2027-01-01T18:06:23+00:00",
-      "platforms": [
-        "rss"
-      ],
-      "geo_regions": [],
-      "topic": "tech",
-      "language": "es",
-      "resonance": 0.0634
-    },
-    {
-      "id": "d89fcc424a",
-      "title": "El dulce típico de Menorca cuyo nombre da risa: de origen norteafricano y documentado en la isla desde el siglo XV",
-      "signal_count": 1,
-      "sources": [
-        {
-          "outlet": "El Confidencial",
-          "url": "https://www.elconfidencial.com/espana/2027-01-01/dulce-tipico-menorca-cuscusso-nombre-risa-navidad-1qrt-1tna_4496242/",
-          "headline": "El dulce típico de Menorca cuyo nombre da risa: de origen norteafricano y documentado en la isla desde el siglo XV",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/gente/20270102/11720922/muere-50-anos-actor-humorista-raul-cimas.html",
+          "headline": "Muere Raúl Cimas de un infarto a los 50 años, última hora y reacciones en directo | Personalidades de la cultura expresan su dolor",
           "platform": "rss"
         }
       ],
@@ -874,25 +554,25 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T18:00:00+00:00",
-      "last_seen": "2027-01-01T18:00:00+00:00",
+      "first_seen": "2027-01-02T12:36:12+00:00",
+      "last_seen": "2027-01-02T12:36:12+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "es",
-      "resonance": 0.0599
+      "resonance": 0.1356
     },
     {
-      "id": "7d6eec2317",
-      "title": "Neymar acude al velatorio de Diógenes Vinicius, fallecido tras sufrir un gravísimo accidente",
+      "id": "e66fc0de6e",
+      "title": "Joaquín Reyes se despide de Raúl Cimas: \"Era un cómico genial, es un desastre\"",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "20minutos",
-          "url": "https://www.20minutos.es/deportes/futbol/neymar-acude-velatorio-diogenes-vinicius-fallecido-tras-sufrir-un-gravisimo-accidente-lancha_7079678_0.html",
-          "headline": "Neymar acude al velatorio de Diógenes Vinicius, fallecido tras sufrir un gravísimo accidente",
+          "url": "https://www.20minutos.es/gente/joaquin-reyes-despide-raul-cimas-comico-genial-desastre_7079771_0.html",
+          "headline": "Joaquín Reyes se despide de Raúl Cimas: \"Era un cómico genial, es un desastre\"",
           "platform": "rss"
         }
       ],
@@ -903,25 +583,25 @@
         "center": 1,
         "right": 0
       },
-      "first_seen": "2027-01-01T17:50:51+00:00",
-      "last_seen": "2027-01-01T17:50:51+00:00",
+      "first_seen": "2027-01-02T12:34:59+00:00",
+      "last_seen": "2027-01-02T12:34:59+00:00",
       "platforms": [
         "rss"
       ],
       "geo_regions": [],
       "topic": "world",
       "language": "es",
-      "resonance": 0.0551
+      "resonance": 0.1338
     },
     {
-      "id": "2bc4315e45",
-      "title": "El comandante de la lancha en la que murió el portero del Santos acusa a la esposa superviviente: \"Volcamos por culpa suya\"",
+      "id": "fd6d5900a7",
+      "title": "El único chiste malo de Raúl Cimas",
       "signal_count": 1,
       "sources": [
         {
           "outlet": "El Mundo",
-          "url": "https://www.elmundo.es/deportes/futbol/2027/01/01/6b37e1dd21efa03b0d8b45b1.html",
-          "headline": "El comandante de la lancha en la que murió el portero del Santos acusa a la esposa superviviente: \"Volcamos por culpa suya\"",
+          "url": "https://www.elmundo.es/cultura/2027/01/02/6b38eda2e9cf4aa14b8b456f.html",
+          "headline": "El único chiste malo de Raúl Cimas",
           "platform": "rss"
         }
       ],
@@ -932,8 +612,316 @@
         "center": 0,
         "right": 1
       },
-      "first_seen": "2027-01-01T17:41:10+00:00",
-      "last_seen": "2027-01-01T17:41:10+00:00",
+      "first_seen": "2027-01-02T12:32:11+00:00",
+      "last_seen": "2027-01-02T12:32:11+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.1299
+    },
+    {
+      "id": "5b1c8f6211",
+      "title": "De ‘La hora chanante’ a ‘Poquita fe’: los grandes momentos de Raúl Cimas en televisión",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "El País",
+          "url": "https://elpais.com/television/2027-01-02/de-la-hora-chanante-a-poquita-fe-los-grandes-momentos-televisivos-de-raul-cimas.html",
+          "headline": "De ‘La hora chanante’ a ‘Poquita fe’: los grandes momentos de Raúl Cimas en televisión",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.2,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T12:07:53+00:00",
+      "last_seen": "2027-01-02T12:07:53+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.097
+    },
+    {
+      "id": "cd980faedb",
+      "title": "Santiago Segura, Pérez-Reverte, Feijóo... reaccionan a la muerte de Cimas: \"Qué suerte haberte disfrutado\"",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/gente/reacciones-muerte-raul-cimas_7079758_0.html",
+          "headline": "Santiago Segura, Pérez-Reverte, Feijóo... reaccionan a la muerte de Cimas: \"Qué suerte haberte disfrutado\"",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T12:00:48+00:00",
+      "last_seen": "2027-01-02T12:00:48+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.0877
+    },
+    {
+      "id": "a5207266a1",
+      "title": "Trump, el guerrero",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/internacional/20270102/11720934/trump-guerrero.html",
+          "headline": "Trump, el guerrero",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T12:00:38+00:00",
+      "last_seen": "2027-01-02T12:00:38+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.0875
+    },
+    {
+      "id": "593ae4602e",
+      "title": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/nacional/feijoo-pide-contencion-tras-los-ataques-iran-una-negociacion-real-para-frenar-su-programa-nuclear_7079757_0.html",
+          "headline": "Feijóo pide \"contención\" tras los ataques a Irán y una \"negociación real\" para frenar su programa nuclear",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T11:56:41+00:00",
+      "last_seen": "2027-01-02T11:56:41+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "es",
+      "resonance": 0.0824
+    },
+    {
+      "id": "bd3571d393",
+      "title": "Los objetivos en Irán del nuevo ataque de EEUU e Israel: un búnker vinculado al Líder Supremo e instalaciones de enriquecimiento de uranio y nucleares",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2027/01/02/6b38be7afc6c83af6f8b4571.html",
+          "headline": "Los objetivos en Irán del nuevo ataque de EEUU e Israel: un búnker vinculado al Líder Supremo e instalaciones de enriquecimiento de uranio y nucleares",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.3,
+        "spread": 0.0,
+        "left": 0,
+        "center": 0,
+        "right": 1
+      },
+      "first_seen": "2027-01-02T11:48:09+00:00",
+      "last_seen": "2027-01-02T11:48:09+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "es",
+      "resonance": 0.0715
+    },
+    {
+      "id": "a4ea98a60b",
+      "title": "Así es \"la madre de todas las bombas\" que EEUU ha lanzado sobre Irán: un gigante de casi 10 toneladas y 9 metros",
+      "signal_count": 3,
+      "sources": [
+        {
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/internacional/eeuu-lanza-madre-bombas-iran-gigante-10-toneladas-9-metros_1_13769856.html",
+          "headline": "Así es \"la madre de todas las bombas\" que EEUU ha lanzado sobre Irán: un gigante de casi 10 toneladas y 9 metros",
+          "platform": "rss"
+        },
+        {
+          "outlet": "El Español",
+          "url": "https://www.elespanol.com/observatorio-defensa/20270102/toneladas-explosivo-onda-devastadora-madre-todas-bombas-eeuu-usado-iran/1003744513753_0.html",
+          "headline": "Nueve toneladas de explosivo y una onda devastadora: así es la 'madre de todas las bombas' que EEUU ha usado en Irán",
+          "platform": "rss"
+        },
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/tecnologia/actualidad/asi-es-madre-todas-bombas-eeuu-podria-usar-contra-iran-explota-aire-genera-potente-onda-expansiva_7049213_0.html",
+          "headline": "Así es la MOAB, la \"madre de todas las bombas\" que EEUU ha usado contra Irán: explota en el aire y genera una potente onda expansiva",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.05,
+        "spread": 0.349,
+        "left": 1,
+        "center": 1,
+        "right": 1
+      },
+      "first_seen": "2026-10-16T03:00:00+00:00",
+      "last_seen": "2027-01-02T09:02:52+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.0646
+    },
+    {
+      "id": "3c89e15287",
+      "title": "Trump justifica el ataque y acusa a Irán de planear atentados con fentanilo en aerosol contra grandes ciudades",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/internacional/trump-justifica-ataque-iran-acusa-teheran-planear-atentados-con-fentanilo-aerosol-contra-grandes-ciudades_7079751_0.html",
+          "headline": "Trump justifica el ataque y acusa a Irán de planear atentados con fentanilo en aerosol contra grandes ciudades",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T11:39:11+00:00",
+      "last_seen": "2027-01-02T11:39:11+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "es",
+      "resonance": 0.0602
+    },
+    {
+      "id": "b2d81d2ab6",
+      "title": "Por qué no hay sorteo de Lotería Nacional hoy sábado 2 de enero",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/nacional/por-que-no-hay-sorteo-loteria-nacional-este-sabado-2-enero_7079738_0.html",
+          "headline": "Por qué no hay sorteo de Lotería Nacional hoy sábado 2 de enero",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.0,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T11:32:20+00:00",
+      "last_seen": "2027-01-02T11:32:20+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "world",
+      "language": "es",
+      "resonance": 0.0518
+    },
+    {
+      "id": "33085946a2",
+      "title": "Irán prohíbe a sus ciudadanos que difundan imágenes del ataque, el peor de la historia",
+      "signal_count": 1,
+      "sources": [
+        {
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/internacional/20270102/11720913/iran-prohibe-ciudadanos-difundan-imagenes-ataque-peor-historia.html",
+          "headline": "Irán prohíbe a sus ciudadanos que difundan imágenes del ataque, el peor de la historia",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": -0.1,
+        "spread": 0.0,
+        "left": 0,
+        "center": 1,
+        "right": 0
+      },
+      "first_seen": "2027-01-02T11:31:53+00:00",
+      "last_seen": "2027-01-02T11:31:53+00:00",
+      "platforms": [
+        "rss"
+      ],
+      "geo_regions": [],
+      "topic": "conflict",
+      "language": "es",
+      "resonance": 0.0512
+    },
+    {
+      "id": "2c24e7248c",
+      "title": "Pedroche y Chicote devuelven a Antena 3 el liderazgo de las campanadas dos años después: se imponen al trío de TVE",
+      "signal_count": 2,
+      "sources": [
+        {
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/television/cristina-pedroche-alberto-chicote-devuelven-antena-3-liderazgo-campanadas-tras-dos-anos-detras-tve_7079730_0.html",
+          "headline": "Cristina Pedroche y Alberto Chicote devuelven a Antena 3 el liderazgo de las campanadas",
+          "platform": "rss"
+        },
+        {
+          "outlet": "El Español",
+          "url": "https://www.elespanol.com/corazon/bluper/20270102/pedroche-chicote-devuelven-antena-liderazgo-campanadas-anos-despues-imponen-trio-tve/1003744513746_0.html",
+          "headline": "Pedroche y Chicote devuelven a Antena 3 el liderazgo de las campanadas dos años después: se imponen al trío de TVE",
+          "platform": "rss"
+        }
+      ],
+      "bias": {
+        "mean": 0.175,
+        "spread": 0.175,
+        "left": 0,
+        "center": 1,
+        "right": 1
+      },
+      "first_seen": "2027-01-02T07:42:33+00:00",
+      "last_seen": "2027-01-02T09:08:48+00:00",
       "platforms": [
         "rss"
       ],
@@ -945,33 +933,159 @@
   ],
   "edges": [
     {
-      "source": "2291301a35",
-      "target": "3495c349d0",
+      "source": "1be604b1ed",
+      "target": "cf872c03b2",
+      "weight": 0.891,
+      "type": "thematic"
+    },
+    {
+      "source": "1be604b1ed",
+      "target": "e66fc0de6e",
+      "weight": 0.334,
+      "type": "thematic"
+    },
+    {
+      "source": "1be604b1ed",
+      "target": "fd6d5900a7",
       "weight": 0.04,
       "type": "thematic"
     },
     {
-      "source": "d2ffb878cc",
-      "target": "f352bf30de",
-      "weight": 0.904,
+      "source": "766ddbab60",
+      "target": "5a52b5aabb",
+      "weight": 0.107,
       "type": "thematic"
     },
     {
-      "source": "d2ffb878cc",
-      "target": "7e348924d3",
-      "weight": 0.145,
+      "source": "766ddbab60",
+      "target": "a35d6ac8f7",
+      "weight": 0.383,
       "type": "thematic"
     },
     {
-      "source": "a212f29781",
-      "target": "e6d094f9e0",
-      "weight": 0.704,
+      "source": "766ddbab60",
+      "target": "d3325af3e6",
+      "weight": 0.171,
       "type": "thematic"
     },
     {
-      "source": "3495c349d0",
-      "target": "2bf490f132",
-      "weight": 0.887,
+      "source": "766ddbab60",
+      "target": "276fa60588",
+      "weight": 0.679,
+      "type": "thematic"
+    },
+    {
+      "source": "766ddbab60",
+      "target": "bff269d940",
+      "weight": 0.257,
+      "type": "thematic"
+    },
+    {
+      "source": "766ddbab60",
+      "target": "d3fc5f045d",
+      "weight": 0.175,
+      "type": "thematic"
+    },
+    {
+      "source": "766ddbab60",
+      "target": "cf872c03b2",
+      "weight": 0.112,
+      "type": "thematic"
+    },
+    {
+      "source": "766ddbab60",
+      "target": "3c89e15287",
+      "weight": 0.481,
+      "type": "thematic"
+    },
+    {
+      "source": "5a52b5aabb",
+      "target": "a35d6ac8f7",
+      "weight": 0.542,
+      "type": "thematic"
+    },
+    {
+      "source": "5a52b5aabb",
+      "target": "a4ea98a60b",
+      "weight": 0.009,
+      "type": "thematic"
+    },
+    {
+      "source": "a35d6ac8f7",
+      "target": "d3325af3e6",
+      "weight": 0.342,
+      "type": "thematic"
+    },
+    {
+      "source": "a35d6ac8f7",
+      "target": "d3fc5f045d",
+      "weight": 0.329,
+      "type": "thematic"
+    },
+    {
+      "source": "a35d6ac8f7",
+      "target": "bd3571d393",
+      "weight": 0.174,
+      "type": "thematic"
+    },
+    {
+      "source": "276fa60588",
+      "target": "d3fc5f045d",
+      "weight": 0.234,
+      "type": "thematic"
+    },
+    {
+      "source": "276fa60588",
+      "target": "a4ea98a60b",
+      "weight": 0.846,
+      "type": "thematic"
+    },
+    {
+      "source": "c4eec1da7c",
+      "target": "fd6d5900a7",
+      "weight": 0.116,
+      "type": "thematic"
+    },
+    {
+      "source": "95aaeeb237",
+      "target": "3c89e15287",
+      "weight": 0.016,
+      "type": "thematic"
+    },
+    {
+      "source": "bff269d940",
+      "target": "bf00358a7b",
+      "weight": 0.78,
+      "type": "thematic"
+    },
+    {
+      "source": "bff269d940",
+      "target": "a5207266a1",
+      "weight": 0.067,
+      "type": "thematic"
+    },
+    {
+      "source": "bff269d940",
+      "target": "3c89e15287",
+      "weight": 0.055,
+      "type": "thematic"
+    },
+    {
+      "source": "5ec312e196",
+      "target": "cf872c03b2",
+      "weight": 0.021,
+      "type": "thematic"
+    },
+    {
+      "source": "5ec312e196",
+      "target": "5b1c8f6211",
+      "weight": 0.243,
+      "type": "thematic"
+    },
+    {
+      "source": "cf872c03b2",
+      "target": "5b1c8f6211",
+      "weight": 0.069,
       "type": "thematic"
     }
   ],
